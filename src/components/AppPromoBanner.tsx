@@ -12,7 +12,8 @@ export default function AppPromoBanner() {
   // アプリのLP（/app）では同じApp Store導線が主役なので、このバナーは邪魔にしかならない。
   // トップ（/）もページ中ほどにアプリの紹介欄（AppShowcase）があり二重になるので出さない（2026-10-28）。
   const pathname = usePathname();
-  // Amazonのセール期間中は上部の帯をセールの告知に譲る（帯が2本並ぶと本文が押し下げられる）
+  // Amazonのセール期間中は出さない（もとはセールの帯に譲るため。帯は 2026-11-28 に廃止。
+  // アプリの帯も10/1〜11/28のクリックは5回と少なく、セール後に出し続けるかはオーナー確認中）
   const saleActive = useAmazonSaleActive();
   const hidden = pathname === "/app" || pathname === "/" || saleActive;
 
