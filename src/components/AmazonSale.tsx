@@ -28,11 +28,6 @@ function until(s: NonNullable<SalePhase>) {
 // サイト上部のセールの帯（AmazonSaleStrip）は 2026-11-28 に廃止（オーナー判断）。
 // 先行セール2日間で帯からの遷移は0回、Amazonへのクリック率もセール前より下がっていたため。
 
-/** セール中はアプリ案内の帯を隠すため、開催中かどうかだけを返す */
-export function useAmazonSaleActive(): boolean {
-  return useSale() !== null;
-}
-
 /**
  * Amazon商品カード（amazon-cards・記事末のAmazon欄）の上に出す告知。
  * 紹介商品が値下がりしているとは言わない。対象かどうかは商品ページで確かめてもらう。
