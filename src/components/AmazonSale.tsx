@@ -1,6 +1,8 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { usePathname } from "next/navigation";
+import Link from "@/components/Link";
 import { currentSale, withTag, type SalePhase } from "@/lib/amazonSale";
 
 /** 閲覧時の日時で開催中のセールを判定する（静的ページでも日付で切り替わる） */
@@ -31,6 +33,7 @@ function until(s: NonNullable<SalePhase>) {
  */
 export function AmazonSaleStrip() {
   const sale = useSale();
+  const pathname = usePathname();
   const [closed, setClosed] = useState(false);
   useEffect(() => {
     if (!sale) return;
@@ -49,20 +52,26 @@ export function AmazonSaleStrip() {
       /* noop */
     }
   };
+  // 行き先は Amazon のセール会場ではなく、記事で紹介した道具の一覧（/items）。
+  // 2026-11-28 オーナー指摘「会場を見るで Amazon に飛ぶ意味がわからない。せめておすすめ商品一覧では？」
+  const onItems = pathname === "/items";
+  const inner = (
+    <>
+      <span className="shrink-0 rounded bg-[#ff9900] px-1.5 py-0.5 text-[10.5px] font-extrabold text-[#232f3e]">SALE</span>
+      <span className="truncate font-bold">{label(sale)}</span>
+      <span className="hidden shrink-0 text-white/70 sm:inline">（{until(sale)}）</span>
+      {!onItems && <span className="shrink-0 font-bold text-[#ffb84d] underline underline-offset-2">おすすめの道具を見る</span>}
+    </>
+  );
   return (
-    <div className="relative flex items-center justify-center gap-2 bg-[#232f3e] px-3 py-2 text-white sm:gap-3">
-      <a
-        href={withTag(sale.sale.url)}
-        target="_blank"
-        rel="sponsored noopener noreferrer"
-        data-placement="sale-strip"
-        className="flex min-w-0 items-center gap-2 text-[12px] sm:text-[13px]"
-      >
-        <span className="shrink-0 rounded bg-[#ff9900] px-1.5 py-0.5 text-[10.5px] font-extrabold text-[#232f3e]">SALE</span>
-        <span className="truncate font-bold">{label(sale)}</span>
-        <span className="hidden shrink-0 text-white/70 sm:inline">（{until(sale)}）</span>
-        <span className="shrink-0 font-bold text-[#ffb84d] underline underline-offset-2">会場を見る</span>
-      </a>
+    <div className="relative flex items-center justify-center gap-2 bg-[#232f3e] px-3 py-2 pr-8 text-white sm:gap-3">
+      {onItems ? (
+        <div className="flex min-w-0 items-center gap-2 text-[12px] sm:text-[13px]">{inner}</div>
+      ) : (
+        <Link href="/items" data-placement="sale-strip" className="flex min-w-0 items-center gap-2 text-[12px] sm:text-[13px]">
+          {inner}
+        </Link>
+      )}
       <button
         type="button"
         onClick={close}
