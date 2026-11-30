@@ -10,6 +10,8 @@
  *   <!-- calendar title="年間カレンダー" -->  | 作業 | 1 | 2 | … | 12 | のMarkdown表  <!-- /calendar -->
  *   <!-- mix title="バランス型" -->           - 素材名 | 割合(数値) ...  <!-- /mix -->
  *   <!-- amazon-cards title="..." -->        （中身は空。frontmatterのamazonProductsを描画） <!-- /amazon-cards -->
+ *       asins="B0XXXX,B0YYYY" を付けると、そのASINの商品だけをその順で出す（1記事に2か所置くとき、
+ *       同じ商品を重複させないため。2026-11-30）。付けなければ従来どおり全件
  *   <!-- figure src="URL" caption="説明" credit="Unsplash / 撮影者" --><!-- /figure -->
  *   <!-- product-cards title="..." own="soil" amazon="true" -->  - **向いている**：… ...  <!-- /product-cards -->
  *       自社商品（soil / hydro / pot）を写真つきの商品カードで出す。箇条書きはその商品の良い点・注意点。
@@ -61,7 +63,7 @@ export type ParsedBlock =
   | { kind: "cards"; title: string; cols: 2 | 3; items: CardItem[] }
   | { kind: "calendar"; title: string; months: string[]; rows: CalendarRow[]; legend: string }
   | { kind: "mix"; title: string; items: MixItem[] }
-  | { kind: "amazon-cards"; title: string; note: string }
+  | { kind: "amazon-cards"; title: string; note: string; asins: string[] }
   | { kind: "product-cards"; title: string; own: OwnProductType | null; showAmazon: boolean; points: KeyFactItem[] }
   | { kind: "figure"; src: string; caption: string; credit: string; align: "wide" | "normal" }
   | { kind: "shop-compare"; title: string; id: string }
@@ -156,7 +158,12 @@ export function parseBlock(name: BlockName, attrs: Record<string, string>, inner
           .filter((x) => x.label && x.ratio > 0),
       };
     case "amazon-cards":
-      return { kind: "amazon-cards", title, note: attrs.note ?? "" };
+      return {
+        kind: "amazon-cards",
+        title,
+        note: attrs.note ?? "",
+        asins: (attrs.asins ?? "").split(/[,\s]+/).map((a) => a.trim()).filter(Boolean),
+      };
     case "product-cards": {
       const own = attrs.own === "soil" || attrs.own === "hydro" || attrs.own === "pot" || attrs.own === "sen" ? attrs.own : null;
       return { kind: "product-cards", title, own, showAmazon: attrs.amazon === "true", points: listItems(innerHtml).map(splitLabelValue) };

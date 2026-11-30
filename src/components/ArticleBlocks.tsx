@@ -275,6 +275,12 @@ function AmazonCards({
   block: Extract<ParsedBlock, { kind: "amazon-cards" }>;
   products: AmazonProduct[];
 }) {
+  // asins が指定されていれば、その商品だけを指定の順で出す（1記事に2か所置くときの重複防止）
+  if (block.asins.length > 0) {
+    products = block.asins
+      .map((a) => products.find((p) => p.asin === a))
+      .filter((p): p is AmazonProduct => !!p);
+  }
   if (products.length === 0) return null;
   const tag = "tokyoplants0f-22";
   return (

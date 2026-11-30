@@ -3,7 +3,7 @@ image: "https://images.unsplash.com/photo-1642509600816-e350437a854b?w=1200&q=80
 title: "ビカクシダの冬越し｜温度管理と水やり頻度の落とし方"
 description: "ビカクシダ（コウモリラン）の冬越し方法を解説。最低耐寒温度、板付け・鉢植え別の置き場所、水やり頻度の落とし方、貯水葉が茶色くなったときの見分け方まで詳しく紹介します。"
 date: "2026-09-02"
-updated: "2026-11-26"
+updated: "2026-11-30"
 category: "guide"
 tags: ["ビカクシダ", "コウモリラン", "冬越し", "水やり", "温度管理"]
 author: "tokyoplants 編集部"
@@ -32,6 +32,16 @@ amazonProducts:
     image: "https://m.media-amazon.com/images/I/519DlkRIg9L._AC_SL200_.jpg"
     note: "朝の霧吹きで、胞子葉をむらなく湿らせられる細かい霧。評価★4.1・レビュー92件（2026-11-10にAmazon商品ページで確認／在庫あり・Prime対象・出荷元と販売元はAmazon.co.jp）"
     price: "¥753"
+  - title: "HaruDesign 植物育成ライト GL-A 6K（E26・22W）"
+    asin: "B0BG1G3WNT"
+    image: "https://m.media-amazon.com/images/I/51NVvKTfgbL._AC_SL200_.jpg"
+    note: "冬の短い日照を補い、ビカクシダに上から光を足せる電球型。★4.5・レビュー386件・在庫あり・出荷元Amazon・販売元HaruDesign（Prime対象・2026-11-25にAmazon商品ページで確認）。350g・22W・Ra98・製品3年保証（商品ページの表示）。PPFDの数値は文字では公表されていない"
+    price: "¥3,376"
+  - title: "BRIM クリップソケット E26（植物育成ライト対応・CS01-BK）"
+    asin: "B0C2JTFF2Y"
+    image: "https://m.media-amazon.com/images/I/61hYCiIfKUL._AC_SL200_.jpg"
+    note: "電球型のライトを棚板や机に挟み、株の近くに寄せて留める。★4.3・レビュー318件・在庫あり・出荷元Amazon（Prime対象・2026-11-25にAmazon商品ページで確認）。支えられる重さは最大約350g（商品ページの表示）"
+    price: "¥2,123"
 ---
 
 # ビカクシダの冬越し｜温度管理と水やり頻度の落とし方
@@ -109,7 +119,7 @@ amazonProducts:
 
 室温の下限と湿度50%前後は温湿度計で確かめ、朝の霧吹きには細かい霧が出るものを使います。
 
-<!-- amazon-cards title="冬の温度・湿度の確認と朝の霧吹きに" -->
+<!-- amazon-cards title="冬の温度・湿度の確認と朝の霧吹きに" asins="B09PYKJ6CS,B0FKMK3MW4" -->
 <!-- /amazon-cards -->
 
 ### 品種別の耐寒性の違い
@@ -125,6 +135,11 @@ amazonProducts:
 流通量の多いビフルカツムは比較的寒さに強い一方、高温多湿を好むリドレイは、ビフルカツムと同じ感覚で管理せず、他の品種より慎重に温度を保ちます。
 
 育成ライトを併用している場合は、日照不足を補いながら温度も安定させやすくなります。詳しい照射距離やPPFDの目安は「[ビカクシダにライトは必要？育成ライトの選び方・設置・照射時間](/guide/platycerium-grow-light-guide)」で解説しています。
+
+これから揃えるなら、電球型のライトをクリップソケットで棚に留めると、株との距離を変えながら使えます。下のライトは本体が約350gで、このソケットの耐荷重表示（最大約350g）に収まります。
+
+<!-- amazon-cards title="冬の日照不足を補うライト" asins="B0BG1G3WNT,B0C2JTFF2Y" -->
+<!-- /amazon-cards -->
 
 ## よくある失敗例
 

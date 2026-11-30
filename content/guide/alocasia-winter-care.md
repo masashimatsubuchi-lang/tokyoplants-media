@@ -3,7 +3,7 @@ image: "https://images.unsplash.com/photo-1763518821406-55caf89c01fb?w=1200&q=80
 title: "アロカシアの冬越し・温度管理完全ガイド"
 description: "アロカシアの冬越しに必要な最低温度を15℃・10℃・5℃の3段階で整理。置き場所と水やりの落とし方、休眠と根腐れの見分け方、品種ごとの耐寒ライン、ハイドロでの冬管理、春の立ち上げまで解説します。"
 date: "2026-09-02"
-updated: "2026-11-26"
+updated: "2026-11-30"
 category: "guide"
 tags: ["アロカシア", "冬越し", "温度管理", "休眠", "冬の管理"]
 author: "tokyoplants 編集部"
@@ -41,6 +41,11 @@ amazonProducts:
     image: "https://m.media-amazon.com/images/I/61uq3Ue7VcL._AC_SL200_.jpg"
     note: "15℃を保ちにくい場所で、鉢を下から温める温度調整つきのマット。評価★4.4・レビュー90件（2026-11-10にAmazon商品ページで確認／在庫あり・Prime対象・Amazon出荷）"
     price: "¥3,540"
+  - title: "BRIM FLORA クリップ式 植物育成ライト 26W 3ヘッド（調光・タイマー付き）"
+    asin: "B0CLD6QSDD"
+    image: "https://m.media-amazon.com/images/I/81nywh0p0lL._AC_SL200_.jpg"
+    note: "窓から離した部屋の中央でも、棚に挟んで光を足せるクリップ式。★4.3・レビュー1,023件・在庫あり・出荷元Amazon・販売元BRIM（Prime対象・2026-11-25にAmazon商品ページで確認）。10段階の調光と3・9・12時間のタイマー付き（商品ページの表示）"
+    price: "¥4,780"
 ---
 
 # アロカシアの冬越し・温度管理完全ガイド
@@ -155,7 +160,7 @@ amazonProducts:
 
 鉢のそばに置く温湿度計と、15℃に届かない場所で鉢を下から温めるマットの例です。
 
-<!-- amazon-cards title="鉢のそばの温度を測る・足りない分を温める" -->
+<!-- amazon-cards title="鉢のそばの温度を測る・足りない分を温める" asins="B09PYKJ6CS,B0FR9CFQ6X" -->
 <!-- /amazon-cards -->
 
 ### 置き場所——日中と夜間で条件が違う
@@ -172,6 +177,11 @@ amazonProducts:
 夜だけ部屋の中央へ移動させるのが理想ですが、毎日は難しいものです。**厚手のカーテンを鉢と窓の間に引く**だけでも、窓際の冷気はかなり遮れます。
 
 床からの冷えを防ぐ鉢スタンドや不織布などは[観葉植物の保温グッズ比較](/review/winter-insulation-goods-for-houseplants)で、部屋の中央に置く場合の補光は[植物育成ライトのおすすめ](/review/plant-light-review)で比較しています。
+
+1〜2鉢に光を足すだけなら、棚や机に挟んで使えるクリップ式が手軽です。調光と、決めた時間で消えるタイマーが本体に付いたものなら、消し忘れを防げます。
+
+<!-- amazon-cards title="部屋の中央に置いた株に光を足す" asins="B0CLD6QSDD" -->
+<!-- /amazon-cards -->
 
 ### 水やり——「乾いてから3〜5日」の測り方
 

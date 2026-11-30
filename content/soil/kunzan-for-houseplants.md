@@ -3,7 +3,7 @@ image: "https://images.unsplash.com/photo-1560713269-4e9527797b8f?w=800&q=80"
 title: "もみ殻くん炭のデメリット5つと入れすぎの境目"
 description: "くん炭のデメリットはアルカリ性・肥料分ゼロ・水に浮く・粉が舞う・品質差の5つ。鉢では培養土全体の1割が境目です。畑と鉢で影響が変わる理由まで解説します。"
 date: "2026-08-27"
-updated: "2026-11-26"
+updated: "2026-11-30"
 category: "soil"
 tags: ["くん炭", "土壌改良", "pH調整"]
 author: "tokyoplants 編集部"
@@ -26,6 +26,16 @@ amazonProducts:
     image: "https://m.media-amazon.com/images/I/71+A6h8GABL._AC_SL200_.jpg"
     note: "鉢では全体の1割までを目安に、ベース用土へ混ぜて使う。評価★4.1・レビュー277件（2026-11-10にAmazon商品ページで確認／在庫あり（残り12点）・Prime対象・出荷元と販売元はAmazon.co.jp）"
     price: "¥1,217"
+  - title: "刀川平和農園 平和 赤玉土 小粒 14L"
+    asin: "B00BT5VRRA"
+    image: "https://m.media-amazon.com/images/I/71+lUX3pMRL._AC_SL200_.jpg"
+    note: "上の2つの配合例で4割を占める、赤玉土の小粒。評価★4.4・レビュー293件（2026-11-11にAmazon商品ページで確認／在庫あり・Prime対象・出荷元と販売元はAmazon.co.jp）"
+    price: "¥1,043"
+  - title: "サンアンドホープ パーライト 5L"
+    asin: "B0FN7QL8JY"
+    image: "https://m.media-amazon.com/images/I/517JqeUVVLL._AC_SL200_.jpg"
+    note: "配合例の2〜3割に入れる、pHをほぼ動かさない排水材。評価★4.2・レビュー15件（2026-11-11にAmazon商品ページで確認／在庫あり・Prime対象・出荷元と販売元はAmazon.co.jp）"
+    price: "¥704"
   - title: "アストロ 折りたたみ式防水園芸シート Mサイズ 約100×100cm"
     asin: "B087D4Y4WX"
     image: "https://m.media-amazon.com/images/I/617YEDi9s4L._AC_SL200_.jpg"
@@ -276,9 +286,9 @@ amazonProducts:
 5. **余りは密閉して保管する**：吸湿するとカビの原因になる。袋の口を閉じて湿気の少ない場所に置く
 <!-- /steps -->
 
-配合に使うくん炭と、ベランダで粉や土を広げずに作業するための敷物です。
+上の配合例を作るなら、くん炭のほかに、どちらの配合例にも入る赤玉土とパーライトが要ります。配合の素材と、ベランダで粉や土を広げずに作業するための敷物です。
 
-<!-- amazon-cards title="くん炭と、配合作業の敷物" -->
+<!-- amazon-cards title="配合例の素材と、作業の敷物" -->
 <!-- /amazon-cards -->
 
 ### pH調整目的で使う場合
