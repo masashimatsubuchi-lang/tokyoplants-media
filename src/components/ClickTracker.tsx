@@ -18,6 +18,15 @@ import { trackEvent as send } from "@/lib/track";
 //   character_note_view { character, note_type, article_slug }   注釈が画面に50%以上入った時に1回
 //   home_variant_select { placement }                             トップの自社商品カードで色・容量を選んだ時（CollectionCard が送る）
 //   contact_submit      { placement }                             問い合わせフォームの送信成功（ContactForm が送る。placement＝種別）
+//   amazon_menu_open / amazon_middle_click / ec_menu_open / ec_middle_click
+//                       { asin, link_path, placement, article_slug }
+//                       Amazon・EC へのリンクを click 以外で開こうとした操作（2026-11-30 追加）。
+//                       menu＝contextmenu（右クリック・Android の長押しメニュー）、middle＝中ボタンの auxclick。
+//                       GA4 に新しいカスタムディメンションを足さずに集計できるよう、種類と開き方はイベント名で分ける。
+//                       メニューを開いただけで開かなかった場合も数えるので「開いた回数」ではなく上限の目安。
+//                       amazon_click が Amazon アソシエイトのクリック数の約4割しかない原因を切り分けるため、
+//                       既存の ec_click / amazon_click とは別の名前にして数字を混ぜない。iOS Safari の長押しは
+//                       contextmenu が出ないため、ここでも数えられない
 //
 // placement は各コンポーネントが URL に付ける utm_content（inline / bottom / shop-banner）を
 // そのまま使う。付いていないリンク（本文中のテキストリンク等）は "text"。
@@ -68,12 +77,43 @@ function handleClick(e: MouseEvent) {
   }
 }
 
+function outboundInfo(anchor: HTMLAnchorElement) {
+  let url: URL;
+  try {
+    url = new URL(anchor.href, window.location.href);
+  } catch {
+    return null;
+  }
+  const host = url.hostname;
+  if (host === "www.tokyoplants.com" || host === "tokyoplants.com") {
+    return { type: "ec", params: { asin: "", link_path: url.pathname, placement: url.searchParams.get("utm_content") || "text" } };
+  }
+  if (host.endsWith("amazon.co.jp") || host.endsWith("amzn.to") || host.endsWith("amzn.asia")) {
+    const asin = url.pathname.match(/\/dp\/([A-Z0-9]{10})/)?.[1] || "";
+    return { type: "amazon", params: { asin, link_path: url.pathname, placement: anchor.dataset.placement || "text" } };
+  }
+  return null;
+}
+
+function handleAltOpen(e: MouseEvent) {
+  // auxclick は中ボタン（button 1）だけ。右ボタンの auxclick は contextmenu と重複するので数えない
+  if (e.type === "auxclick" && e.button !== 1) return;
+  const anchor = (e.target as Element | null)?.closest?.("a[href]") as HTMLAnchorElement | null;
+  if (!anchor) return;
+  const info = outboundInfo(anchor);
+  if (!info) return;
+  const how = e.type === "contextmenu" ? "menu_open" : "middle_click";
+  send(`${info.type}_${how}`, { ...info.params, article_slug: articleSlug() });
+}
+
 export default function ClickTracker() {
   // App Router のクライアント遷移でも注釈を観測し直すため pathname に依存させる
   const pathname = usePathname();
 
   useEffect(() => {
     document.addEventListener("click", handleClick, true);
+    document.addEventListener("auxclick", handleAltOpen, true);
+    document.addEventListener("contextmenu", handleAltOpen, true);
 
     // キャラクター注釈の表示計測（要素ごとに1回だけ）
     let observer: IntersectionObserver | null = null;
@@ -98,6 +138,8 @@ export default function ClickTracker() {
 
     return () => {
       document.removeEventListener("click", handleClick, true);
+      document.removeEventListener("auxclick", handleAltOpen, true);
+      document.removeEventListener("contextmenu", handleAltOpen, true);
       observer?.disconnect();
     };
   }, [pathname]);
