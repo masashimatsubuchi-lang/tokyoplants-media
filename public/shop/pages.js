@@ -92,6 +92,8 @@
     '.tp-tw-card em{display:block;margin:2px 0 4px;font:700 17px/1.3 var(--tp-font);font-style:normal}',
     '.tp-tw-card small{display:block;font:400 12px/1.5 var(--tp-font);color:var(--tp-muted,#6e6e73)}',
     '.tp-tw-card.is-cur{border-color:var(--tp-green,#22614c)}',
+    '.tp-tw-card.is-pop{border-color:#c9a227;box-shadow:0 2px 10px rgba(201,162,39,.18)}',
+    '.tp-tw-pop{display:inline-block;margin-left:6px;padding:2px 7px;border-radius:999px;background:#c9a227;color:#fff;font:700 10px/1.5 var(--tp-font);vertical-align:2px}',
     '.tp-tw-card i{position:absolute;top:10px;right:10px;font:600 10px/1 var(--tp-font);font-style:normal;padding:4px 6px;border-radius:999px;background:var(--tp-green,#22614c);color:#fff}',
     '.tp-tw-fact{margin:12px 0 0;font:400 12px/1.6 var(--tp-font);color:var(--tp-muted,#6e6e73)}',
     '.tp-tw-pick{margin:4px 0 20px;padding:14px;border:1.5px solid var(--tp-line,#e3e3e0);border-radius:14px;font-family:var(--tp-font)}',
@@ -460,7 +462,7 @@
   var TOWEL = { '135803882': 1, '164675173': 3, '164675181': 6, '164675194': 8 };
   var TOWEL_SETS = [
     { id: '135803882', n: 1, label: '1枚', price: 2000, note: '送料500円' },
-    { id: '164675173', n: 3, label: '3枚', price: 5000, note: '1,000円お得・送料500円' },
+    { id: '164675173', n: 3, label: '3枚', price: 5000, note: '1,000円お得・送料500円', pop: true }, // 直近30日（〜2026-11-30）のタオルの購入でいちばん多い（3枚11件・1枚9件）
     { id: '164675181', n: 6, label: '6枚', price: 10000, note: '2,000円お得・送料無料' },
     { id: '164675194', n: 8, label: '全8種', price: 12800, note: '3,200円お得・送料無料' }
   ];
@@ -512,7 +514,8 @@
     cmp.innerHTML = '<b class="tp-tw-h">まとめ買いがお得</b>' +
       '<p class="tp-tw-lead">自分用に1枚、贈り物に2枚。キッチン・洗面所・洗い替えに。</p>' +
       '<div class="tp-tw-cards">' + TOWEL_SETS.map(function (s) {
-        var body = '<span>' + s.label + '</span><em>¥' + s.price.toLocaleString() + '</em><small>' + s.note + '</small>';
+        var body = '<span>' + s.label + (s.pop ? '<b class="tp-tw-pop">いちばん人気</b>' : '') + '</span><em>¥' + s.price.toLocaleString() + '</em><small>' + s.note + '</small>';
+        if (s.pop && s.id !== id) return '<a class="tp-tw-card is-pop" href="' + base + '/items/' + s.id + '">' + body + '</a>';
         return s.id === id ? '<div class="tp-tw-card is-cur" aria-current="page">' + body + '<i>表示中</i></div>'
           : '<a class="tp-tw-card" href="' + base + '/items/' + s.id + '">' + body + '</a>';
       }).join('') + '</div>' +
@@ -1727,6 +1730,71 @@
     });
   }
 
+  // ===== 商品ページ下の「ほかのアイテム」カード列（2026-11-30） =====
+  // タオル（広告からの入口）→ 植物モチーフの身につけるもの・飾るもの、植物 → 鉢（Sen・MOCHI POT）。
+  // 価格は手書き。商品の価格を変えたらここも直す。売り切れの商品（ラグなど）は載せない。
+  // 押されたら GA4（ショップ G-TZ5ML4HS7P）に xsell_click を送る（link_text＝商品名、link_url＝行き先、どの列かは placement）。
+  var XS_CSS = '.tp-xs{margin:26px 0 8px;font-family:var(--tp-font);color:var(--tp-ink,#1d1d1f)}' +
+    '.tp-xs h2{margin:0;font:700 17px/1.4 var(--tp-font)}' +
+    '.tp-xs p{margin:4px 0 12px;font:400 13px/1.6 var(--tp-font);color:var(--tp-muted,#6e6e73)}' +
+    '.tp-xs-row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}' +
+    '.tp-xs-row a{display:block;background:#fff;border-radius:14px;overflow:hidden;text-decoration:none;color:inherit;box-shadow:0 1px 6px rgba(0,0,0,.05)}' +
+    '.tp-xs-row img{display:block;width:100%;aspect-ratio:1/1;object-fit:cover;background:#f2f2f0}' +
+    '.tp-xs-row span{display:block;padding:9px 11px 0;font:600 10.5px/1.4 var(--tp-font);letter-spacing:.04em;color:var(--tp-green,#22614c)}' +
+    '.tp-xs-row b{display:block;padding:2px 11px 0;font:700 13px/1.45 var(--tp-font)}' +
+    '.tp-xs-row em{display:block;padding:4px 11px 11px;font:600 13px/1.4 var(--tp-font);font-style:normal;color:var(--tp-muted,#4d4d52)}' +
+    '@media (max-width:767px){.tp-xs-row{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -16px;padding:0 16px 6px;scrollbar-width:none}' +
+    '.tp-xs-row::-webkit-scrollbar{display:none}.tp-xs-row a{flex:0 0 42%;scroll-snap-align:start}}';
+  function xsellRow(detail, place, title, lead, cards, after) {
+    if (!detail || detail.querySelector('.tp-xs')) return;
+    if (!document.getElementById('tp-xs-css')) {
+      var css = document.createElement('style');
+      css.id = 'tp-xs-css';
+      css.textContent = XS_CSS;
+      document.head.appendChild(css);
+    }
+    var sec = document.createElement('section');
+    sec.className = 'tp-xs';
+    sec.innerHTML = '<h2>' + title + '</h2><p>' + lead + '</p><div class="tp-xs-row">' + cards.map(function (c) {
+      return '<a href="' + base + c.path + '" data-xs="' + place + '"><img src="' + c.img + '" alt="' + esc(c.name) + '" loading="lazy">' +
+        '<span>' + c.kind + '</span><b>' + esc(c.name) + '</b><em>' + c.price + '</em></a>';
+    }).join('') + '</div>';
+    sec.addEventListener('click', function (e) {
+      var a = e.target.closest && e.target.closest('a[data-xs]');
+      if (!a || typeof window.gtag !== 'function') return;
+      window.gtag('event', 'xsell_click', { send_to: 'G-TZ5ML4HS7P', placement: a.dataset.xs, link_url: a.href, link_text: a.querySelector('b').textContent, transport_type: 'beacon' });
+    });
+    // 商品説明（テーマの .tp-pdp-traits）の前（after なら後ろ）。無ければ購入ボタンの欄の後ろ
+    var traits = detail.querySelector('.tp-pdp-traits');
+    var buy = detail.querySelector('.purchaseButton');
+    if (traits) traits.parentNode.insertBefore(sec, after ? traits.nextSibling : traits);
+    else if (buy) buy.parentNode.insertBefore(sec, buy.nextSibling);
+  }
+
+  // タオルのページ（単品・各セット）。オーナー「SISHICRAFT や靴下などインテリアやアパレルと相性が良さそう」
+  function towelXsell() {
+    var id = (path.match(/^\/items\/(\d+)/) || [])[1];
+    if (!TOWEL[id]) return;
+    xsellRow(document.querySelector('.item-detail-inner'), 'towel', '植物モチーフを、ほかにも', '身につけるもの、飾るもの。タオルと同じ、観葉植物の葉から。', [
+      { path: '/items/164953353', img: BIMG('1b550b392d943efbec3dbf2fcbc2d7ff.png', 480), kind: 'SOCKS', name: 'モンステラの靴下', price: '¥2,000' },
+      { path: '/items/146918176', img: BIMG('1cb729aed1faab6850569c283848c132.jpg', 480), kind: 'SISHICRAFT', name: '斑入りモンステラのキーホルダー', price: '¥8,000' },
+      { path: '/items/143263775', img: BIMG('b95a9fd58a66c79ec04b0c3882a26d3f.jpg', 480), kind: 'SISHICRAFT', name: '革でつくった斑入りモンステラ', price: '¥19,800' },
+      { path: '/items/146918957', img: BIMG('0ee539c93ad26822696152c2d7bb7d38.jpg', 480), kind: 'SISHICRAFT', name: '斑入りモンステラのしおり', price: '¥8,000' }
+    ]);
+  }
+
+  // 植物のページ（商品名の最後が「｜観葉植物」）。鉢をあわせて見てもらう
+  function plantPots() {
+    var id = (path.match(/^\/items\/(\d+)/) || [])[1];
+    if (!id || SEN[id] || TOWEL[id]) return;
+    if (!/[｜|│]\s*観葉植物\s*$/.test(document.title.split(' | tokyoplants')[0])) return;
+    xsellRow(document.querySelector('.item-detail-inner'), 'plant', '飾る鉢も、いっしょに', '届いた株を、そのまま部屋の主役に。', [
+      { path: '/items/166998845', img: SEN_IMG + 'pot-s-bk.jpg', kind: 'Sen', name: 'ローリーポット S', price: '¥2,600' },
+      { path: '/items/166998875', img: SEN_IMG + 'pot-m-gy.jpg', kind: 'Sen', name: 'ローリーポット M', price: '¥3,800' },
+      { path: '/items/140571906', img: BIMG('b9f874ba39df50583db2361153a390c1.png', 480), kind: 'MOCHI POT', name: 'モチポット・3号', price: '¥1,500' }
+    ], true); // 植物の説明・育て方の目安を先に読んでもらうため、説明の後ろ
+  }
+
   function run() {
     menuPots();
     if (path === '/') { pickSocks(); pickSishi(); pickSen(); collSen(); pickOrder(); topClickTracking(); }
@@ -1746,7 +1814,7 @@
     })(0);
     // ソックス・SISHICRAFT: テーマが説明文を節に分け終えてから（.tp-acc ができてから）動かす
     if (/^\/items\/\d+/.test(path)) (function waitSocks(t) {
-      if (document.querySelector('.item-detail-inner .tp-acc') || t > 40) { socksPage(); sishiPage(); senPage(); senAccPage(); richPage(); plantCarePage(); itemSeo(); }
+      if (document.querySelector('.item-detail-inner .tp-acc') || t > 40) { socksPage(); sishiPage(); senPage(); senAccPage(); richPage(); plantCarePage(); towelXsell(); plantPots(); itemSeo(); }
       else setTimeout(function () { waitSocks(t + 1); }, 100);
     })(0);
   }
