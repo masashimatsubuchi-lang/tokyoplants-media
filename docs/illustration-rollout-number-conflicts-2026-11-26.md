@@ -1,72 +1,74 @@
 # 図解の導入中に見つかった数値の食い違い（2026-11-26、未修正）
 
 図解を入れる作業の途中で、記事執筆部が気づいたものです。どれもまだ直していません。
+
+**2026-12-01 追記：一覧の全項目に印を付けた（✅修正済み／⏸要オーナー判断／❓一次情報で確認できず）。印のない項目は残っていない。**
 後で校正部が一次情報で確かめてから、まとめて直します。
 
 ## 温度
 
-### ステファニア・エレクタ（species/stephania-erecta）
+### ✅ 2026-11-27修正 ステファニア・エレクタ（species/stephania-erecta）
 - 休眠に入る温度が「15℃を下回ると」と「10℃以下」の2通りある。
 - 図は10℃（要点まとめ・FAQ）に合わせた。
 
-### アロカシア・ヴェノム（species/alocasia-venom）
+### ✅ 2026-11-27修正 アロカシア・ヴェノム（species/alocasia-venom）
 - まとめは「18℃以上を通年」。
 - 基本情報・callout・カレンダーは「15℃以上」。
 - 冬越し記事は「目標15℃、理想18℃」。
 
-### リドレイの冬の温度
+### ✅ 2026-11-27修正 リドレイの冬の温度
 - platycerium-winter-care：15℃以上。
 - winter-hardiness-ranking：安全圏18℃以上。
 
-### ビフルカツム（species/platycerium-ridleyi 112行目）
+### ✅ 2026-11-27修正 ビフルカツム（species/platycerium-ridleyi 112行目）
 - 「0℃近くまで耐える個体もある」。
 - ほかの記事はすべて5℃。
 
-### バールマルクス・フレームの生育適温
+### ❓ 一次情報で確認できず バールマルクス・フレームの生育適温
 - 18〜30℃。
 - 流通名「バールマルクス」の図鑑は20〜30℃。
 
 ## PPFD
 
-### 観葉植物の目安の下限（review/plant-light-review）
+### ✅ 2026-11-27修正 観葉植物の目安の下限（review/plant-light-review）
 - 本文は50〜150。
 - FAQは30〜150。
 
-### 斑入り品種の目安
+### ✅ 2026-11-27修正 斑入り品種の目安
 | 記事 | 値 |
 |---|---|
 | bar-type | 100〜200 |
 | plant-light-review | 150〜350 |
 | monstera-grow-light-guide（斑入りモンステラ） | 200〜350 |
 
-### モンステラ・ミント
+### ✅ 2026-11-27修正 モンステラ・ミント
 | 記事 | PPFD | 照射時間 |
 |---|---|---|
 | monstera-grow-light-guide | 200〜400 | 8〜12時間 |
 | species/monstera-mint | 200〜350 | 12〜14時間 |
 
-### 天井照明（review/cheap-grow-light-check）
+### ✅ 2026-11-27修正 天井照明（review/cheap-grow-light-check）
 - 「PPFD 5〜12で必要量の1/10以下」とある。
 - 低光量種の30〜80と比べると、1/10以下とまでは言えない。
 
 ## ライトの記事
 
-### review/brim-grow-light-comparison
+### ✅ 2026-12-01修正 review/brim-grow-light-comparison
 - FAQは「50cmより遠い実測値は非公表」。
 - 本文は「40cmより遠い位置は公表値がない」。
 - FLORA「1ヘッドあたり9〜12W」は、3ヘッド26W（約8.7W）とずれる。
 
-### guide/anthurium-grow-light-guide
+### ✅ 2026-12-01修正 guide/anthurium-grow-light-guide
 - key-facts・まとめの設置距離は30〜70cm。
 - 本文の表にはパネル型50〜80cmがある。
 
 ## 用土・水やり
 
-### アロカシア・ヴェノム
+### ✅ 2026-11-27修正 アロカシア・ヴェノム
 - 結論3は「水苔単植え」。
 - 早見表・水やりの節は無機系培地。
 
-### guide/no-drainage-hole-pot-guide
+### ✅ 2026-12-01修正 guide/no-drainage-hole-pot-guide
 
 **水の量の基準が3通りある**
 - 通常の1/3〜1/2
@@ -78,21 +80,21 @@
 - 直後の「層を分けず統一」と矛盾する。
 
 ## そのほか
-- platycerium-winter-care にキャラクター注釈が1つもない（2〜4箇所が必須）。
+- ✅ 2026-12-01修正 platycerium-winter-care にキャラクター注釈が1つもない（2〜4箇所が必須）。→ シャディとクロを1つずつ追加。
 
 ## 21〜35位で見つかったもの
 
-### 根の切り方（guide/how-to-trim-roots-when-repotting）
+### ✅ 2026-12-01修正 根の切り方（guide/how-to-trim-roots-when-repotting）
 - 迷う根の扱いが逆になっている。
   - 結論：「迷う根は残す」。
   - FAQ：「疑わしい根はすべて切除」。
 - シェフレラの根腐れ記事の手順3は「迷う根は切る」（根腐れの株の話）。
 
-### ハイドロから土へ（guide/hydroculture-to-soil-transition）
+### ✅ 2026-11-27修正 ハイドロから土へ（guide/hydroculture-to-soil-transition）
 - 要点まとめ：「室温20℃前後」。
 - FAQ：「気温20℃以上が安定」。
 
-### ガジュマルの土（soil/best-soil-for-gajumaru）
+### ✅ 2026-12-01修正 ガジュマルの土（soil/best-soil-for-gajumaru）
 植え替えの適期が3通りある。
 | 箇所 | 適期 |
 |---|---|
@@ -100,7 +102,7 @@
 | この記事のFAQ Q4 | 5〜9月 |
 | guide/gajumaru-winter-care | 5〜6月 |
 
-### ベゴニア・パボニナ（species/begonia-pavonina）
+### ✅ 2026-11-27修正 ベゴニア・パボニナ（species/begonia-pavonina）
 - 適温が2通りある。
   - key-facts・温度節：18〜25℃
   - 健全性の節・まとめ：15〜25℃
@@ -108,7 +110,7 @@
   - key-facts・結論・温度節：30℃
   - トラブル節：28℃超で萎れる
 
-### 水苔（soil/sphagnum-moss-recommended）
+### ✅ 2026-11-26修正（前回分） 水苔（soil/sphagnum-moss-recommended）
 戻したあとの量が、本文の表と商品の表示で大きく違う。
 | 箇所 | 150g | 500g |
 |---|---|---|
@@ -117,42 +119,42 @@
 - ワロクアーナム記事は約12L。
 - 優先度：高（量の比較なので、購入判断に直結する）
 
-### 多肉の土（soil/best-soil-for-succulents）
+### ✅ 2026-12-01修正 多肉の土（soil/best-soil-for-succulents）
 水が抜けきる時間が3通りある。
 - 結論：数秒〜数分
 - stats：数分
 - クロの注釈：数分〜数十分
 
-### ワロクアーナム（guide/anthurium-warocqueanum-care-guide）
+### ✅ 2026-12-01修正 ワロクアーナム（guide/anthurium-warocqueanum-care-guide）
 - 見出しは「3つの選択肢」だが、表の方法は4つある。
 
-### ビカクシダの冬越し（guide/platycerium-winter-care）
+### ✅ 2026-12-01修正 ビカクシダの冬越し（guide/platycerium-winter-care）
 - 結論・まとめは「水やりの間隔を夏の1.5〜2倍に」、または「頻度を半分以下に」。
 - 水やりの節は「週2〜3回 → 週1回〜10日に1回」で、3倍以上の差になる。
 
 ## 36〜55位で見つかったもの
 
-### モスポール（review/moss-pole-comparison）
+### ✅ 2026-11-26修正（前回分） モスポール（review/moss-pole-comparison）
 - 要約・本文：ポールの長さは「株高＋50cm以上、加えて鉢に挿す10〜15cm」。
 - 長さの表：小株（4〜5号鉢）に40〜60cm。
 - 株高20cmでも計算上は80cm前後になり、表と合わない。
 - 優先度：高（購入するサイズの判断に直結する）。
 
-### パキラの土（soil/best-soil-for-pachira）
+### ✅ 2026-12-01修正 パキラの土（soil/best-soil-for-pachira）
 - FAQ Q2：「赤玉土4〜5割」。
 - 配合レシピ：4割（多湿環境向けは3割）。5割の配合はない。
 
-### 鉢を台で浮かせる高さ（記事間の食い違い）
+### ✅ 2026-12-01修正 鉢を台で浮かせる高さ（記事間の食い違い）
 - guide/monstera-winter-care：「10〜20cm浮かせる」と書いている。
 - 同じ箇所からのリンク先（review/winter-insulation-goods-for-houseplants）：
   - 商品の高さは5cmと2.3cm。
   - 本文は「数cm」。
 
-### 植え替え適期の表に抜けている月
+### ✅ 2026-12-01修正 植え替え適期の表に抜けている月
 - ウンベラータ：10月がない。
 - カラテア：9〜10月がない。
 
-### 室内に入れる時期（guide/bringing-plants-indoors-timing）のグループ表
+### ✅ 2026-11-26修正（前回分） 室内に入れる時期（guide/bringing-plants-indoors-timing）のグループ表
 耐寒性ランキングと区分・値が食い違っている。図には入れていない。
 
 | 植物 | この記事のグループ表 | 耐寒性ランキング |
@@ -163,16 +165,16 @@
 
 - 優先度：高。取り込みが遅れると枯れる。
 
-### ブラックベルベット（species/alocasia-black-velvet）
+### ✅ 2026-12-01修正 ブラックベルベット（species/alocasia-black-velvet）
 切り口の扱いが、記事の中で逆になっている。
 - 根腐れの対処：「切り口に薬剤を塗らず」
 - 株分けの手順：「切り口を殺菌処理」
 
-### ジュエルオーキッドの冬越し（guide/jewel-orchid-winter-care）
+### ✅ 2026-12-01修正 ジュエルオーキッドの冬越し（guide/jewel-orchid-winter-care）
 - stats：「10日｜生育期の2〜3倍まで延ばす」。
 - 水やり表：生育期は「7日に1回」。10日は約1.4倍にしかならない。
 
-### アロカシアのハイドロ（guide/alocasia-hydroculture）
+### ✅ 2026-12-01修正 アロカシアのハイドロ（guide/alocasia-hydroculture）
 - 切り口を乾かす時間が2通りある。
   - ステップ2：30分〜1日
   - ステップ3：1〜2時間
@@ -180,7 +182,7 @@
   - 「水が完全になくなったら」
   - 「日数で管理」
 
-### カウィーサキ（guide/stephania-kaweesakii-complete-guide）
+### ✅ 2026-11-27修正 カウィーサキ（guide/stephania-kaweesakii-complete-guide）
 - 室内へ取り込む時期が2通りある。
   - 第3章：15℃を「下回るようになったら」
   - まとめ：15℃を「下回る前に」
@@ -188,7 +190,7 @@
   - 第3章：「土全体がしっとり」
   - 第5章：「表面が濡れる程度」
 
-### 秋の水やり（guide/autumn-watering-frequency）
+### ✅ 2026-12-01修正 秋の水やり（guide/autumn-watering-frequency）
 - 時期の区切りが重なっている。
   - 「10月中旬〜11月」
   - callout：「11月下旬から冬へ」
@@ -196,7 +198,7 @@
 
 ## 56〜75位で見つかったもの
 
-### アロカシア育て方（guide/alocasia-care-guide）
+### ✅ 2026-12-01修正 アロカシア育て方（guide/alocasia-care-guide）
 - 冬の水やり間隔
   - まとめ・表：10〜30日
   - FAQ：14〜30日
@@ -204,7 +206,7 @@
   - まとめ：3〜6日
   - 表：春3〜7日・夏2〜6日
 
-### ベルコーサム（species/philodendron-verrucosum）
+### ✅ 2026-11-27修正 ベルコーサム（species/philodendron-verrucosum）
 近縁種の比較表の適温が、各種の専用記事と合わない。
 | 種 | 比較表 | 専用記事 |
 |---|---|---|
@@ -214,7 +216,7 @@
 
 本文の「他のビロード系より3℃低い」も、この比較表を根拠にしている。
 
-### 底面給水（guide/bottom-watering-houseplants）
+### ✅ 2026-12-01修正 底面給水（guide/bottom-watering-houseplants）
 - 換水の頻度が合わない。
   - 手順4：夏3〜5日、冬1〜2週間
   - 失敗例・メリット：1〜2週間に1回
@@ -223,18 +225,18 @@
   - 失敗例・まとめ：1/4以下
 - 文意が取りにくい：「容器の水がなくなるまで植物は水を吸い続けません」
 
-### 土からハイドロへ（guide/soil-to-hydroculture-transition）
+### ✅ 2026-12-01修正 土からハイドロへ（guide/soil-to-hydroculture-transition）
 - 8月の換水がずれている。
   - カレンダー：週1回程度
   - 本文：「週1回に増やして」
 - 冒頭の「失敗の9割は〜」は根拠のない数字。
 
-### ユッカ（species/yucca-elephantipes）
+### ✅ 2026-12-01修正 ユッカ（species/yucca-elephantipes）
 取り込みの時期の書き方がずれている。
 - description：最低気温10℃を切る頃
 - 本文：10℃で準備を始め、5℃を下回る前に取り込み終える
 
-### ラフィドフォラ・テトラスペルマ
+### ✅ 2026-12-01修正 ラフィドフォラ・テトラスペルマ
 - 水挿しで発根するまでの期間
   - 図鑑：2〜3週間
   - 育て方記事・冬越し記事：2〜4週間
@@ -242,42 +244,42 @@
   - 表：乾いてから1〜2日後
   - 146行目：乾いたらすぐ
 
-### フロリダビューティー（species/philodendron-florida-beauty）
+### ✅ 2026-12-01修正 フロリダビューティー（species/philodendron-florida-beauty）
 - 理想の置き場所に「西向きのカーテン越し」がある一方、温度の節は「真夏の西日は避けて」。
 
 ## 76〜95位で見つかったもの
 
-### ウィリンキー（species/platycerium-willinckii）
+### ✅ 2026-12-01修正 ウィリンキー（species/platycerium-willinckii）
 - 子株を分ける目安が2通りある。
   - トラブル節：貯水葉3枚以上
   - 増やし方の節：2〜3枚以上
 
-### エルチョコレッド（species/philodendron-el-choco-red）
+### ✅ 2026-11-27修正 エルチョコレッド（species/philodendron-el-choco-red）
 - 「日本の一般的な室内（40〜60%）でも育てられます」とある。
 - 湿度50%以上を目標とするルールと照らして、書き方を確認する。
 
-### リドレイのPPFD（優先度：高）
+### ✅ 2026-11-27修正 リドレイのPPFD（優先度：高）
 - 図鑑（species/platycerium-ridleyi）：150〜300。
 - ライト記事（guide/platycerium-grow-light-guide）の図と本文：300〜500。
 - 2つの範囲は重ならない。ライト記事の図は、ライト記事の本文から作ったもの。
 
-### ステファニアの芽吹きの温度
+### ✅ 2026-11-27修正 ステファニアの芽吹きの温度
 - 冬越しの記事と guide/stephania-dormancy-and-sprouting：20℃以上。
 - guide/stephania-kaweesakii-care の201行目：「15℃以上の日が続くまで」。
 
-### グロリオーサム（species/philodendron-gloriosum）の湿度
+### ✅ 2026-11-27修正 グロリオーサム（species/philodendron-gloriosum）の湿度
 - 理想は60〜80%、トラブル表の対処欄は「60〜70%に上げ」。
 - 50%を下回ったときの症状が箇所によって違う。
   - key-facts：葉縁が枯れる
   - stats：新葉が展開不良
 
-### ステファニアの適温（属と種の食い違い）
+### ✅ 2026-11-27修正 ステファニアの適温（属と種の食い違い）
 | 記事 | 生育適温 | 休眠に入る温度 |
 |---|---|---|
 | species/genus-stephania | 22〜30℃ | 15℃を下回ると |
 | species/stephania-erecta | 15〜35℃ | 10℃以下 |
 
-### ノビリス（species/alocasia-nobillis）
+### ✅ 2026-11-27修正 ノビリス（species/alocasia-nobillis）
 - 適温
   - ノビリス：20〜28℃
   - 母種（species/alocasia-sanderiana）：18〜30℃
@@ -285,18 +287,18 @@
   - 用土の節：5〜6月
   - トラブルのカード：5〜8月
 
-### 土の乾き具合（soil/how-to-check-soil-dryness）
+### ✅ 2026-12-01修正 土の乾き具合（soil/how-to-check-soil-dryness）
 指で確かめられる深さが2通りある。
 - stats：約3cm
 - 結論・カード：2〜3cm
 
-### 根腐れの科学（research/root-rot-mechanism-science）
+### ✅ 2026-12-01修正 根腐れの科学（research/root-rot-mechanism-science）
 ファクトチェックの候補。
 - 「38 ATP」は古い理論値。現在は約30〜32とされることが多い。
 - AFPの概算値とフェーズの期間に出典がない。
 - 「壊死した根細胞がエチレンを大量に放出」は要確認。
 
-### ビロード系アンスリウムの比較（species/velvet-anthurium-types-comparison）
+### ✅ 2026-11-27修正 ビロード系アンスリウムの比較（species/velvet-anthurium-types-comparison）
 - フォルゲティの葉の形が、個別記事と根本から違う。優先度：高（同定の誤りの疑い）。
   - この記事：細長い披針形、魚骨状の銀脈、20〜45cm
   - species/anthurium-forgetii：丸い盾状（頂裂なし）、シルバーの斑点、15〜30cm
@@ -307,29 +309,29 @@
   - この記事：常時80%以上
   - 専用記事：70〜80%以上
 
-### アズラニー（species/alocasia-azlanii）
+### ✅ 2026-11-27修正 アズラニー（species/alocasia-azlanii）
 - トラブル欄「冬に葉が全部落ちた」の原因と対処が噛み合わない。
   - 原因：低温による休眠
   - 対処：18℃以上を保って春を待つ
 
 ## 96〜115位で見つかったもの
 
-### ピレアの育て方（guide/pilea-peperomioides-care）
+### ✅ 2026-12-01修正 ピレアの育て方（guide/pilea-peperomioides-care）
 子株を切り分ける基準が、箇所によって違う。
 - 結論・まとめ：根が3〜5cm以上
 - STEP1：子株の高さが3〜5cmで、根が1〜2本
 
-### タイマー記事のSwitchBot プラグミニ（review/grow-light-timer-smart-plug-comparison）
+### ✅ 2026-12-01修正 タイマー記事のSwitchBot プラグミニ（review/grow-light-timer-smart-plug-comparison）
 frontmatter と本文のカードで、価格と件数が違う。
 - frontmatter：¥3,780・619件
 - 本文のカード：¥3,402・602件
 
-### キャラクター注釈が規定（2〜4箇所）に足りない記事
+### ✅ 2026-12-01修正 キャラクター注釈が規定（2〜4箇所）に足りない記事
 - guide/pilea-peperomioides-care：なし
 - species/pilea-peperomioides：なし
 - guide/drastic-pruning-plant-rescue：1箇所
 
-### 冬の部屋の置き場所マップ（guide/winter-placement-room-map）
+### ✅ 2026-11-26修正（前回分） 冬の部屋の置き場所マップ（guide/winter-placement-room-map）
 優先度：高。取り込み時期の記事と同じ型のずれで、記事をまたいで揃っていない。
 
 **グループ分けが耐寒性ランキングと違う**
@@ -345,7 +347,7 @@ frontmatter と本文のカードで、価格と件数が違う。
 - 配置の表：10℃（理想は15℃以上）
 - 手順3：10℃ライン（できれば13℃）
 
-### ⚠️ ビカクシダ「胞子葉の向きで光の過不足がわかる」は根拠が確認できない（優先度：最高）
+### ✅ 2026-11-26修正（前回分） ⚠️ ビカクシダ「胞子葉の向きで光の過不足がわかる」は根拠が確認できない（優先度：最高）
 記事によって説明が逆になっている。
 - guide/platycerium-grow-light-guide（key-facts・シャディの注釈）、guide/platycerium-placement-guide：垂れる＝光は足りている、立ち上がる＝光不足。
 - species/platycerium-bifurcatum：光量不足で胞子葉が間延びして垂れる。
@@ -357,32 +359,32 @@ frontmatter と本文のカードで、価格と件数が違う。
 
 ### 96〜115位で見つかったもの（続き）
 
-#### 配合を混ぜる記事（soil/how-to-mix-soil-for-houseplants）
+#### ✅ 2026-12-01修正 配合を混ぜる記事（soil/how-to-mix-soil-for-houseplants）
 - 多肉質レシピは「赤玉4・軽石3・パーライト2・バーク堆肥1」で、配合どおりなら無機質は9割。ところがポイント欄は「7割が無機質」と書いている。
 - 赤玉土14Lの価格：本文は500〜700円、Amazonカードは¥1,043。
 - 同じ多肉質向けの4番目の素材が記事によって違う。
   - この記事：バーク堆肥1
   - best-soil-for-sansevieria：くん炭1（さらに「バーク堆肥を多く含む土は避ける」とも書いている）
 
-#### レックス・ベゴニア（species/begonia-rex）
+#### ✅ 2026-12-01修正 レックス・ベゴニア（species/begonia-rex）
 窓からの距離が2通りある。
 - 表：2m以内
 - 本文：1〜2m以内
 
-#### サンスベリアの植え替え適期
+#### ✅ 2026-12-01修正 サンスベリアの植え替え適期
 | 記事 | 適期 |
 |---|---|
 | best-soil-for-sansevieria | 5〜7月がベスト |
 | species/sansevieria | 5〜6月 |
 
-#### アグラオネマ・ピクタム・トリカラー（species/aglaonema-pictum-tricolor）
+#### ✅ 2026-11-27修正 アグラオネマ・ピクタム・トリカラー（species/aglaonema-pictum-tricolor）
 加湿の目標がずれている。
 - 冬の段落：加湿器で60%以上
 - 手段の説明：加湿器は50〜60%台
 
 ## 116〜135位で見つかったもの
 
-### フィロデンドロンの気温の境目
+### ✅ 2026-11-27修正 フィロデンドロンの気温の境目
 記事によって、5℃ずれている。
 
 | 段階 | soil/best-soil-for-philodendron | guide/philodendron-for-beginners |
@@ -391,12 +393,12 @@ frontmatter と本文のカードで、価格と件数が違う。
 | ほぼ止まる | 10℃以下 | 10〜15℃ |
 | 低温障害 | （記述なし） | 10℃未満 |
 
-### フィロデンドロンの土の記事（soil/best-soil-for-philodendron）の自社の土の扱い
+### ✅ 2026-12-01修正 フィロデンドロンの土の記事（soil/best-soil-for-philodendron）の自社の土の扱い
 数値ではないが、読者には矛盾して見える。
 - 要点まとめ・失敗1：「市販の培養土をそのまま使うのはNG」
 - おすすめ1位の I'm original SOIL のカード：「そのまま使える」
 
-### テラリウム10種（research/terrarium-plants-10）
+### ✅ 2026-12-01修正 テラリウム10種（research/terrarium-plants-10）
 
 **選定基準と表が合わない**
 - key-facts の選定基準は「草丈30cm以下」。
@@ -415,7 +417,7 @@ frontmatter と本文のカードで、価格と件数が違う。
   - スキンダプサス
 - パボニナは80〜90%が必要だが、どのカードにも入っていない。
 
-### アロイドミックス（soil/aroid-mix-guide）
+### ✅ 2026-12-01修正 アロイドミックス（soil/aroid-mix-guide）
 
 **属ごとの調整カードで計算した比率が、属別の表と合わない**
 
@@ -426,15 +428,15 @@ frontmatter と本文のカードで、価格と件数が違う。
 - モンステラ：表にパーライトがないのに、カードは「パーライトを1減らす」としている。
 - 本文の「列」は、実際には表の「行」を指している。
 
-### オリヅルラン（species/chlorophytum-comosum）
+### ✅ 2026-12-01確認（表示の仕様のため修正なし） オリヅルラン（species/chlorophytum-comosum）
 - stats の「10℃以下で生育停止」が、図では「10℃未満」と表示されている（記法の都合）。軽微。
 
-### サンスベリアの育て方（guide/sansevieria-care）
+### ✅ 2026-12-01修正 サンスベリアの育て方（guide/sansevieria-care）
 水やりの間隔が、記事の中で食い違っている。
 - 結論：乾いてから数日〜1週間待つ。
 - 要点表・水やりの節・まとめ：乾いてから7〜10日後。
 
-### ジュエルアロカシア（guide/jewel-alocasia-types-comparison）
+### ✅ 2026-11-27修正 ジュエルアロカシア（guide/jewel-alocasia-types-comparison）
 フライデックの数値が、図鑑（species/alocasia-frydek）と食い違っている。
 
 | 項目 | この記事 | フライデックの図鑑 |
@@ -443,11 +445,11 @@ frontmatter と本文のカードで、価格と件数が違う。
 | 休眠の温度 | 4品種まとめて10℃以下 | 12℃以下で落葉・休眠のリスク |
 | 草丈 | 40〜60cm | 記載なし（葉のサイズ25〜45cmのみ。照合できない） |
 
-### ガジュマルの植え替えの条件
+### ✅ 2026-12-01修正 ガジュマルの植え替えの条件
 - guide/gajumaru-winter-care：最低気温15℃超・日中20℃前後（5月頃）。
 - guide/gajumaru-care：最低室温が安定して20℃超。
 
-### 買ったあとの植え替え（guide/repotting-after-purchase）
+### ✅ 2026-12-01修正 買ったあとの植え替え（guide/repotting-after-purchase）
 植え替えまでの待ち日数が、記事の中で食い違っている。
 - 結論：1週間以内
 - ステップ1：1〜2週間なじませる
@@ -458,7 +460,7 @@ frontmatter と本文のカードで、価格と件数が違う。
 - ステップ4：2週間後から
 - 失敗③：最低2週間、できれば1か月
 
-### ハイドロと土の比較（soil/hydroculture-vs-soil）
+### ✅ 2026-12-01修正 ハイドロと土の比較（soil/hydroculture-vs-soil）
 - 水位が2通りある。
   - 仕組みの節：底から1〜2cm
   - 移行手順：容器の1/5〜1/4
@@ -468,7 +470,7 @@ frontmatter と本文のカードで、価格と件数が違う。
   - 2〜3日乾かしてから入れる
 - まとめの「コスパは土栽培が有利」が、表の維持コスト（どちらも○）と合わない。
 
-### フィロデンドロンのハイドロ（guide/philodendron-hydroculture）
+### ✅ 2026-12-01修正 フィロデンドロンのハイドロ（guide/philodendron-hydroculture）
 - 低温障害の温度が記事によって違う。
   - この記事：5℃以下
   - philodendron-for-beginners：10℃未満
@@ -480,30 +482,31 @@ frontmatter と本文のカードで、価格と件数が違う。
 | soil/hydroculture-complete-guide | 1/5 |
 | soil/hydroculture-vs-soil | 1/5〜1/4 |
 
-### ザミオクルカス（guide/zamioculcas-care-guide）
+### ⏸ 要オーナー判断（配合は✅2026-11-27修正） ザミオクルカス（guide/zamioculcas-care-guide）
 - 「粗い素材を3〜4割」と書いているが、次の2か所と合わない。
   - 配合：軽石3（＝3割）
   - 本文：市販土＋軽石2〜3割
 - 適温が記事によって違う。
   - この記事：18〜30℃
   - zamioculcas-winter-care：18〜32℃
+- 2026-12-01確認：UF/IFAS ENH1219 は 65〜90°F（18〜32℃）、50°F（10℃）未満で障害。図鑑（species/zamioculcas-zamiifolia）の18〜30℃のほうが狭いので、図鑑を32℃に揃えるかはオーナー判断。
 
 ## 136〜155位で見つかったもの
 
-### 観葉植物の歴史（research/history-of-houseplants）
+### ✅ 2026-12-01修正（盆景のピンインは11-27修正済み） 観葉植物の歴史（research/history-of-houseplants）
 - 盆景のピンイン表記が「péngjǐng」になっていた → 2026-11-27に「pénjǐng」へ修正済み。
 - パドヴァ植物園（1545年）が「中世（5〜15世紀）」の節に入っており、時代区分とずれている。
 - チューリップバブルの年が2通りある。
   - 本文：1636〜1637年
   - 年表：1637年
 
-### ピートモス（soil/peat-moss-for-houseplants）
+### ✅ 2026-12-01修正 ピートモス（soil/peat-moss-for-houseplants）
 - 調整済みのpHが2通りある。
   - 本文：5.5〜6.5
   - LIFELEX の注記：6.5〜7.0
 - 商品ごとの違いの可能性もある。
 
-### レガレとワロクアーナム（guide/anthurium-regale-vs-warocqueanum）
+### ✅ 2026-11-27修正 レガレとワロクアーナム（guide/anthurium-regale-vs-warocqueanum）
 - レガレの湿度が記事によって逆になっている。
   - species/anthurium-regale：50〜60%で葉先が傷みやすい。
   - vs記事 165行目：50〜60%でも葉先が枯れにくい。
@@ -514,11 +517,13 @@ frontmatter と本文のカードで、価格と件数が違う。
   - 表：30℃超で成長が鈍る。
   - 本文：成長は止まる。
 
-### パトリシエのPPFD
+### ✅ 2026-11-27修正 パトリシエのPPFD
 - species/philodendron-patriciae：200〜400。
 - species/philodendron-spiritus-sancti：「パトリシエに近い水準」として200〜300。
 
-### 耐寒性ランキング（guide/winter-hardiness-ranking-houseplants）の中の食い違い
+### ✅ 2026-11-27修正・2026-12-01出典確認 耐寒性ランキング（guide/winter-hardiness-ranking-houseplants）の中の食い違い
+- アンスリウムは UF/IFAS EP159 の「55°F（約13℃）より下げない」に合わせ、13/15+ で寒さに弱いグループへ移した。
+- モンステラは図鑑（5℃）に合わせて比較的丈夫へ。ただし図鑑の5℃は RHS の H1B（ガラス温室向け）より低い → 図鑑側は要オーナー判断。
 - モンステラ
   - ランク表：標準・10℃。
   - 37種一覧・カード：寒さに強い・5/10+（図鑑と一致するのはこちら）。
@@ -527,6 +532,6 @@ frontmatter と本文のカードで、価格と件数が違う。
   - 本文：寒さに弱い。
   - genus-anthurium の図鑑：多くの種で15℃以上。
 
-### アロカシアの休眠温度
+### ✅ 2026-11-27修正 アロカシアの休眠温度
 - guide/alocasia-leggy-stretching：15℃で一律。
 - guide/alocasia-winter-care：品種ごとに10〜15℃。

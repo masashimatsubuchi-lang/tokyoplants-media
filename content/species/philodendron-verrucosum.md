@@ -3,7 +3,7 @@ image: "https://images.unsplash.com/photo-1744732062807-571344cbb5a9?w=1200&q=80
 title: "フィロデンドロン・ベルコーサムの育て方｜ビロード質の葉と赤い葉柄毛が美しい人気種"
 description: "フィロデンドロン・ベルコーサムの育て方を解説。アンデス山地原産のビロード質の葉と特徴的な赤い毛のある葉柄を持つ人気フィロデンドロン。光・湿度・水やりのポイントを紹介。"
 date: "2026-06-09"
-updated: "2026-11-26"
+updated: "2026-12-01"
 category: "species"
 tags: []
 author: "tokyoplants 編集部"
@@ -124,11 +124,11 @@ amazonProducts:
 | 種名 | 葉の質感 | 葉柄の特徴 | 適温 | 難易度 |
 |------|---------|-----------|------|--------|
 | *P. verrucosum*（ベルコーサム／本種） | ビロード | 赤い短毛が密生 | 15〜25℃ | ★★★☆☆ |
-| [*P. melanochrysum*（メラノクリサム）](/species/philodendron-melanochrysum) | ビロード | 毛なし・細め | 18〜28℃ | ★★★☆☆ |
-| [*P. gloriosum*（グロリオサム）](/species/philodendron-gloriosum) | ビロード | 毛なし・白縁 | 18〜28℃ | ★★★☆☆ |
-| [*P.* 'El Choco Red'（エルチョコレッド）](/species/philodendron-el-choco-red) | ビロード | 赤みがかる | 18〜28℃ | ★★★★☆ |
+| [*P. melanochrysum*（メラノクリサム）](/species/philodendron-melanochrysum) | ビロード | 毛なし・細め | 20〜28℃ | ★★★☆☆ |
+| [*P. gloriosum*（グロリオサム）](/species/philodendron-gloriosum) | ビロード | 毛なし・白縁 | 20〜28℃ | ★★★☆☆ |
+| [*P.* 'El Choco Red'（エルチョコレッド）](/species/philodendron-el-choco-red) | ビロード | 赤みがかる | 18〜30℃ | ★★★★☆ |
 
-<mark>**この表で最も重要なのは適温の列です。**</mark> ベルコーサムだけが上限25℃で、他のビロード系より3℃低く設定されています。
+<mark>**この表で最も重要なのは適温の列です。**</mark> ベルコーサムだけが上限25℃で、他のビロード系（上限28〜30℃）より3〜5℃低く設定されています。
 
 同じ「ビロード葉のフィロデンドロン」として並べて買うと、夏に1株だけ止まる——という事態が起きやすいのはこのためです。属全体の選び方は[初心者向けフィロデンドロンの選び方](/guide/philodendron-for-beginners)にまとめています。
 

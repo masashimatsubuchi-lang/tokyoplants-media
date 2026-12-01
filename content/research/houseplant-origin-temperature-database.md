@@ -3,7 +3,7 @@ image: "https://images.unsplash.com/photo-1788437063440-a6623dac36ac?w=1200&q=80
 title: "観葉植物417種の原産地・適温・湿度一覧｜Green Collection図鑑"
 description: "tokyoplants運営元が開発する観葉植物管理アプリ「Green Collection」の植物図鑑データベースから、観葉植物417種の原産地・適正温度・適正湿度を学名順に一覧化。栽培管理の目安として横断的に比較できるリファレンス記事です。"
 date: "2026-09-09"
-updated: "2026-11-13"
+updated: "2026-12-01"
 category: "research"
 tags: ["観葉植物", "原産地", "耐寒温度", "データベース", "Green Collection"]
 author: "tokyoplants 編集部"
@@ -149,7 +149,7 @@ amazonProducts:
 | *Anthurium superbum* | アンスリウム・スーパーバム | エクアドル・ペルー原産 | 18〜30℃ | 60〜80% |
 | *Anthurium veitchii* | アンスリウム・ベイチー（ヴェイチー） | コロンビア原産 | 18〜30℃ | 60〜80% |
 | *Anthurium vittariifolium* | アンスリウム・ビッタリフォリウム | エクアドル原産 | 20〜28℃ | 65〜80% |
-| *Anthurium warocqueanum* | アンスリウム・ワロクアーナム | コロンビア（雲霧林） | 18〜25℃ | 80%以上 |
+| *Anthurium warocqueanum* | アンスリウム・ワロクアーナム | コロンビア（雲霧林） | 18〜25℃ | 70〜80%以上 |
 | *Anthurium wendlingeri* | アンスリウム・ウェンドリンゲリ | ニカラグア南東部〜コロンビア北西部（コスタリカ・パナマを含む） | 20〜28℃ | 60〜80% |
 | *Asparagus aethiopicus 'Myersii'* | アスパラガス・マイヤーシー（フォックステールファーン） | 南アフリカ | 15〜25℃ | 40〜60% |
 | *Asparagus aethiopicus 'Sprengeri'* | アスパラガス・スプレンゲリー | 南アフリカ | 15〜25℃ | 40〜60% |

@@ -3,7 +3,7 @@ image: "https://images.unsplash.com/photo-1680882123487-0ca066a3a03e?w=800&q=80"
 title: "ポトス・トラデスカンティア向けハンギング比較"
 description: "ポトスやトラデスカンティアなど垂れ下がり系の観葉植物を吊るして飾るための、ハンギングプランター・マクラメハンガー・壁掛けフックを比較。賃貸でも使える石膏ボード対応フックも紹介します。"
 date: "2026-09-07"
-updated: "2026-11-27"
+updated: "2026-12-01"
 category: "review"
 tags:
   - ハンギングプランター
@@ -34,8 +34,8 @@ amazonProducts:
   - title: "山崎実業(Yamazaki) tower ウォールハンギンググリーンフック 石こうボード壁対応 ブラック"
     asin: "B0D4QCLCL9"
     image: "https://m.media-amazon.com/images/I/610tVIjnsBL._AC_SL200_.jpg"
-    note: "石こうボード用ピン付属で賃貸でも設置しやすい壁掛けフック。耐荷重2kg、鉢植えやマクラメハンガーの掛け先として使える。評価★4.6・72件のグローバルレーティング（2026-09-07 スクレイピングツール経由で確認、在庫状況は未確定のため公開前に目視での再確認を推奨）。メーカー公式価格 ¥1,485（税込）"
-    price: "¥1,485前後（税込・メーカー公式価格）"
+    note: "石こうボード用ピン付属で賃貸でも設置しやすい壁掛けフック。耐荷重2kg、鉢植えやマクラメハンガーの掛け先として使える。評価★4.6・81件（2026-12-01にAmazon商品ページで確認／在庫あり・出荷元と販売元はAmazon.co.jp）"
+    price: "¥1,266（2026-12-01確認）"
 baseProducts:
   - title: "観葉植物の土『 I'm original SOIL（tokyoplantsプレミアム培養土） 』"
     url: "https://www.tokyoplants.com/items/99620939"
