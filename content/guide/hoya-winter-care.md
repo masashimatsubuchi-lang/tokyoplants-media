@@ -16,10 +16,20 @@ relatedSlugs:
   - "soil/best-soil-for-hoya"
   - "guide/winter-watering-houseplants"
   - "guide/winter-hardiness-ranking-houseplants"
+  - "guide/hanging-houseplants-guide"
 baseProducts:
   - title: "I'm original SOIL（tokyoplantsプレミアム培養土）"
     url: "https://www.tokyoplants.com/items/99620939"
     price: "¥1,200〜"
+  - title: "Sen ローリーポット 丸 S 鉢と受け皿のセット"
+    url: "https://www.tokyoplants.com/items/166998845"
+    price: "¥2,600"
+  - title: "Sen ローリーポット 丸 M 鉢と受け皿のセット"
+    url: "https://www.tokyoplants.com/items/166998875"
+    price: "¥3,800"
+  - title: "Sen 専用ロープ（Sフック付）"
+    url: "https://www.tokyoplants.com/items/167089954"
+    price: "¥1,000"
 amazonProducts:
   - title: "SwitchBot 温湿度計プラス（大画面）"
     asin: "B09PYKJ6CS"
@@ -88,6 +98,16 @@ amazonProducts:
 <!-- character-note character="shadee" type="tip" -->
 吊り鉢は目線より上にあるから、土の乾き具合を見落としやすいんだ。冬は水やりの間隔が長くなるぶん「前にいつあげたっけ」となりやすいから、水やりした日をアプリに記録しておくと迷わないよ。
 <!-- /character-note -->
+
+窓から離した位置に吊り直すなら、置いても吊るしても使える鉢にしておくと季節ごとに動かしやすくなります。tokyoplantsでは、専用ロープで吊り鉢にできるHachiman-kaseiの鉢を扱っています（仕入れ品で、tokyoplantsのオリジナル商品ではありません）。
+
+<!-- product-cards title="専用ロープで吊り鉢にできる鉢" own="sen" -->
+- **向いている**：鉢のスリット上部の小さな穴に、別売りの専用ロープ（S字フック付き、S・M兼用）を通すと吊り鉢になる。吊るさない時期は、セットの同じ色の受け皿にのせて棚に置ける
+- **注意**：ホヤは根が鉢にまわり気味のほうが花がつきやすいので、大きすぎるサイズは選ばない。植え替えは冬を避け、春から初夏に。吊るす位置が高いほど乾きやすい傾向はあるが、冬の水やりは「乾ききってから」を変えず、下ろして重さで確かめる。水やりはシンクで行い、水が切れてから吊るし直す。室内向けの商品で、屋外での使用はおすすめしていない
+- **サイズ**：S は直径14.8cm（5号鉢とほぼ同じ）、M は19.7cm（6号と7号の間）（カタログ表記）
+<!-- /product-cards -->
+
+鉢のサイズの選び方と専用ロープの付け方は[Sen ローリーポットの紹介記事](/review/sen-roly-pot)で扱っています。
 
 ---
 
