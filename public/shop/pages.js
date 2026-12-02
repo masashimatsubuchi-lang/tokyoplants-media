@@ -541,8 +541,10 @@
     var buy = detail.querySelector('.purchaseButton__btn--addToCart');
     if (buy) {
       var gift = document.createElement('div');
-      gift.className = 'tp-tw-gift has-img';
-      gift.innerHTML = '<img class="tp-tw-gift-img" src="https://media.tokyoplants.com/shop/gift-bag.jpg" alt="赤い不織布にゴールドのリボンのギフトバッグ" width="64" height="64" loading="lazy"><div class="tp-tw-gift-txt"><b>ギフトにする方へ</b>ギフトバッグ（1袋¥300）を袋の数だけカートに入れてください。全部まとめて1袋なら1つでOK。分けたいときは、購入画面の備考欄に分け方をご記入ください。' +
+      // 写真の袋は4枚以上（ゆうパック）のときの包み方。3枚まではゆうパケットで包み方が違うので、6枚・全8種セットだけに出す（2026-12-03 オーナー指摘）
+      var bagImg = n >= 4;
+      gift.className = 'tp-tw-gift' + (bagImg ? ' has-img' : '');
+      gift.innerHTML = (bagImg ? '<img class="tp-tw-gift-img" src="https://media.tokyoplants.com/shop/gift-bag.jpg" alt="赤い不織布にゴールドのリボンのギフトバッグ" width="64" height="64" loading="lazy">' : '') + '<div class="tp-tw-gift-txt"><b>ギフトにする方へ</b>ギフトバッグ（1袋¥300）を袋の数だけカートに入れてください。全部まとめて1袋なら1つでOK。分けたいときは、購入画面の備考欄に分け方をご記入ください。' +
         '<a href="' + base + '/items/164551101">ギフトバッグを見る</a></div>';
       buy.parentNode.insertBefore(gift, buy.nextSibling);
     }
