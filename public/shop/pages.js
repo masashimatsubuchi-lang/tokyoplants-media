@@ -99,6 +99,9 @@
     '.tp-tw-pick{margin:4px 0 20px;padding:14px;border:1.5px solid var(--tp-line,#e3e3e0);border-radius:14px;font-family:var(--tp-font)}',
     '.tp-tw-gift{margin:12px 0 0;padding:12px 14px;border-radius:12px;background:var(--tp-tint,#eef2ee);font:400 12.5px/1.7 var(--tp-font);color:var(--tp-ink,#1d1d1f)}',
     '.tp-tw-gift b{display:block;font-weight:700;margin-bottom:2px}',
+    '.tp-tw-gift.has-img{display:flex;gap:12px;align-items:flex-start}',
+    '.tp-tw-gift-img{flex:0 0 64px;width:64px;height:64px;border-radius:8px;object-fit:cover;display:block}',
+    '.tp-tw-gift-txt{flex:1;min-width:0}',
     '.tp-tw-gift a{display:inline-block!important;width:auto!important;margin-top:6px!important;padding:0!important;border:0!important;background:none!important;color:var(--tp-green,#22614c)!important;font:600 12.5px/1.7 var(--tp-font)!important;text-decoration:underline!important;text-underline-offset:3px}',
     '.tp-tw-hint{margin:0 0 8px;font:600 12px/1.6 var(--tp-font);color:#c0392b;text-align:center}',
     '.tp-tw-hint:empty{display:none}',
@@ -538,9 +541,9 @@
     var buy = detail.querySelector('.purchaseButton__btn--addToCart');
     if (buy) {
       var gift = document.createElement('div');
-      gift.className = 'tp-tw-gift';
-      gift.innerHTML = '<b>ギフトにする方へ</b>ギフトバッグ（1袋¥300）を袋の数だけカートに入れてください。全部まとめて1袋なら1つでOK。分けたいときは、購入画面の備考欄に分け方をご記入ください。' +
-        '<a href="' + base + '/items/164551101">ギフトバッグを見る</a>';
+      gift.className = 'tp-tw-gift has-img';
+      gift.innerHTML = '<img class="tp-tw-gift-img" src="https://media.tokyoplants.com/shop/gift-bag.jpg" alt="赤い不織布にゴールドのリボンのギフトバッグ" width="64" height="64" loading="lazy"><div class="tp-tw-gift-txt"><b>ギフトにする方へ</b>ギフトバッグ（1袋¥300）を袋の数だけカートに入れてください。全部まとめて1袋なら1つでOK。分けたいときは、購入画面の備考欄に分け方をご記入ください。' +
+        '<a href="' + base + '/items/164551101">ギフトバッグを見る</a></div>';
       buy.parentNode.insertBefore(gift, buy.nextSibling);
     }
 
