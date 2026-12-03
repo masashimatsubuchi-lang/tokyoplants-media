@@ -550,6 +550,143 @@
     apply();
   }
 
+  // モンステラのギフトセットの説明ブロック（2026-12-03）: 贈る場面・セット内容・価格の比較・組み合わせの表。写真は media に置いた固定ファイル（BASE の写真は差し替えでファイル名が変わるため）
+  var GS_IMG = 'https://media.tokyoplants.com/shop/gift/';
+  var GS_CSS = [
+    '.tp-gsx{margin:20px 0 8px;display:grid;gap:28px}',
+    '.tp-gsx h2{margin:0 0 4px;font:700 18px/1.45 var(--tp-font);color:var(--tp-ink,#1d1d1f)}',
+    '.tp-gsx .lead{margin:0 0 12px;font:400 13px/1.7 var(--tp-font);color:#555}',
+    '.tp-gsx-hero{padding:20px 18px;border-radius:16px;background:linear-gradient(135deg,#7a1f24,#a12f33);color:#fff}',
+    '.tp-gsx-hero small{display:block;font:600 11px/1.4 var(--tp-font);letter-spacing:.12em;color:#e9cf9a}',
+    '.tp-gsx-hero b{display:block;margin:6px 0 6px;font:700 20px/1.45 var(--tp-font)}',
+    '.tp-gsx-hero span{display:block;font:400 13px/1.75 var(--tp-font);color:#f6ece6}',
+    '.tp-gsx-scenes{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}',
+    '.tp-gsx-scenes div{padding:14px 12px;border-radius:14px;background:#fff;box-shadow:0 1px 6px rgba(0,0,0,.05)}',
+    '.tp-gsx-scenes svg{display:block;width:40px;height:40px;margin-bottom:8px}',
+    '.tp-gsx-scenes b{display:block;font:700 14px/1.4 var(--tp-font);color:var(--tp-green,#22614c);margin-bottom:4px}',
+    '.tp-gsx-scenes span{display:block;font:400 12.5px/1.7 var(--tp-font);color:var(--tp-ink,#1d1d1f)}',
+    '.tp-gsx-items{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}',
+    '.tp-gsx-items figure{margin:0;border-radius:14px;overflow:hidden;background:#fff;box-shadow:0 1px 6px rgba(0,0,0,.05)}',
+    '.tp-gsx-items img{display:block;width:100%;aspect-ratio:1;object-fit:cover}',
+    '.tp-gsx-items figcaption{padding:10px 12px 12px}',
+    '.tp-gsx-items em{display:inline-block;margin-bottom:4px;padding:1px 8px;border-radius:999px;background:#eef2ee;font:600 11px/1.6 var(--tp-font);font-style:normal;color:var(--tp-green,#22614c)}',
+    '.tp-gsx-items b{display:block;font:700 13.5px/1.45 var(--tp-font);color:var(--tp-ink,#1d1d1f);margin-bottom:4px}',
+    '.tp-gsx-items span{display:block;font:400 12px/1.65 var(--tp-font);color:#555}',
+    '.tp-gsx-bag{display:flex;gap:12px;align-items:center;margin-top:10px;padding:10px;border-radius:14px;background:#f7f1ec}',
+    '.tp-gsx-bag img{flex:0 0 64px;width:64px;height:64px;border-radius:10px;object-fit:cover}',
+    '.tp-gsx-bag p{margin:0;font:400 12.5px/1.7 var(--tp-font)}',
+    '.tp-gsx-bag b{font-weight:700}',
+    '.tp-gsx-price{width:100%;border-collapse:collapse;background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 1px 6px rgba(0,0,0,.05);font:400 13px/1.5 var(--tp-font)}',
+    '.tp-gsx-price th,.tp-gsx-price td{padding:10px 12px;border-bottom:1px solid #eee;text-align:right}',
+    '.tp-gsx-price th:first-child,.tp-gsx-price td:first-child{text-align:left}',
+    '.tp-gsx-price thead th{font-weight:600;font-size:12px;color:#666;background:#faf9f7}',
+    '.tp-gsx-price thead th.set{color:var(--tp-green,#22614c)}',
+    '.tp-gsx-price td.set{font-weight:700;color:var(--tp-green,#22614c)}',
+    '.tp-gsx-price tfoot td{font-weight:700;font-size:15px;border-bottom:0;background:#f3f7f4}',
+    '.tp-gsx-price s{color:#999}',
+    '.tp-gsx-bars{margin-top:12px;display:grid;gap:6px;font:600 12px/1 var(--tp-font)}',
+    '.tp-gsx-bars div{display:flex;align-items:center;gap:8px}',
+    '.tp-gsx-bars span{flex:0 0 84px;white-space:nowrap;color:#555}',
+    '.tp-gsx-bars i{display:block;height:22px;border-radius:6px;background:#cfcac2}',
+    '.tp-gsx-bars i.set{background:var(--tp-green,#22614c)}',
+    '.tp-gsx-bars em{font-style:normal;white-space:nowrap}',
+    '.tp-gsx-combo{display:grid;grid-template-columns:auto 1fr 1fr;gap:8px;align-items:stretch}',
+    '.tp-gsx-combo .hd{font:600 12px/1.4 var(--tp-font);color:#666;text-align:center;align-self:end}',
+    '.tp-gsx-combo .rw{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;font:600 12px/1.4 var(--tp-font);text-align:center}',
+    '.tp-gsx-combo .rw img{width:52px;height:52px;border-radius:10px;object-fit:cover}',
+    '.tp-gsx-combo button{border:1px solid #e3e1dc;border-radius:12px;background:#fff;padding:12px 6px;text-align:center;font:600 12.5px/1.5 var(--tp-font);color:inherit;cursor:pointer}',
+    '.tp-gsx-combo button.is-on{border:2px solid var(--tp-green,#22614c);padding:11px 5px;color:var(--tp-green,#22614c)}',
+    '.tp-gsx-combo button:disabled{opacity:.45;cursor:default}',
+    '.tp-gsx .note{margin:8px 0 0;font:400 12px/1.7 var(--tp-font);color:#666}',
+    '@media (max-width:767px){.tp-gsx-scenes{grid-template-columns:1fr}.tp-gsx-scenes div{display:grid;grid-template-columns:40px 1fr;column-gap:12px}.tp-gsx-scenes svg{grid-row:span 2;margin:0}.tp-gsx-items{grid-template-columns:1fr 1fr 1fr;gap:8px}.tp-gsx-items figcaption{padding:8px}.tp-gsx-items span{display:none}}'
+  ].join('');
+  var GS_ICON = {
+    tree: '<svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 4 9 18h5L7 28h26l-7-10h5z" fill="#2f6b4f"/><rect x="17.5" y="28" width="5" height="6" rx="1" fill="#8a5a3b"/><circle cx="20" cy="4.5" r="2.4" fill="#d4a84a"/><circle cx="15" cy="22" r="1.6" fill="#b3262e"/><circle cx="24" cy="17" r="1.6" fill="#d4a84a"/><circle cx="25" cy="25" r="1.6" fill="#b3262e"/></svg>',
+    cake: '<svg viewBox="0 0 40 40" aria-hidden="true"><rect x="7" y="20" width="26" height="13" rx="3" fill="#f1d9c4"/><path d="M7 24c3 2 5 2 8.7 0s5.7-2 8.7 0 5.6 2 8.6 0" stroke="#b3262e" stroke-width="2" fill="none"/><rect x="19" y="11" width="2.5" height="9" rx="1" fill="#2f6b4f"/><path d="M20.2 5c2 2.4 2 4.4 0 5.6-2-1.2-2-3.2 0-5.6z" fill="#d4a84a"/><rect x="5" y="33" width="30" height="2.5" rx="1.2" fill="#c9c2b8"/></svg>',
+    leaf: '<svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 35V20" stroke="#2f6b4f" stroke-width="2"/><path d="M20 21C10 21 5 14 6 6c8-1 15 3 14 15z" fill="#2f6b4f"/><path d="M20 21c10 0 15-7 14-15-8-1-15 3-14 15z" fill="#4f8a6b"/><path d="M12 11l5 5M28 11l-5 5" stroke="#f3efe8" stroke-width="1.6" stroke-linecap="round"/></svg>'
+  };
+  function giftSetRich() {
+    var id = (path.match(/^\/items\/(\d+)/) || [])[1];
+    if (id !== GIFT_SET) return;
+    var detail = document.querySelector('.item-detail-inner');
+    if (!detail || detail.querySelector('.tp-gsx')) return;
+    var traits = detail.querySelector('.tp-pdp-traits');
+    if (!traits) return;
+    if (!document.getElementById('tp-gsx-css')) {
+      var st = document.createElement('style');
+      st.id = 'tp-gsx-css';
+      st.textContent = GS_CSS;
+      document.head.appendChild(st);
+    }
+    var bar = function (label, yen, max, cls) {
+      return '<div><span>' + label + '</span><i class="' + cls + '" style="width:' + Math.round(yen / max * 70) + '%"></i><em>¥' + yen.toLocaleString('ja-JP') + '</em></div>';
+    };
+    var box = document.createElement('div');
+    box.className = 'tp-gsx';
+    box.innerHTML =
+      '<div class="tp-gsx-hero"><small>CHRISTMAS ＆ BIRTHDAY GIFT</small>' +
+        '<b>モンステラが好きな人に、<br>3つのモンステラを。</b>' +
+        '<span>レザーのキーホルダー、リーフタオル、靴下。持ち歩くとき、家で手を拭くとき、靴を履くとき。毎日のどこかで、好きな植物に会える贈り物です。赤いギフトバッグに包んでお届けします。</span></div>' +
+
+      '<section><h2>こんなときの贈り物に</h2><div class="tp-gsx-scenes">' +
+        '<div>' + GS_ICON.tree + '<b>クリスマスに</b><span>赤い袋にゴールドのリボン。ギフトバッグに包んだ状態でお届けするので、そのまま手渡せます。</span></div>' +
+        '<div>' + GS_ICON.cake + '<b>誕生日に</b><span>植物好きの友人や家族へ。好きな植物の話がはずむ、毎日使える贈り物です。</span></div>' +
+        '<div>' + GS_ICON.leaf + '<b>植物を育てている人に</b><span>部屋のモンステラを、外出先でも、キッチンでも、足もとでも。</span></div>' +
+      '</div></section>' +
+
+      '<section><h2>セットの中身</h2><p class="lead">3つとも、モンステラの葉がモチーフです。</p><div class="tp-gsx-items">' +
+        '<figure><img src="' + GS_IMG + 'keyholder-bag.jpg" alt="バッグにつけた斑入りモンステラのレザーキーホルダー" loading="lazy"><figcaption><em>持ち歩く</em><b>レザーキーホルダー</b><span>台湾の SISHICRAFT が、斑入りモンステラを革で一枚ずつ手作業で仕上げています。幅約4cm。</span></figcaption></figure>' +
+        '<figure><img src="' + GS_IMG + 'towel.jpg" alt="ドアノブに掛けた斑入りモンステラのタオル" loading="lazy"><figcaption><em>家で使う</em><b>リーフタオル</b><span>キッチンや洗面所に。約30×20cm、吸水・速乾のマイクロファイバー。</span></figcaption></figure>' +
+        '<figure><img src="' + GS_IMG + 'socks.jpg" alt="モンステラ柄の靴下を履いた足もと" loading="lazy"><figcaption><em>身につける</em><b>靴下</b><span>後ろ姿に「MONSTERA」「MONDAY」。ユニセックスのコーマコットン。</span></figcaption></figure>' +
+      '</div>' +
+      '<div class="tp-gsx-bag"><img src="' + GS_IMG + 'bag.jpg" alt="赤い不織布にゴールドのリボンのギフトバッグ" loading="lazy"><p><b>＋ ギフトバッグ（無料）</b><br>3点をまとめて、赤い不織布のギフトバッグに包んでお届けします。</p></div></section>' +
+
+      '<section><h2>単品でそろえるより、1,300円お得</h2>' +
+        '<table class="tp-gsx-price"><thead><tr><th></th><th>単品</th><th class="set">セット</th></tr></thead><tbody>' +
+          '<tr><td>レザーキーホルダー</td><td>¥8,000</td><td class="set">¥8,000</td></tr>' +
+          '<tr><td>リーフタオル</td><td>¥2,000</td><td class="set">¥1,500</td></tr>' +
+          '<tr><td>靴下</td><td>¥2,000</td><td class="set">¥1,500</td></tr>' +
+          '<tr><td>ギフトバッグ</td><td>¥300</td><td class="set">無料</td></tr>' +
+        '</tbody><tfoot><tr><td>合計（税込）</td><td><s>¥12,300</s></td><td class="set">¥11,000</td></tr></tfoot></table>' +
+        '<div class="tp-gsx-bars" role="img" aria-label="単品の合計12,300円、セット11,000円">' + bar('単品の合計', 12300, 12300, '') + bar('セット', 11000, 12300, 'set') + '</div>' +
+        '<p class="note">送料は無料です（1万円以上のご注文）。</p></section>' +
+
+      '<section><h2>組み合わせを選ぶ</h2><p class="lead">タオルの柄と靴下のサイズで、4通りから選べます。タップすると、購入欄で選んだ状態になります。</p>' +
+        '<div class="tp-gsx-combo">' +
+          '<span></span><span class="hd">靴下 S/M<br>22〜25cm</span><span class="hd">靴下 M/L<br>25〜28cm</span>' +
+          '<span class="rw"><img src="' + GS_IMG + 'towel.jpg" alt="" loading="lazy">斑入り</span><button type="button" data-t="斑入り" data-k="S/M">斑入り × S/M</button><button type="button" data-t="斑入り" data-k="M/L">斑入り × M/L</button>' +
+          '<span class="rw"><img src="' + GS_IMG + 'towel-green.jpg" alt="" loading="lazy">通常</span><button type="button" data-t="緑" data-k="S/M">通常 × S/M</button><button type="button" data-t="緑" data-k="M/L">通常 × M/L</button>' +
+        '</div><p class="note">キーホルダーは斑入りモンステラ（タイコンステレーション）の1種類です。手作業のため、形や斑の入り方は1点ずつ違います。</p></section>';
+
+    var intro = traits.firstElementChild;
+    if (intro && intro.tagName === 'DIV') traits.insertBefore(box, intro.nextSibling);
+    else traits.insertBefore(box, traits.firstChild);
+
+    // 組み合わせの表 ↔ 購入欄の「タオルの柄」「靴下のサイズ」のボタンを同期する
+    var sel = detail.querySelector('#valiationSelect, select[name="select"]');
+    var cells = box.querySelectorAll('.tp-gsx-combo button');
+    var mark = function () {
+      var cur = sel && sel.options[sel.selectedIndex] ? sel.options[sel.selectedIndex].text : '';
+      Array.prototype.forEach.call(cells, function (b) {
+        var opt = sel && Array.prototype.filter.call(sel.options, function (o) { return o.text.indexOf('タオル ' + b.dataset.t) >= 0 && o.text.indexOf('靴下 ' + b.dataset.k) >= 0; })[0];
+        b.disabled = !opt || opt.disabled;
+        b.classList.toggle('is-on', cur.indexOf('タオル ' + b.dataset.t) >= 0 && cur.indexOf('靴下 ' + b.dataset.k) >= 0);
+      });
+    };
+    Array.prototype.forEach.call(cells, function (b) {
+      b.addEventListener('click', function () {
+        Array.prototype.forEach.call(detail.querySelectorAll('.tp-gs button'), function (x) {
+          if (x.dataset.v === b.dataset.t || x.dataset.v === b.dataset.k) x.click();
+        });
+        mark();
+        var gs = detail.querySelector('.tp-gs');
+        if (gs) gs.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      });
+    });
+    if (sel) sel.addEventListener('change', mark);
+    mark();
+  }
+
   function towelPage() {
     var id = (path.match(/^\/items\/(\d+)/) || [])[1];
     if (!TOWEL[id]) return;
@@ -1716,7 +1853,7 @@
     }
   }
   // 他社の商品（仕入れ品）は、テーマが定番品に付ける「TOKYOPLANTS ORIGINAL」を書き換える（2026-11-25 Sen ローリーポット）
-  var BRAND_LABEL = [[/Sen ローリーポット|Roly Pot/, 'SELECTED ITEM  /  HACHIMAN'], [/モンステラのギフトセット/, 'GIFT SET  /  SISHICRAFT × TOKYOPLANTS']];
+  var BRAND_LABEL = [[/Sen ローリーポット|Roly Pot/, 'SELECTED ITEM  /  HACHIMAN'], [/モンステラ[^｜]*ギフトセット/, 'GIFT SET  /  SISHICRAFT × TOKYOPLANTS']];
   function itemBrandLabel(detail) {
     var over = detail.querySelector('.tp-pdp-over');
     var name = (detail.querySelector('h1') || {}).textContent || '';
@@ -1887,7 +2024,7 @@
     })(0);
     // ソックス・SISHICRAFT: テーマが説明文を節に分け終えてから（.tp-acc ができてから）動かす
     if (/^\/items\/\d+/.test(path)) (function waitSocks(t) {
-      if (document.querySelector('.item-detail-inner .tp-acc') || t > 40) { socksPage(); sishiPage(); senPage(); senAccPage(); richPage(); plantCarePage(); towelXsell(); plantPots(); itemSeo(); }
+      if (document.querySelector('.item-detail-inner .tp-acc') || t > 40) { socksPage(); sishiPage(); senPage(); senAccPage(); richPage(); plantCarePage(); towelXsell(); plantPots(); giftSetRich(); itemSeo(); }
       else setTimeout(function () { waitSocks(t + 1); }, 100);
     })(0);
   }
