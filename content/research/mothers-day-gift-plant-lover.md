@@ -3,7 +3,7 @@ image: "https://images.unsplash.com/photo-1590682680695-43b964a3ae17?w=1200&q=80
 title: "母の日 植物好きな母へ｜カーネーション以外の6選"
 description: "母の日に植物好きのお母さんへ。カーネーション以外で喜ばれるギフトを6つ厳選しました。¥2,000のリーフタオル全8種の選び方から、特別な節目に贈る本革の作品まで紹介します。"
 date: "2026-06-06"
-updated: "2026-11-04"
+updated: "2026-12-03"
 category: "research"
 tags:
   - プレゼント
@@ -17,6 +17,12 @@ relatedSlugs:
   - "review/daily-botanical-towel-review"
   - "research/hikkoshi-iwai-plant-lover-gift"
 baseProducts:
+  - title: "モンステラ好きに贈るギフト 2点セット（タオル・靴下）"
+    url: "https://www.tokyoplants.com/items/167758568"
+    price: "¥3,800"
+  - title: "モンステラ好きに贈るギフト 3点セット（キーホルダー・タオル・靴下）"
+    url: "https://www.tokyoplants.com/items/167755630"
+    price: "¥11,000"
   - title: "Daily Botanical Towel｜リーフタオル"
     url: "https://www.tokyoplants.com/items/135803882"
     price: "¥2,000"
@@ -102,6 +108,14 @@ amazonProducts:
 [Daily Botanical Socks をみる →](https://www.tokyoplants.com/items/164953353)
 <!-- /callout -->
 
+タオルと靴下をまとめて贈るなら、ギフトバッグまでそろったセットもあります（2026-12-03に商品ページで確認）。
+
+<!-- product-cards title="モンステラを育てているお母さんに、まとめて贈るなら" own="gift" -->
+- **向いている**：2点セット（¥3,800）はモンステラ柄のタオル・靴下・ギフトバッグで、単品の合計¥4,300より¥500安い。節目の母の日なら3点セット（¥11,000）。SISHICRAFTの斑入りモンステラ（タイコンステレーション）のレザーキーホルダーが加わり、送料無料
+- **選べるもの**：タオルはモンステラ柄の斑入りか緑、靴下はS/M（22〜25cm）かM/L（25〜28cm）
+- **注意**：2点セットはゆうパケット（送料¥500）で、たたんだギフトバッグが透明の袋に入って届く。外から見えないようにしたいときは購入画面の備考欄に一言書く。3点セットは数量限定なので、母の日の前は商品ページで在庫を確かめる
+<!-- /product-cards -->
+
 
 ---
 
@@ -173,6 +187,7 @@ amazonProducts:
 | 予算 | おすすめギフト |
 |------|--------------|
 | ¥2,000前後 | Daily Botanical Towel（鉄板） |
+| ¥3,800／¥11,000 | モンステラ好きに贈るギフトセット（タオル・靴下／＋レザーキーホルダー） |
 | ¥1,200〜 | 観葉植物の専門土 |
 | ¥2,000〜8,000 | おしゃれな鉢・プランター |
 | ¥1,500〜3,000 | 植物の本・図鑑 |

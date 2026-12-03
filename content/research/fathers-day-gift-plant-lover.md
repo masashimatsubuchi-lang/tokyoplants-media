@@ -3,7 +3,7 @@ image: "https://images.unsplash.com/photo-1702066054572-08bfd519f1d2?w=1200&q=80
 title: "父の日 植物好きな父へ｜大げさにしない5選"
 description: "父の日に植物好きのお父さんへ。大げさにならない価格で、ちゃんと刺さるギフトを5つ紹介します。¥2,000のリーフタオル全8種の選び分けと、ラッピングの手配まで解説しました。"
 date: "2026-06-03"
-updated: "2026-11-04"
+updated: "2026-12-03"
 category: "research"
 tags: ["プレゼント", "ギフト", "植物好き", "タオル"]
 author: "tokyoplants 編集部"
@@ -13,6 +13,12 @@ relatedSlugs:
   - "review/leather-botanical-collection"
   - "research/premium-plant-gift-over-10000"
 baseProducts:
+  - title: "モンステラ好きに贈るギフト 2点セット（タオル・靴下）"
+    url: "https://www.tokyoplants.com/items/167758568"
+    price: "¥3,800"
+  - title: "モンステラ好きに贈るギフト 3点セット（キーホルダー・タオル・靴下）"
+    url: "https://www.tokyoplants.com/items/167755630"
+    price: "¥11,000"
   - title: "Daily Botanical Towel｜リーフタオル"
     url: "https://www.tokyoplants.com/items/135803882"
     price: "¥2,000"
@@ -86,6 +92,14 @@ tokyoplants オリジナルの **Daily Botanical Towel**（¥2,000）は、植�
 
 → [Daily Botanical Socks を見る](https://www.tokyoplants.com/items/164953353)
 
+タオルと靴下をまとめて贈るなら、ギフトバッグまでそろったセットもあります（2026-12-03に商品ページで確認）。
+
+<!-- product-cards title="モンステラを育てているお父さんに、まとめて贈るなら" own="gift" -->
+- **向いている**：2点セット（¥3,800）はモンステラ柄のタオル・靴下・ギフトバッグで、単品の合計¥4,300より¥500安い。少し特別にするなら3点セット（¥11,000）。SISHICRAFTの斑入りモンステラ（タイコンステレーション）のレザーキーホルダーが加わり、送料無料
+- **選べるもの**：タオルはモンステラ柄の斑入りか緑、靴下はS/M（22〜25cm）かM/L（25〜28cm）
+- **注意**：2点セットはゆうパケット（送料¥500）で、たたんだギフトバッグが透明の袋に入って届く。外から見えないようにしたいときは購入画面の備考欄に一言書く。3点セットは数量限定なので、父の日の前は商品ページで在庫を確かめる
+<!-- /product-cards -->
+
 
 ---
 
@@ -133,6 +147,7 @@ tokyoplants と革職人 SISHICRAFT がコラボレーションした、本革�
 | ¥2,000 | **Daily Botanical Towel** | 実用的・毎日使える・全8種から好きな植物柄を選べる |
 | ¥2,300 | タオル＋ラッピング | +¥300で赤いギフトバッグ入り。そのまま手渡せる |
 | ¥3,200〜 | タオル＋土セット | 植物生活をまるごとサポート |
+| ¥3,800 | ギフト2点セット（タオル・靴下） | モンステラ柄でそろう。ギフトバッグ付き |
 | ¥5,000〜 | 植物育成ライト | 日当たり問わず植物を育てられる |
 | ¥18,000〜 | Leather Botanical Collection | 一点もの・特別な記念に |
 

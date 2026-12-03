@@ -3,6 +3,7 @@ image: "/images/products/leather-botanical-monstera-stand.jpg"
 title: "SISHICRAFT × tokyoplants｜革で作られた植物、レザーボタニカルコレクション"
 description: "台湾のレザーアーティスト SISHICRAFT と tokyoplants のコラボレーション。植物タンニン鞣しのイタリアンレザーで一点一点手作業で仕立てた「革の植物」コレクションを紹介します。"
 date: "2026-06-03"
+updated: "2026-12-03"
 category: "review"
 tags: ["インテリア", "ギフト"]
 author: "tokyoplants 編集部"
@@ -14,6 +15,9 @@ baseProducts:
   - title: "Leather Botanical Collection｜SISHICRAFT × tokyoplants"
     url: "https://www.tokyoplants.com/categories/7318231"
     price: "¥18,000〜"
+  - title: "モンステラ好きに贈るギフト 3点セット（キーホルダー・タオル・靴下）"
+    url: "https://www.tokyoplants.com/items/167755630"
+    price: "¥11,000"
 ---
 
 観葉植物が好きな人なら、一度は「この葉っぱをずっとそのままにしておけたら」と思ったことがあるはずです。
@@ -97,6 +101,13 @@ SISHICRAFTは台湾を拠点とするレザーアーティスト。植物のシ�
 **贈り物を探している方**
 
 植物好きの方への誕生日・記念日のプレゼントとして。¥18,000という価格帯は「特別な日に贈る」ギフトとしてちょうどいいラインです。受注生産のため、余裕をもって注文することをおすすめします。
+
+予算を1万円前後に抑えたい場合は、SISHICRAFTのレザーキーホルダーが入ったギフトセットもあります（2026-12-03に商品ページで確認）。
+
+<!-- product-cards title="SISHICRAFTの革を小物で贈るなら" own="gift" -->
+- **向いている**：3点セット（¥11,000）は、SISHICRAFTの斑入りモンステラ（タイコンステレーション）のレザーキーホルダーに、モンステラ柄のタオル・靴下とギフトバッグを合わせたもの。キーホルダーは幅約4cm・長さ約6cmで、植物タンニン鞣しのイタリアンレザー。単品の合計¥12,300より¥1,300安く、送料無料
+- **注意**：キーホルダーは手作業のため1つずつ個体差があり、数量限定。上の作品のような飾るためのオブジェではなく、持ち歩く小物。同じカテゴリーには、タオル・靴下だけの2点セット（¥3,800）も並んでいる
+<!-- /product-cards -->
 
 **インテリアとしてのグリーンを求める方**
 

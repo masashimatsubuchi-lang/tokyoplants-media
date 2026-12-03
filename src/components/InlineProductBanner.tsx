@@ -6,7 +6,7 @@ interface Props {
   placement?: "inline" | "contextual";
 }
 
-type ProductType = "soil" | "hydro" | "warocqueanum" | "regale" | "holygrail" | "towel" | "sen";
+type ProductType = "soil" | "hydro" | "warocqueanum" | "regale" | "holygrail" | "towel" | "sen" | "gift";
 
 interface ProductMeta {
   label: string;
@@ -51,6 +51,13 @@ const PRODUCT_META: Record<ProductType, ProductMeta> = {
     note: "スリット入りのまるい鉢と同じ色の受け皿。S・Mの2サイズ、ブラック／グレー。Hachiman-kasei。",
     img: "/images/products/sen/pot-s-bk.jpg",
   },
+  // ギフトセット（2点・3点、2026-12-03）。リンク先は先頭の商品（2点または3点）のページ
+  gift: {
+    heading: "tokyoplants のギフトセット",
+    label: "モンステラ好きに贈るギフトセット",
+    note: "タオル＋靴下の2点（¥3,800）、レザーキーホルダーを加えた3点（¥11,000・送料無料）。どちらもギフトバッグ付き。",
+    img: "/images/products/gift/set3.jpg",
+  },
   warocqueanum: {
     heading: "tokyoplants で購入できます",
     label: "Anthurium Warocqueanum",
@@ -71,6 +78,7 @@ function detectType(product: BaseProduct): ProductType | null {
   if (product.url.includes("/items/94920117") || product.title.includes("Warocqueanum") || product.title.includes("ワロクアーナム")) return "warocqueanum";
   if (product.url.includes("/items/94918874") || product.title.includes("Regale") || product.title.includes("レガレ")) return "regale";
   if (product.url.includes("/items/166998845") || product.url.includes("/items/166998875")) return "sen";
+  if (product.url.includes("/items/167758568") || product.url.includes("/items/167755630") || product.url.includes("/categories/7913662")) return "gift";
   if (product.url.includes("/items/99620939") || product.title.includes("I'm original SOIL")) return "soil";
   if (product.url.includes("/items/142692278") || product.title.includes("HYDRO MINERAL")) return "hydro";
   return null;
@@ -102,7 +110,7 @@ export default function InlineProductBanner({ products, placement = "inline" }: 
 
   const { product, type: productType, meta } = primary;
   const isSoldOut = product.price === "SOLD OUT";
-  const campaignMap: Record<string, string> = { soil: "original-soil", hydro: "hydro-mineral", towel: "botanical-towel", sen: "sen" };
+  const campaignMap: Record<string, string> = { soil: "original-soil", hydro: "hydro-mineral", towel: "botanical-towel", sen: "sen", gift: "gift-set" };
   const productUrl = (() => { const u = new URL(product.url); u.searchParams.set("utm_source","media"); u.searchParams.set("utm_medium","article"); u.searchParams.set("utm_campaign", campaignMap[productType] ?? "other"); u.searchParams.set("utm_content", placement); return u.toString(); })();
 
   return (

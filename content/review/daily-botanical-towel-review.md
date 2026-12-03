@@ -5,6 +5,7 @@ description: >-
   tokyoplants の Daily Botanical Towel
   を実際に使ってレビュー。希少植物のリーフデザイン全8種、マイクロファイバー素材の使い心地、ギフトとしての魅力を紹介します。
 date: '2026-02-20'
+updated: '2026-12-03'
 category: review
 tags:
   - タオル
@@ -22,6 +23,12 @@ baseProducts:
   - title: Daily Botanical Towel｜リーフタオル
     url: 'https://www.tokyoplants.com/items/135803882'
     price: '¥2,000'
+  - title: "モンステラ好きに贈るギフト 2点セット（タオル・靴下）"
+    url: 'https://www.tokyoplants.com/items/167758568'
+    price: '¥3,800'
+  - title: "モンステラ好きに贈るギフト 3点セット（キーホルダー・タオル・靴下）"
+    url: 'https://www.tokyoplants.com/items/167755630'
+    price: '¥11,000'
   - title: 観葉植物の土『 I'm original SOIL（tokyoplantsプレミアム培養土） 』
     url: 'https://www.tokyoplants.com/items/99620939'
     price: '¥1,200〜'
@@ -98,6 +105,14 @@ tokyoplants が「希少な観葉植物を、もっと身近に」というコ�
 <!-- /character-note -->
 
 誕生日プレゼントや引っ越し祝い、ちょっとしたお礼など、さまざまなシーンで活躍します。植物に興味がない方にも、ボタニカルの世界への入り口になるかもしれません。
+
+モンステラ柄を贈るなら、同じシリーズの靴下（Daily Botanical Socks｜MONSTERA MONDAY）とギフトバッグを組み合わせたセットもあります（2026-12-03に商品ページで確認）。
+
+<!-- product-cards title="モンステラ柄をまとめて贈るなら" own="gift" -->
+- **向いている**：2点セット（¥3,800）はモンステラ柄のタオル・靴下・ギフトバッグで、単品の合計¥4,300より¥500安い。3点セット（¥11,000）はSISHICRAFTの斑入りモンステラ（タイコンステレーション）のレザーキーホルダーが加わり、送料無料
+- **選べるもの**：タオルは01（緑）か02（斑入り）のモンステラ柄、靴下はS/M（22〜25cm）かM/L（25〜28cm）。ほかの6柄はセットにないので単品で選ぶ
+- **注意**：2点セットはゆうパケット（送料¥500）で、たたんだギフトバッグが透明の袋に入って届く。外から見えないようにしたいときは購入画面の備考欄に一言書く。3点セットは数量限定
+<!-- /product-cards -->
 
 ## まとめ
 

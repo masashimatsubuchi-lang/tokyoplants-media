@@ -3,7 +3,7 @@ image: "https://images.unsplash.com/photo-1503346339662-b25ed316827c?w=1200&q=80
 title: "誕生日プレゼント 植物好きへ｜外さない実用ギフト8選"
 description: "植物好きな友人・恋人・家族への誕生日プレゼント。相手との距離感と予算で選べる実用ギフト8つを、外すリスクつきで比較しました。¥2,000のリーフタオル全8種の選び方も解説します。"
 date: "2026-06-06"
-updated: "2026-11-27"
+updated: "2026-12-03"
 category: "research"
 tags:
   - 植物好き
@@ -18,6 +18,12 @@ relatedSlugs:
   - "research/premium-plant-gift-over-10000"
   - "review/daily-botanical-towel-review"
 baseProducts:
+  - title: "モンステラ好きに贈るギフト 2点セット（タオル・靴下）"
+    url: "https://www.tokyoplants.com/items/167758568"
+    price: "¥3,800"
+  - title: "モンステラ好きに贈るギフト 3点セット（キーホルダー・タオル・靴下）"
+    url: "https://www.tokyoplants.com/items/167755630"
+    price: "¥11,000"
   - title: "Daily Botanical Towel｜リーフタオル"
     url: "https://www.tokyoplants.com/items/135803882"
     price: "¥2,000"
@@ -104,8 +110,10 @@ amazonProducts:
 | ¥1,870〜 | ⑤ 植物の本・図鑑 | 特定の属にハマっている人／知識欲がある人 | 中（既読の可能性） | [Amazonでみる](https://www.amazon.co.jp/dp/4046062738?tag=tokyoplants0f-22) |
 | ¥2,000 | ① Daily Botanical Towel | 友人・同僚など気を遣わせたくない相手／**迷ったとき** | **最も低い** | [tokyoplantsでみる](https://www.tokyoplants.com/items/135803882) |
 | ¥3,400〜 | ④ おしゃれなジョウロ | 毎日の水やりを楽しんでいる人 | 中（既に持っている可能性） | [Amazonでみる](https://www.amazon.co.jp/dp/B000UPVBQM?tag=tokyoplants0f-22) |
+| ¥3,800 | ①のタオル＋靴下のギフト2点セット | モンステラを育てている人 | 低（靴下のサイズは確認） | [ギフトセット](https://www.tokyoplants.com/items/167758568) |
 | ¥2,000〜8,000 | ⑥ おしゃれな鉢・プランター | 相手の部屋と株のサイズを把握している場合 | 高（サイズ・好みが合わないと使えない） | 園芸店・Amazon |
 | ¥3,000〜 | ⑦ 希少な観葉植物 | 次に育てたい品種まで知っている、かなり親しい相手 | 高（上の4条件次第） | [All plants](https://www.tokyoplants.com/categories/6382090) |
+| ¥11,000 | ①＋SISHICRAFTのレザーキーホルダーのギフト3点セット | モンステラを育てている人の節目の誕生日 | 低（靴下のサイズは確認） | [ギフトセット](https://www.tokyoplants.com/items/167755630) |
 | ¥18,000〜 | ⑧ Leather Botanical Collection | 節目の誕生日（30歳・40歳など）／長年お世話になった方 | 低 | [SISHICRAFT × tokyoplants](https://www.tokyoplants.com/categories/7318231) |
 
 「外すリスク」の列は、**相手の情報をどれだけ持っているかで変わる度合い**を示しています。
@@ -167,6 +175,14 @@ amazonProducts:
 
 [Daily Botanical Socks をみる →](https://www.tokyoplants.com/items/164953353)
 <!-- /callout -->
+
+タオルと靴下をまとめて贈るなら、ギフトバッグまでそろったセットもあります。予算に合わせて、¥3,800の2点セットと¥11,000の3点セットから選べます（2026-12-03に商品ページで確認）。
+
+<!-- product-cards title="モンステラ好きにまとめて贈るなら" own="gift" -->
+- **向いている**：¥3,000〜4,000の予算なら2点セット（¥3,800）。モンステラ柄のタオル・靴下・ギフトバッグで、単品の合計¥4,300より¥500安い。節目の誕生日で1万円前後なら3点セット（¥11,000）。SISHICRAFTの斑入りモンステラ（タイコンステレーション）のレザーキーホルダーが加わり、送料無料
+- **選べるもの**：タオルはモンステラ柄の斑入りか緑、靴下はS/M（22〜25cm）かM/L（25〜28cm）
+- **注意**：2点セットはゆうパケット（送料¥500）で、たたんだギフトバッグが透明の袋に入って届く。外から見えないようにしたいときは購入画面の備考欄に一言書く。3点セットは数量限定
+<!-- /product-cards -->
 
 ---
 

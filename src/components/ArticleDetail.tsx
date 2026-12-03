@@ -283,7 +283,9 @@ export default function ArticleDetail({ post }: { post: Post }) {
   // Sen（仕入れ品の鉢）のカードは、自動バナーの主役が Sen のときだけ抑止する（土の記事に鉢のカードを足しても土のバナーは残す）
   const ownCardTypes = [...post.contentHtml.matchAll(/<!--\s*product-cards\b[^>]*\bown="(\w+)"/g)].map((m) => m[1]);
   const hasOwnProductCards = ownCardTypes.some(
-    (t) => t === "soil" || t === "hydro" || t === "pot" || (t === "sen" && primaryInlineType(post.baseProducts) === "sen"),
+    (t) =>
+      t === "soil" || t === "hydro" || t === "pot" ||
+      ((t === "sen" || t === "gift") && primaryInlineType(post.baseProducts) === t),
   );
   const hasAmazonProducts =
     !post.hideAmazonBlock && !hasInlineAmazonCards && post.amazonProducts && post.amazonProducts.length > 0;
