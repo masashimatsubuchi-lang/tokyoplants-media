@@ -622,6 +622,8 @@
     '.tp-gsx-scenes b{display:block;font:700 14px/1.4 var(--tp-font);color:var(--tp-green,#22614c);margin-bottom:4px}',
     '.tp-gsx-scenes span{display:block;font:400 12.5px/1.7 var(--tp-font);color:var(--tp-ink,#1d1d1f)}',
     '.tp-gsx-items{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}',
+    '.tp-gsx-items.two{grid-template-columns:1fr 1fr}',
+    '.tp-gsx-price td[rowspan]{vertical-align:middle;line-height:1.6}',
     '.tp-gsx-items figure{margin:0;border-radius:14px;overflow:hidden;background:#fff;box-shadow:0 1px 6px rgba(0,0,0,.05)}',
     '.tp-gsx-items img{display:block;width:100%;aspect-ratio:1;object-fit:cover}',
     '.tp-gsx-items figcaption{padding:10px 12px 12px}',
@@ -654,7 +656,8 @@
     '.tp-gsx-combo button.is-on{border:2px solid var(--tp-green,#22614c);padding:11px 5px;color:var(--tp-green,#22614c)}',
     '.tp-gsx-combo button:disabled{opacity:.45;cursor:default}',
     '.tp-gsx .note{margin:8px 0 0;font:400 12px/1.7 var(--tp-font);color:#666}',
-    '@media (max-width:767px){.tp-gsx-scenes{grid-template-columns:1fr}.tp-gsx-scenes div{display:grid;grid-template-columns:40px 1fr;column-gap:12px}.tp-gsx-scenes svg{grid-row:span 2;margin:0}.tp-gsx-items{grid-template-columns:1fr 1fr 1fr;gap:8px}.tp-gsx-items figcaption{padding:8px}.tp-gsx-items span{display:none}}'
+    '@media (max-width:767px){.tp-gsx-scenes{grid-template-columns:1fr}.tp-gsx-scenes div{display:grid;grid-template-columns:40px 1fr;column-gap:12px}.tp-gsx-scenes svg{grid-row:span 2;margin:0}.tp-gsx-items{grid-template-columns:1fr 1fr 1fr;gap:8px}.tp-gsx-items figcaption{padding:8px}.tp-gsx-items span{display:none}}' +
+    '@media (max-width:767px){.tp-gsx-items.two{grid-template-columns:1fr 1fr}.tp-gsx-items.two span{display:block}}'
   ].join('');
   var GS_ICON = {
     tree: '<svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 4 9 18h5L7 28h26l-7-10h5z" fill="#2f6b4f"/><rect x="17.5" y="28" width="5" height="6" rx="1" fill="#8a5a3b"/><circle cx="20" cy="4.5" r="2.4" fill="#d4a84a"/><circle cx="15" cy="22" r="1.6" fill="#b3262e"/><circle cx="24" cy="17" r="1.6" fill="#d4a84a"/><circle cx="25" cy="25" r="1.6" fill="#b3262e"/></svg>',
@@ -663,7 +666,8 @@
   };
   function giftSetRich() {
     var id = (path.match(/^\/items\/(\d+)/) || [])[1];
-    if (id !== GIFT_SET) return;
+    if (id !== GIFT_SET && id !== PAIR_SET) return;
+    var pair = id === PAIR_SET; // 2点セット（タオル＋靴下）は同じ構成で中身・価格・送料だけ変える（2026-12-03 オーナー）
     var detail = document.querySelector('.item-detail-inner');
     if (!detail || detail.querySelector('.tp-gsx')) return;
     var traits = detail.querySelector('.tp-pdp-traits');
@@ -679,7 +683,7 @@
     };
     var box = document.createElement('div');
     box.className = 'tp-gsx';
-    box.innerHTML =
+    var set3 =
       '<div class="tp-gsx-hero"><small>CHRISTMAS ＆ BIRTHDAY GIFT</small>' +
         '<b>モンステラが好きな人への<br>贈り物に。</b>' +
         '<span>斑入りモンステラのレザーキーホルダーに、モンステラ柄のタオルと靴下を合わせました。鍵につけて、キッチンで、毎日の足もとで。暮らしのあちこちで好きな植物を感じられるセットです。赤いギフトバッグに包んでお届けします。</span></div>' +
@@ -705,14 +709,40 @@
           '<tr><td>ギフトバッグ</td><td>¥300</td><td class="set">無料</td></tr>' +
         '</tbody><tfoot><tr><td>合計（税込）</td><td><s>¥12,300</s></td><td class="set">¥11,000</td></tr></tfoot></table>' +
         '<div class="tp-gsx-bars" role="img" aria-label="単品の合計12,300円、セット11,000円">' + bar('単品の合計', 12300, 12300, '') + bar('セット', 11000, 12300, 'set') + '</div>' +
-        '<p class="note">送料は無料です（1万円以上のご注文）。</p></section>' +
+        '<p class="note">送料は無料です（1万円以上のご注文）。</p></section>';
+    var set2 =
+      '<div class="tp-gsx-hero"><small>CHRISTMAS ＆ BIRTHDAY GIFT</small>' +
+        '<b>モンステラが好きな人への<br>ちょっとした贈り物に。</b>' +
+        '<span>モンステラ柄のタオルと靴下を、ギフトバッグに包んでお届けします。キッチンや洗面所で、毎日の足もとで。気軽に贈れて、ちゃんと使ってもらえる2点セットです。</span></div>' +
 
+      '<section><h2>こんなときの贈り物に</h2><div class="tp-gsx-scenes">' +
+        '<div>' + GS_ICON.tree + '<b>クリスマスに</b><span>赤い不織布のギフトバッグに、FOR YOU のタグを添えてお届けします。</span></div>' +
+        '<div>' + GS_ICON.cake + '<b>誕生日に</b><span>植物好きの友人や家族へ。好きな植物の話がはずむ、毎日使える贈り物です。</span></div>' +
+        '<div>' + GS_ICON.leaf + '<b>ちょっとしたお礼に</b><span>プチギフトやお返しに。気をつかわせすぎない価格で、ちゃんと使ってもらえます。</span></div>' +
+      '</div></section>' +
+
+      '<section><h2>セットの中身</h2><p class="lead">2つとも、モンステラの葉がモチーフです。</p><div class="tp-gsx-items two">' +
+        '<figure><img src="' + GS_IMG + 'towel.jpg" alt="ドアノブに掛けた斑入りモンステラのタオル" loading="lazy"><figcaption><em>家で使う</em><b>リーフタオル</b><span>キッチンや洗面所に。約30×20cm、吸水・速乾のマイクロファイバー。</span></figcaption></figure>' +
+        '<figure><img src="' + GS_IMG + 'socks.jpg" alt="モンステラ柄の靴下を履いた足もと" loading="lazy"><figcaption><em>身につける</em><b>靴下</b><span>後ろ姿に「MONSTERA」「MONDAY」。ユニセックスのコーマコットン。</span></figcaption></figure>' +
+      '</div>' +
+      '<div class="tp-gsx-bag"><img src="https://media.tokyoplants.com/shop/gift-bag-yupacket.jpg" alt="透明の袋に入った赤いギフトバッグとFOR YOUのタグ" loading="lazy"><p><b>＋ ギフトバッグ（無料）</b><br>2点をまとめて赤い不織布のギフトバッグに包み、FOR YOU のタグを添えます。ポストにお届けするため、写真のように透明の袋に入れて送ります。外から見えないようにしたいときは、購入画面の備考欄に一言お書き添えください。</p></div></section>' +
+
+      '<section><h2>単品でそろえるより、500円お得</h2>' +
+        '<table class="tp-gsx-price"><thead><tr><th></th><th>単品</th><th class="set">セット</th></tr></thead><tbody>' +
+          '<tr><td>リーフタオル</td><td>¥2,000</td><td class="set" rowspan="3">3つ込みで<br>¥3,800</td></tr>' +
+          '<tr><td>靴下</td><td>¥2,000</td></tr>' +
+          '<tr><td>ギフトバッグ</td><td>¥300</td></tr>' +
+        '</tbody><tfoot><tr><td>合計（税込）</td><td><s>¥4,300</s></td><td class="set">¥3,800</td></tr></tfoot></table>' +
+        '<div class="tp-gsx-bars" role="img" aria-label="単品の合計4,300円、セット3,800円">' + bar('単品の合計', 4300, 4300, '') + bar('セット', 3800, 4300, 'set') + '</div>' +
+        '<p class="note">送料はゆうパケット（ポスト投函）の全国一律500円です。</p></section>';
+    var combo =
       '<section><h2>組み合わせを選ぶ</h2><p class="lead">タオルの柄と靴下のサイズで、4通りから選べます。タップすると、購入欄で選んだ状態になります。</p>' +
         '<div class="tp-gsx-combo">' +
           '<span></span><span class="hd">靴下 S/M<br>22〜25cm</span><span class="hd">靴下 M/L<br>25〜28cm</span>' +
           '<span class="rw"><img src="' + GS_IMG + 'towel.jpg" alt="" loading="lazy">斑入り</span><button type="button" data-t="斑入り" data-k="S/M">斑入り × S/M</button><button type="button" data-t="斑入り" data-k="M/L">斑入り × M/L</button>' +
-          '<span class="rw"><img src="' + GS_IMG + 'towel-green.jpg" alt="" loading="lazy">通常</span><button type="button" data-t="緑" data-k="S/M">通常 × S/M</button><button type="button" data-t="緑" data-k="M/L">通常 × M/L</button>' +
-        '</div><p class="note">キーホルダーは斑入りモンステラ（タイコンステレーション）の1種類です。手作業のため、形や斑の入り方は1点ずつ違います。</p></section>';
+          '<span class="rw"><img src="' + GS_IMG + 'towel-green.jpg" alt="" loading="lazy">通常</span><button type="button" data-t="緑" data-k="S/M">通常 × S/M</button><button type="button" data-t="緑" data-k="M/L">通常 × M/L</button>';
+    box.innerHTML = (pair ? set2 : set3) + combo + (pair ? '</div></section>' :
+      '</div><p class="note">キーホルダーは斑入りモンステラ（タイコンステレーション）の1種類です。手作業のため、形や斑の入り方は1点ずつ違います。</p></section>');
 
     var intro = traits.firstElementChild;
     if (intro && intro.tagName === 'DIV') traits.insertBefore(box, intro.nextSibling);
