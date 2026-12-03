@@ -87,6 +87,20 @@ const OWN_PRODUCTS: { name: string; url: string; image: string; description: str
     availability: "PreOrder",
   },
   {
+    name: "モンステラ好きに贈るギフト 2点セット（タオル・靴下）",
+    url: "https://www.tokyoplants.com/items/167758568",
+    image: "/images/products/gift/set2.jpg",
+    description: "Daily Botanical Towel のモンステラ柄（斑入り／緑）と、モンステラ柄の靴下 MONSTERA MONDAY（S/M・M/L）をギフトバッグに包んだセット。単品合計より500円お得。ゆうパケット送料500円。",
+    low: 3800,
+  },
+  {
+    name: "モンステラ好きに贈るギフト 3点セット（キーホルダー・タオル・靴下）",
+    url: "https://www.tokyoplants.com/items/167755630",
+    image: "/images/products/gift/set3.jpg",
+    description: "SISHICRAFT の斑入りモンステラのレザーキーホルダーに、モンステラ柄のタオルと靴下を添えたギフトセット。赤い不織布にゴールドのリボンのギフトバッグ付き、送料無料。単品合計より1,300円お得。数量限定。",
+    low: 11000,
+  },
+  {
     name: "MOCHI POT（モチポット）3号",
     url: "https://www.tokyoplants.com/items/140571906",
     image: "/images/products/mochi-pot-main.jpg",
@@ -118,7 +132,7 @@ const ITEMS_FAQ: FaqItem[] = [
   {
     question: "観葉植物が好きな人へのプレゼントには何がいいですか？",
     answer:
-      "葉の形をしたタオル「Daily Botanical Towel」（2,000円〜、3枚・6枚・全8種のセットあり）、モンステラ柄のソックス「Daily Botanical Socks」（2,000円）、革で作られた植物「Leather Botanical Collection」（19,800円〜）があります。ギフトバッグ（1袋300円）でお包みできます。",
+      "モンステラ柄のタオルと靴下をギフトバッグに包んだ「ギフト2点セット」（3,800円）と、SISHICRAFTのレザーキーホルダーを加えた「3点セット」（11,000円・送料無料）があります。単品では、葉の形をしたタオル「Daily Botanical Towel」（2,000円〜、3枚・6枚・全8種のセットあり）、モンステラ柄のソックス「Daily Botanical Socks」（2,000円）、革で作られた植物「Leather Botanical Collection」（19,800円〜）があります。ギフトバッグ（1袋300円）でお包みできます。",
   },
   {
     question: "tokyoplants で鉢は買えますか？",

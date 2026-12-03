@@ -2,6 +2,14 @@ import Image from "next/image";
 
 const SHOP_PRODUCTS = [
   {
+    title: "モンステラ好きに贈る\nギフトセット（2点・3点）",
+    price: "¥3,800〜",
+    url: "https://www.tokyoplants.com/categories/7913662?utm_source=media&utm_medium=article&utm_campaign=shop-banner&utm_content=shop-banner",
+    image: "/images/products/gift/set3.jpg",
+    tags: ["NEW", "ギフトバッグ付き"],
+    soldOut: false,
+  },
+  {
     title: "Sen ローリーポット 丸\n鉢と受け皿のセット",
     price: "¥2,600〜",
     url: "https://www.tokyoplants.com/categories/7903585?utm_source=media&utm_medium=article&utm_campaign=shop-banner&utm_content=shop-banner",

@@ -36,6 +36,17 @@ export interface RecommendedItemSection {
 
 export const RECOMMENDED_OWN_ITEMS: RecommendedItem[] = [
   {
+    // 2026-12-03 発売。リンク先は2点・3点が並ぶ Gift Set カテゴリー
+    title: "モンステラ好きに贈るギフトセット（2点・3点）",
+    source: "tokyoplants",
+    url: "https://www.tokyoplants.com/categories/7913662",
+    image: "/images/products/gift/set3.jpg",
+    price: "¥3,800〜",
+    badge: "GIFT SET",
+    reason: "モンステラ柄のタオルと靴下の2点（¥3,800）、SISHICRAFTのレザーキーホルダーを加えた3点（¥11,000・送料無料）。どちらもギフトバッグ付き。",
+    relatedSlugs: ["research/christmas-gift-houseplant-lover", "research/houseplant-lover-gift-ideas"],
+  },
+  {
     title: "I'm original SOIL（tokyoplantsプレミアム培養土）",
     source: "tokyoplants",
     url: "https://www.tokyoplants.com/items/99620939",

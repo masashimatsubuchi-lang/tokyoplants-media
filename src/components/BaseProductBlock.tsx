@@ -26,6 +26,9 @@ export default function BaseProductBlock({ products }: { products: BaseProduct[]
     "166998875": "/images/products/sen/pot-m-gy.jpg",
     "167062417": "/images/products/sen/stand-s-bk.jpg",
     "167089954": "/images/products/sen/rope-hang.jpg",
+    // ギフトセット（2点・3点）。campaign は gift-set
+    "167758568": "/images/products/gift/set2.jpg",
+    "167755630": "/images/products/gift/set3.jpg",
   };
   const senId = (product: BaseProduct): string | undefined =>
     Object.keys(SEN_IMAGES).find((id) => product.url.includes(`/items/${id}`));
@@ -65,7 +68,9 @@ export default function BaseProductBlock({ products }: { products: BaseProduct[]
     if (isTowelProduct(product)) return addUtm(product.url, "botanical-towel");
     if (isSocksProduct(product)) return addUtm(product.url, "botanical-socks");
     if (isMochiPot(product)) return addUtm(product.url, "mochi-pot");
-    if (senId(product)) return addUtm(product.url, "sen");
+    const id = senId(product);
+    if (id === "167758568" || id === "167755630") return addUtm(product.url, "gift-set");
+    if (id) return addUtm(product.url, "sen");
     return addUtm(product.url, "other");
   };
 

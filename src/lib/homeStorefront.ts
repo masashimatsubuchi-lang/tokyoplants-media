@@ -56,6 +56,24 @@ export interface OwnProduct {
 
 
 export const OWN_COLLECTION: OwnProduct[] = [
+  // ギフトセット（2026-12-03 発売）。クリスマス前なので棚の先頭。2点・3点は別の商品ページなので切り替えでリンク先も変わる。
+  // 価格は BASE（2026-12-03）。変えたら ownProducts.ts・ShopBanner・/items・llms.txt も直す
+  {
+    id: "gift",
+    kind: "モンステラ好きに贈る・ギフトバッグ付き",
+    name: "Gift Set",
+    catchCopy: "好きな植物に、毎日会える贈り物。",
+    price: "¥3,800",
+    image: "/images/products/gift/set2.jpg",
+    alt: "ギフト2点セット：モンステラ柄のタオルと靴下、ギフトバッグ",
+    photo: true,
+    variantStyle: "size",
+    variants: [
+      { name: "2点セット", price: "¥3,800", image: "/images/products/gift/set2.jpg", alt: "ギフト2点セット：モンステラ柄のタオルと靴下、ギフトバッグ", href: ecUrl("/items/167758568", "collection-gift-2") },
+      { name: "3点セット", price: "¥11,000", image: "/images/products/gift/set3.jpg", alt: "ギフト3点セット：斑入りモンステラのレザーキーホルダー、タオル、靴下、ギフトバッグ", href: ecUrl("/items/167755630", "collection-gift-3") },
+    ],
+    href: ecUrl("/items/167758568", "collection-gift-2"),
+  },
   {
     id: "soil",
     kind: "tokyoplantsプレミアム培養土",

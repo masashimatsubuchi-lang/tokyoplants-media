@@ -54,6 +54,16 @@ export const OWN_PRODUCTS: Record<OwnProductType, OwnProduct> = {
     campaign: "sen",
     badge: "SELECTED ITEM｜Hachiman-kasei",
   },
+  // ギフトセット（2026-12-03 発売）。リンク先は2点・3点が並ぶ Gift Set カテゴリー。価格は BASE（2026-12-03）
+  gift: {
+    name: "モンステラ好きに贈るギフトセット（2点・3点）",
+    spec: "タオル＋靴下 ¥3,800（送料¥500）／レザーキーホルダー＋タオル＋靴下 ¥11,000（送料無料）。どちらもギフトバッグ付き",
+    image: "/images/products/gift/set3.jpg",
+    url: "https://www.tokyoplants.com/categories/7913662",
+    price: "¥3,800〜",
+    campaign: "gift-set",
+    badge: "GIFT SET｜tokyoplants",
+  },
 };
 
 /** baseProducts の中から、その自社商品の行を探す（価格を記事側の値に合わせるため） */
