@@ -557,11 +557,58 @@
     }
     sel.parentNode.insertBefore(wrap, sel.nextSibling);
     apply();
+    giftSetSwitch(detail, id);
+  }
+  // 2点セットと3点セットを行き来できるカード（2026-12-03 オーナー）。価格は BASE と手で合わせる（変えたらここも直す）
+  // 相手のページが非公開（404）のときは出さない
+  var GIFT_SETS = [
+    { id: PAIR_SET, tag: '2点セット', items: 'タオル＋靴下', price: '¥3,800', sub: '＋送料¥500', img: 'set2.jpg' },
+    { id: GIFT_SET, tag: '3点セット', items: 'キーホルダー＋タオル＋靴下', price: '¥11,000', sub: '送料無料', img: 'set3.jpg' }
+  ];
+  function giftSetSwitch(detail, id) {
+    var form = detail.querySelector('form.x_purchaseForm');
+    var other = GIFT_SETS.filter(function (g) { return g.id !== id; })[0];
+    if (!form || !other || detail.querySelector('.tp-gsw')) return;
+    fetch(base + '/items/' + other.id, { method: 'HEAD', credentials: 'same-origin' }).then(function (r) {
+      if (!r.ok || detail.querySelector('.tp-gsw')) return;
+      var box = document.createElement('div');
+      box.className = 'tp-gsw';
+      box.innerHTML = '<p class="tp-gsw-ttl">ギフトセットは2種類。贈る相手に合わせてお選びください</p><div class="tp-gsw-cards">' + GIFT_SETS.map(function (g) {
+        var here = g.id === id;
+        return (here ? '<div class="tp-gsw-card is-here" aria-current="page">' : '<a class="tp-gsw-card" href="' + base + '/items/' + g.id + '">') +
+          '<img src="https://media.tokyoplants.com/shop/gift/' + g.img + '" alt="ギフト' + g.tag + '（' + g.items + '）" loading="lazy">' +
+          '<span class="tp-gsw-tag">' + g.tag + (here ? '<em>表示中</em>' : '') + '</span>' +
+          '<span class="tp-gsw-items">' + g.items + '</span>' +
+          '<span class="tp-gsw-price">' + g.price + '<small>' + g.sub + '</small></span>' +
+          (here ? '</div>' : '<span class="tp-gsw-go">このセットを見る →</span></a>');
+      }).join('') + '</div>';
+      if (!document.getElementById('tp-gsx-css')) {
+        var st = document.createElement('style');
+        st.id = 'tp-gsx-css';
+        st.textContent = GS_CSS;
+        document.head.appendChild(st);
+      }
+      form.parentNode.insertBefore(box, form);
+    }).catch(function () {});
   }
 
   // モンステラのギフトセットの説明ブロック（2026-12-03）: 贈る場面・セット内容・価格の比較・組み合わせの表。写真は media に置いた固定ファイル（BASE の写真は差し替えでファイル名が変わるため）
   var GS_IMG = 'https://media.tokyoplants.com/shop/gift/';
   var GS_CSS = [
+    '.tp-gsw{margin:4px 0 18px}',
+    '.tp-gsw-ttl{margin:0 0 8px!important;font:600 13px/1.5 var(--tp-font)!important;color:var(--tp-ink,#1d1d1f)}',
+    '.tp-gsw-cards{display:grid;grid-template-columns:1fr 1fr;gap:10px}',
+    '.tp-gsw-card{display:grid;grid-template-columns:64px 1fr;column-gap:10px;align-content:start;padding:10px;border:1px solid #e3e1dc;border-radius:12px;background:#fff;color:inherit!important;text-decoration:none!important}',
+    '.tp-gsw-card.is-here{border:2px solid #8e2a2e}',
+    '.tp-gsw-card img{grid-row:1 / span 4;display:block;width:64px;height:64px;border-radius:8px;object-fit:cover}',
+    '.tp-gsw-card span{display:block;grid-column:2;min-width:0}',
+    '.tp-gsw-tag{font:700 14px/1.4 var(--tp-font);color:#8e2a2e}',
+    '.tp-gsw-tag em{display:inline-block;margin-left:6px;padding:1px 6px;border-radius:999px;background:#8e2a2e;color:#fff;font:600 10px/1.5 var(--tp-font);font-style:normal;vertical-align:2px}',
+    '.tp-gsw-items{font:400 12px/1.5 var(--tp-font);color:#55575b}',
+    '.tp-gsw-price{margin-top:2px;font:600 14px/1.4 var(--tp-font)}',
+    '.tp-gsw-price small{display:block;font:400 11px/1.4 var(--tp-font);color:#6e6e73}',
+    '.tp-gsw-go{margin-top:4px;font:600 12px/1.4 var(--tp-font);color:var(--tp-green,#22614c)}',
+    '@media (max-width:420px){.tp-gsw-card{grid-template-columns:48px 1fr;column-gap:8px;padding:8px}.tp-gsw-card img{width:48px;height:48px}}',
     '.tp-gsx{margin:20px 0 8px;display:grid;gap:28px}',
     '.tp-gsx h2{margin:0 0 4px;font:700 18px/1.45 var(--tp-font);color:var(--tp-ink,#1d1d1f)}',
     '.tp-gsx .lead{margin:0 0 12px;font:400 13px/1.7 var(--tp-font);color:#555}',
@@ -1872,7 +1919,7 @@
     }
   }
   // 他社の商品（仕入れ品）は、テーマが定番品に付ける「TOKYOPLANTS ORIGINAL」を書き換える（2026-11-25 Sen ローリーポット）
-  var BRAND_LABEL = [[/Sen ローリーポット|Roly Pot/, 'SELECTED ITEM  /  HACHIMAN'], [/モンステラ好きに贈るギフトセット|斑入りモンステラのギフトセット/, 'GIFT SET  /  SISHICRAFT × TOKYOPLANTS']];
+  var BRAND_LABEL = [[/Sen ローリーポット|Roly Pot/, 'SELECTED ITEM  /  HACHIMAN'], [/ギフト 3点セット|モンステラ好きに贈るギフトセット|斑入りモンステラのギフトセット/, 'GIFT SET  /  SISHICRAFT × TOKYOPLANTS']];
   function itemBrandLabel(detail) {
     var over = detail.querySelector('.tp-pdp-over');
     var name = (detail.querySelector('h1') || {}).textContent || '';
