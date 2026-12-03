@@ -489,9 +489,10 @@
 
   // モンステラのギフトセット（2026-12-03）: BASE の種類は「タオル×靴下」の4通り。画面ではタオルの柄と靴下のサイズを別々に選び、該当する種類を選ぶ
   var GIFT_SET = '167755630';
+  var PAIR_SET = '167758568'; // タオルと靴下のギフトセット（2026-12-03）。種類の名前はモンステラのギフトセットと同じ
   function giftSetPage() {
     var id = (path.match(/^\/items\/(\d+)/) || [])[1];
-    if (id !== GIFT_SET) return;
+    if (id !== GIFT_SET && id !== PAIR_SET) return;
     var detail = document.querySelector('.item-detail-inner');
     if (!detail || detail.dataset.tpGift) return;
     var sel = detail.querySelector('#valiationSelect, select[name="select"]');
@@ -1853,7 +1854,7 @@
     }
   }
   // 他社の商品（仕入れ品）は、テーマが定番品に付ける「TOKYOPLANTS ORIGINAL」を書き換える（2026-11-25 Sen ローリーポット）
-  var BRAND_LABEL = [[/Sen ローリーポット|Roly Pot/, 'SELECTED ITEM  /  HACHIMAN'], [/モンステラ[^｜]*ギフトセット/, 'GIFT SET  /  SISHICRAFT × TOKYOPLANTS']];
+  var BRAND_LABEL = [[/Sen ローリーポット|Roly Pot/, 'SELECTED ITEM  /  HACHIMAN'], [/モンステラ好きに贈るギフトセット|斑入りモンステラのギフトセット/, 'GIFT SET  /  SISHICRAFT × TOKYOPLANTS']];
   function itemBrandLabel(detail) {
     var over = detail.querySelector('.tp-pdp-over');
     var name = (detail.querySelector('h1') || {}).textContent || '';
