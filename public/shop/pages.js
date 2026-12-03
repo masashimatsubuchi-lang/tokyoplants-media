@@ -1107,9 +1107,8 @@
       link.dataset.tpPath = b.dataset.path;
     });
   }
-  // STORE のアイコン列の先頭に Gift Set（2026-12-03 オーナー提案）。ギフトセットのカテゴリー 7913662 へ。
+  // STORE のアイコン列の HYDRO MINERAL の右に Gift Set（2026-12-03 オーナー提案・位置もオーナー指定）。ギフトセットのカテゴリー 7913662 へ。
   // アイコンはギフトバッグ（赤・ゴールドのリボン）の写真を macOS Vision で切り抜いたもの（media/public/shop/gift/collection.png）。
-  // 年末のギフト需要向けに先頭に置いている。時期が過ぎたら位置を見直す
   function collGift() {
     var coll = document.querySelector('.tp-coll');
     if (!coll || coll.querySelector('[data-tp-path="/categories/7913662"]')) return;
@@ -1117,7 +1116,8 @@
     a.href = base + '/categories/7913662';
     a.dataset.tpPath = '/categories/7913662';
     a.innerHTML = '<img src="https://media.tokyoplants.com/shop/gift/collection.png" alt="Gift Set" loading="lazy"><span>Gift Set</span>';
-    coll.insertBefore(a, coll.firstChild);
+    var hydro = coll.querySelector('a[href*="/items/142692278"]');
+    coll.insertBefore(a, hydro ? hydro.nextSibling : coll.firstChild); // HYDRO MINERAL の右（2026-12-03 オーナー指定）
     var css = document.createElement('style');
     css.textContent = '.tp-wrap .tp-coll{grid-template-columns:repeat(10,1fr)}';
     document.head.appendChild(css);
