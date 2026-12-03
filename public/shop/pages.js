@@ -99,6 +99,11 @@
     '.tp-tw-pick{margin:4px 0 20px;padding:14px;border:1.5px solid var(--tp-line,#e3e3e0);border-radius:14px;font-family:var(--tp-font)}',
     '.tp-tw-gift{margin:12px 0 0;padding:12px 14px;border-radius:12px;background:var(--tp-tint,#eef2ee);font:400 12.5px/1.7 var(--tp-font);color:var(--tp-ink,#1d1d1f)}',
     '.tp-tw-gift b{display:block;font-weight:700;margin-bottom:2px}',
+    // モンステラのギフトセット: タオルの柄と靴下のサイズを別々に選ぶ
+    '.tp-gs{margin:4px 0 8px}',
+    '.tp-gs-row{margin:0 0 12px}',
+    '.tp-gs-label{display:block;margin:0 0 6px;font:700 12.5px/1.5 var(--tp-font);color:var(--tp-ink,#1d1d1f)}',
+    '.tp-gs-note{margin:-4px 0 10px;font:400 12px/1.6 var(--tp-font);color:#b3261e}',
     '.tp-tw-gift.has-img{display:flex;gap:12px;align-items:flex-start}',
     '.tp-tw-gift-img{flex:0 0 64px;width:64px;height:64px;border-radius:8px;object-fit:cover;display:block}',
     '.tp-tw-gift-txt{flex:1;min-width:0}',
@@ -481,6 +486,69 @@
   ];
   // 2025-11〜2026-10 の当店のタオル注文 322件のうち、2枚以上は 209件（65%）
   var TOWEL_FACT = 'タオルをご注文の方の約3人に2人が、2枚以上をまとめて購入しています（2025年11月〜2026年10月・当店のご注文）';
+
+  // モンステラのギフトセット（2026-12-03）: BASE の種類は「タオル×靴下」の4通り。画面ではタオルの柄と靴下のサイズを別々に選び、該当する種類を選ぶ
+  var GIFT_SET = '167755630';
+  function giftSetPage() {
+    var id = (path.match(/^\/items\/(\d+)/) || [])[1];
+    if (id !== GIFT_SET) return;
+    var detail = document.querySelector('.item-detail-inner');
+    if (!detail || detail.dataset.tpGift) return;
+    var sel = detail.querySelector('#valiationSelect, select[name="select"]');
+    if (!sel) return;
+    detail.dataset.tpGift = '1';
+    var orig = sel.nextElementSibling;
+    if (orig && orig.classList.contains('tp-choice')) orig.style.display = 'none';
+    var AXES = [
+      { key: 'towel', label: 'タオルの柄', opts: [['斑入り', 'モンステラ 斑入り'], ['緑', 'モンステラ（通常）']] },
+      { key: 'socks', label: '靴下のサイズ', opts: [['S/M', 'S/M（22〜25cm）'], ['M/L', 'M/L（25〜28cm）']] }
+    ];
+    var cur0 = sel.options[sel.selectedIndex] ? sel.options[sel.selectedIndex].text : '';
+    var state = { towel: /タオル 緑/.test(cur0) ? '緑' : '斑入り', socks: /M\/L/.test(cur0) ? 'M/L' : 'S/M' };
+    function find(t, k) {
+      return Array.prototype.filter.call(sel.options, function (o) { return o.value && o.text.indexOf('タオル ' + t) >= 0 && o.text.indexOf('靴下 ' + k) >= 0; })[0];
+    }
+    var wrap = document.createElement('div');
+    wrap.className = 'tp-gs';
+    var note = document.createElement('p');
+    note.className = 'tp-gs-note';
+    var groups = {};
+    AXES.forEach(function (ax) {
+      var row = document.createElement('div');
+      row.className = 'tp-gs-row';
+      row.innerHTML = '<span class="tp-gs-label">' + ax.label + '</span>';
+      var g = document.createElement('div');
+      g.className = 'tp-choice';
+      g.setAttribute('role', 'group');
+      g.setAttribute('aria-label', ax.label);
+      ax.opts.forEach(function (o) {
+        var b = document.createElement('button');
+        b.type = 'button';
+        b.textContent = o[1];
+        b.dataset.v = o[0];
+        b.addEventListener('click', function () { state[ax.key] = o[0]; apply(); });
+        g.appendChild(b);
+      });
+      groups[ax.key] = g;
+      row.appendChild(g);
+      wrap.appendChild(row);
+    });
+    wrap.appendChild(note);
+    function apply() {
+      Object.keys(groups).forEach(function (k) {
+        groups[k].querySelectorAll('button').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.v === state[k])); });
+      });
+      var opt = find(state.towel, state.socks);
+      if (opt && sel.value !== opt.value) {
+        sel.value = opt.value;
+        sel.dispatchEvent(new Event('change', { bubbles: true }));
+      }
+      note.textContent = opt && opt.disabled ? 'この組み合わせは売り切れです。ほかの組み合わせをお選びください。' : '';
+      note.style.display = note.textContent ? '' : 'none';
+    }
+    sel.parentNode.insertBefore(wrap, sel.nextSibling);
+    apply();
+  }
 
   function towelPage() {
     var id = (path.match(/^\/items\/(\d+)/) || [])[1];
@@ -1648,7 +1716,7 @@
     }
   }
   // 他社の商品（仕入れ品）は、テーマが定番品に付ける「TOKYOPLANTS ORIGINAL」を書き換える（2026-11-25 Sen ローリーポット）
-  var BRAND_LABEL = [[/Sen ローリーポット|Roly Pot/, 'SELECTED ITEM  /  HACHIMAN']];
+  var BRAND_LABEL = [[/Sen ローリーポット|Roly Pot/, 'SELECTED ITEM  /  HACHIMAN'], [/モンステラのギフトセット/, 'GIFT SET  /  SISHICRAFT × TOKYOPLANTS']];
   function itemBrandLabel(detail) {
     var over = detail.querySelector('.tp-pdp-over');
     var name = (detail.querySelector('h1') || {}).textContent || '';
@@ -1814,7 +1882,7 @@
     if (/^\/community\/?$/.test(path)) communityPage();
     // テーマ（item.html）が購入欄を並べ替え・選択欄をボタン化し終えてから動かす（先に動くと二重表示・選択画面なしになる）
     (function wait(t) {
-      if (document.querySelector('.item-detail-inner .tp-choice, .item-detail-inner .tp-sets') || t > 40) towelPage();
+      if (document.querySelector('.item-detail-inner .tp-choice, .item-detail-inner .tp-sets') || t > 40) { towelPage(); giftSetPage(); }
       else setTimeout(function () { wait(t + 1); }, 100);
     })(0);
     // ソックス・SISHICRAFT: テーマが説明文を節に分け終えてから（.tp-acc ができてから）動かす
