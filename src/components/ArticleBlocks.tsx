@@ -334,6 +334,48 @@ function AmazonCards({
  * 以前は自社商品を「Pick Up」の小さなバナー1つで案内していたが、同じ記事のAmazonの商品カードの
  * 約8分の1しか押されていなかった（2026-10-08〜11-04）。広告枠ではなく、選択肢の1つとして
  * 写真・名前・価格・合う理由・弱点を並べる。amazon="true" なら他社の選択肢も同じ枠に並べる。 */
+/* ---------- ギフトセット：写真が主役のカード（2026-12-03 オーナー「情緒的な商品なので無理に説明しない。写真を見たら興味を持つ」）
+ * 2点・3点の写真を並べ、名前と価格だけを添える。本文の箇条書き（向いている・注意）は出さない。価格は BASE（2026-12-03）。 */
+const GIFT_SET_CARDS = [
+  { id: "167758568", label: "2点セット", items: "タオル・靴下", price: "¥3,800", image: "/images/products/gift/set2.jpg", alt: "モンステラ柄のタオルと靴下、ギフトバッグ" },
+  { id: "167755630", label: "3点セット", items: "キーホルダー・タオル・靴下", price: "¥11,000", image: "/images/products/gift/set3.jpg", alt: "斑入りモンステラのレザーキーホルダー、タオル、靴下、ギフトバッグ" },
+];
+
+function GiftSetCards({ title }: { title: string }) {
+  const href = (id: string, label: string) => {
+    const u = new URL(`https://www.tokyoplants.com/items/${id}`);
+    u.searchParams.set("utm_source", "media");
+    u.searchParams.set("utm_medium", "article");
+    u.searchParams.set("utm_campaign", "gift-set");
+    u.searchParams.set("utm_content", label === "2点セット" ? "gift-card-2" : "gift-card-3");
+    return u.toString();
+  };
+  return (
+    <section className="not-prose my-8">
+      <p className="mb-3 text-[15px] font-bold text-zinc-800">{title || "モンステラ好きに贈るギフトセット"}</p>
+      <div className="grid grid-cols-2 gap-3">
+        {GIFT_SET_CARDS.map((g) => (
+          <a
+            key={g.id}
+            href={href(g.id, g.label)}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="group block overflow-hidden rounded-2xl bg-[#f5f5f7] transition-shadow hover:shadow-md"
+          >
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src={g.image} alt={g.alt} className="aspect-square w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]" loading="lazy" />
+            <div className="px-3 pb-3 pt-2.5">
+              <p className="text-[13px] font-bold text-zinc-900">GIFT {g.label}</p>
+              <p className="mt-0.5 text-[11.5px] leading-snug text-zinc-500">{g.items}</p>
+              <p className="mt-1 text-[14px] font-semibold text-zinc-900">{g.price}</p>
+            </div>
+          </a>
+        ))}
+      </div>
+    </section>
+  );
+}
+
 function ProductCards({
   block,
   baseProducts,
@@ -344,6 +386,7 @@ function ProductCards({
   amazonProducts: AmazonProduct[];
 }) {
   if (!block.own) return null;
+  if (block.own === "gift") return <GiftSetCards title={block.title} />;
   const own = OWN_PRODUCTS[block.own];
   const price = findOwnInBaseProducts(block.own, baseProducts)?.price || own.price;
   const others = block.showAmazon ? amazonProducts : [];
