@@ -107,6 +107,7 @@
     '.tp-tw-gift.has-img{display:flex;gap:12px;align-items:flex-start}',
     '.tp-tw-gift-img{flex:0 0 64px;width:64px;height:64px;border-radius:8px;object-fit:cover;display:block}',
     '.tp-tw-gift-txt{flex:1;min-width:0}',
+    '.tp-tw-gift-note{display:block;margin-top:6px;color:#55575b}',
     '.tp-tw-gift a{display:inline-block!important;width:auto!important;margin-top:6px!important;padding:0!important;border:0!important;background:none!important;color:var(--tp-green,#22614c)!important;font:600 12.5px/1.7 var(--tp-font)!important;text-decoration:underline!important;text-underline-offset:3px}',
     '.tp-tw-hint{margin:0 0 8px;font:600 12px/1.6 var(--tp-font);color:#c0392b;text-align:center}',
     '.tp-tw-hint:empty{display:none}',
@@ -488,6 +489,13 @@
   var TOWEL_FACT = 'タオルをご注文の方の約3人に2人が、2枚以上をまとめて購入しています（2025年11月〜2026年10月・当店のご注文）';
 
   // モンステラのギフトセット（2026-12-03）: BASE の種類は「タオル×靴下」の4通り。画面ではタオルの柄と靴下のサイズを別々に選び、該当する種類を選ぶ
+  // ギフトバッグの写真（2026-12-03）: ゆうパック＝リボンを結んだ袋、ゆうパケット（ポスト投函）＝たたんだ袋を透明の袋に入れたもの
+  function giftBagImg(post) {
+    return post
+      ? '<img class="tp-tw-gift-img" src="https://media.tokyoplants.com/shop/gift-bag-yupacket.jpg" alt="透明の袋に入った赤いギフトバッグとFOR YOUのタグ" width="64" height="64" loading="lazy">'
+      : '<img class="tp-tw-gift-img" src="https://media.tokyoplants.com/shop/gift-bag.jpg" alt="赤い不織布にゴールドのリボンのギフトバッグ" width="64" height="64" loading="lazy">';
+  }
+  var GIFT_POST_NOTE = '<span class="tp-tw-gift-note">ポストにお届けする場合は、写真のように透明の袋に入れて送るため、外からギフトバッグが見えます。サプライズで渡したいときなど、見えないように包んでほしい場合は、備考欄に一言お書き添えください。</span>';
   var GIFT_SET = '167755630';
   var PAIR_SET = '167758568'; // タオルと靴下のギフトセット（2026-12-03）。種類の名前はモンステラのギフトセットと同じ
   function giftSetPage() {
@@ -557,10 +565,10 @@
     '.tp-gsx{margin:20px 0 8px;display:grid;gap:28px}',
     '.tp-gsx h2{margin:0 0 4px;font:700 18px/1.45 var(--tp-font);color:var(--tp-ink,#1d1d1f)}',
     '.tp-gsx .lead{margin:0 0 12px;font:400 13px/1.7 var(--tp-font);color:#555}',
-    '.tp-gsx-hero{padding:20px 18px;border-radius:16px;background:linear-gradient(135deg,#7a1f24,#a12f33);color:#fff}',
-    '.tp-gsx-hero small{display:block;font:600 11px/1.4 var(--tp-font);letter-spacing:.12em;color:#e9cf9a}',
-    '.tp-gsx-hero b{display:block;margin:6px 0 6px;font:700 20px/1.45 var(--tp-font)}',
-    '.tp-gsx-hero span{display:block;font:400 13px/1.75 var(--tp-font);color:#f6ece6}',
+    '.tp-gsx-hero{padding:22px 20px;border-radius:16px;background:#8e2a2e;color:#fff}',
+    '.tp-gsx-hero small{display:block;font:600 11px/1.4 var(--tp-font)!important;letter-spacing:.12em;color:#f3dba8!important}',
+    '.tp-gsx-hero b{display:block;margin:8px 0 10px;font:700 21px/1.5 var(--tp-font)!important;color:#fff!important}',
+    '.tp-gsx-hero span{display:block;font:400 14px/1.85 var(--tp-font)!important;color:#fff!important}',
     '.tp-gsx-scenes{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}',
     '.tp-gsx-scenes div{padding:14px 12px;border-radius:14px;background:#fff;box-shadow:0 1px 6px rgba(0,0,0,.05)}',
     '.tp-gsx-scenes svg{display:block;width:40px;height:40px;margin-bottom:8px}',
@@ -626,8 +634,8 @@
     box.className = 'tp-gsx';
     box.innerHTML =
       '<div class="tp-gsx-hero"><small>CHRISTMAS ＆ BIRTHDAY GIFT</small>' +
-        '<b>モンステラが好きな人に、<br>3つのモンステラを。</b>' +
-        '<span>レザーのキーホルダー、リーフタオル、靴下。持ち歩くとき、家で手を拭くとき、靴を履くとき。毎日のどこかで、好きな植物に会える贈り物です。赤いギフトバッグに包んでお届けします。</span></div>' +
+        '<b>モンステラが好きな人への<br>贈り物に。</b>' +
+        '<span>斑入りモンステラのレザーキーホルダーに、モンステラ柄のタオルと靴下を合わせました。鍵につけて、キッチンで、毎日の足もとで。暮らしのあちこちで好きな植物を感じられるセットです。赤いギフトバッグに包んでお届けします。</span></div>' +
 
       '<section><h2>こんなときの贈り物に</h2><div class="tp-gsx-scenes">' +
         '<div>' + GS_ICON.tree + '<b>クリスマスに</b><span>赤い袋にゴールドのリボン。ギフトバッグに包んだ状態でお届けするので、そのまま手渡せます。</span></div>' +
@@ -747,10 +755,11 @@
     var buy = detail.querySelector('.purchaseButton__btn--addToCart');
     if (buy) {
       var gift = document.createElement('div');
-      // 写真の袋は4枚以上（ゆうパック）のときの包み方。3枚まではゆうパケットで包み方が違うので、6枚・全8種セットだけに出す（2026-12-03 オーナー指摘）
-      var bagImg = n >= 4;
-      gift.className = 'tp-tw-gift' + (bagImg ? ' has-img' : '');
-      gift.innerHTML = (bagImg ? '<img class="tp-tw-gift-img" src="https://media.tokyoplants.com/shop/gift-bag.jpg" alt="赤い不織布にゴールドのリボンのギフトバッグ" width="64" height="64" loading="lazy">' : '') + '<div class="tp-tw-gift-txt"><b>ギフトにする方へ</b>ギフトバッグ（1袋¥300）を袋の数だけカートに入れてください。全部まとめて1袋なら1つでOK。分けたいときは、購入画面の備考欄に分け方をご記入ください。' +
+      // 包み方は発送方法で違う（2026-12-03 オーナー）: 4枚以上はゆうパック（リボンを結んだ袋）、3枚まではゆうパケット（たたんだ袋を透明の袋に入れる）
+      gift.className = 'tp-tw-gift has-img';
+      gift.innerHTML = n >= 4 ? giftBagImg(false) + '<div class="tp-tw-gift-txt"><b>ギフトにする方へ</b>ギフトバッグ（1袋¥300）を袋の数だけカートに入れてください。全部まとめて1袋なら1つでOK。分けたいときは、購入画面の備考欄に分け方をご記入ください。' +
+        '<a href="' + base + '/items/164551101">ギフトバッグを見る</a></div>'
+        : giftBagImg(true) + '<div class="tp-tw-gift-txt"><b>ギフトにする方へ</b>ギフトバッグ（1袋¥300）を袋の数だけカートに入れてください。分けたいときは、購入画面の備考欄に分け方をご記入ください。' + GIFT_POST_NOTE +
         '<a href="' + base + '/items/164551101">ギフトバッグを見る</a></div>';
       buy.parentNode.insertBefore(gift, buy.nextSibling);
     }
@@ -848,6 +857,15 @@
     var sub = (document.title.split(/[｜|]/)[1] || '').trim();
     if (h1 && sub) h1.innerHTML = esc(h1.textContent.trim()) + '<span class="tp-tw-sub">' + esc(sub) + '</span>';
     // 説明のブロック（ポイント・サイズ・仕様）は出さない。世界観を優先し、説明文をそのまま読んでもらう（2026-11-25 オーナー判断）
+    // ギフトの案内だけはタオルと同じものを出す（ゆうパケットの包み方、2026-12-03 オーナー）
+    var buy = detail.querySelector('.purchaseButton__btn--addToCart');
+    if (buy) {
+      var gift = document.createElement('div');
+      gift.className = 'tp-tw-gift has-img';
+      gift.innerHTML = giftBagImg(true) + '<div class="tp-tw-gift-txt"><b>ギフトにする方へ</b>ギフトバッグ（1袋¥300）をあわせてカートに入れてください。' + GIFT_POST_NOTE +
+        '<a href="' + base + '/items/164551101">ギフトバッグを見る</a></div>';
+      buy.parentNode.insertBefore(gift, buy.nextSibling);
+    }
   }
 
   // SISHICRAFT のモンステラ2モデル（2026-11-04）: どちらのページにも「2つのモデル」の比較を出し、タイコンステレーションにはポイントと仕様表も足す
