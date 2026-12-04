@@ -13,6 +13,8 @@ relatedSlugs:
   - "guide/no-drainage-hole-pot-guide"
   - "guide/repotting-houseplants-complete-guide"
   - "soil/repotting-soil-guide"
+  - "review/3d-scanner-for-plant-pots"
+  - "review/laser-engraver-plant-labels"
 baseProducts:
   - title: "MOCHI POT｜モチポット・3号（3Dプリントの鉢）"
     url: "https://www.tokyoplants.com/items/140571906"

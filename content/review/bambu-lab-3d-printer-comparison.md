@@ -12,6 +12,8 @@ relatedSlugs:
   - "guide/choosing-pot-size-for-repotting"
   - "guide/pot-material-comparison"
   - "guide/repotting-houseplants-complete-guide"
+  - "review/3d-scanner-for-plant-pots"
+  - "review/laser-engraver-plant-labels"
 amazonProducts:
   - title: "Bambu Lab A1 mini（造形サイズ180×180×180mm）"
     asin: "B0CRYJBKQQ"

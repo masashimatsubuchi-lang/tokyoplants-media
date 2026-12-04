@@ -17,6 +17,7 @@ relatedSlugs:
   - "guide/winter-hardiness-ranking-houseplants"
   - "guide/winter-placement-room-map"
   - "guide/winter-heating-appliances-and-houseplants"
+  - "review/portable-power-station-for-plants"
 baseProducts:
   - title: "観葉植物の土『 I'm original SOIL（tokyoplantsプレミアム培養土） 』"
     url: "https://www.tokyoplants.com/items/99620939"

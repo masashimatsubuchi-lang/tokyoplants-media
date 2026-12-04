@@ -9,6 +9,7 @@ author: "tokyoplants 編集部"
 relatedSlugs:
   - "review/green-collection-app-feature-guide"
   - "review/green-collection-vs-plant-care-apps-comparison"
+  - "review/plant-timelapse-camera"
 amazonProducts:
   - title: "SUStee 水やりチェッカー Mサイズ ホワイト"
     asin: "B0764NZTQY"

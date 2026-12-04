@@ -13,6 +13,7 @@ relatedSlugs:
   - "guide/platycerium-grow-light-guide"
   - "guide/repotting-houseplants-complete-guide"
   - "guide/platycerium-pup-division"
+  - "review/laser-engraver-plant-labels"
 amazonProducts:
   - title: "WinJapan コルク樹皮 特大 400×600mm 1枚"
     asin: "B0CG37KX8S"
