@@ -142,6 +142,9 @@ export default function RootLayout({
   return (
     <html lang="ja">
       <head>
+        {/* impact.com（xTool・Creality 等のアフィリエイト）のサイト所有確認。2026-12-04 オーナー提供。
+            impact は content ではなく value 属性で照合するため、Next の metadata ではなく指定どおりの形で出す */}
+        <meta name="impact-site-verification" {...{ value: "e1515183-b4fe-43f5-abda-d8b791a798c1" }} />
         <Script id="gtm-head" strategy="beforeInteractive">
           {`(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
           new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
