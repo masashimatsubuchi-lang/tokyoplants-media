@@ -65,7 +65,8 @@ export const OWN_COLLECTION: OwnProduct[] = [
     theme: "christmas",
     kind: "モンステラ好きに贈る・ギフトバッグ付き",
     name: "Gift Set",
-    catchCopy: "好きな植物に、毎日会える贈り物。",
+    // 一言は出さない（2026-12-07 オーナー「この文はいらない。クリスマス限定感が伝わればOK」）
+    catchCopy: "",
     price: "¥3,800",
     image: "/images/products/gift/set2.jpg",
     alt: "ギフト2点セット：モンステラ柄のタオルと靴下、ギフトバッグ",

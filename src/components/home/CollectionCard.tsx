@@ -95,9 +95,11 @@ export default function CollectionCard({
           <h3 className="mt-2 text-[26px] font-semibold leading-[1.15] tracking-[-0.02em] xl:text-[24px]">
             {product.name}
           </h3>
-          <p className="mt-3 text-balance text-[14px] font-semibold leading-snug [word-break:auto-phrase]">
-            {product.catchCopy}
-          </p>
+          {product.catchCopy && (
+            <p className="mt-3 text-balance text-[14px] font-semibold leading-snug [word-break:auto-phrase]">
+              {product.catchCopy}
+            </p>
+          )}
           <p className={`mt-2 text-[14px] ${xmas ? "text-white/90" : "text-[#1d1d1f]"}`}>{price}</p>
         </div>
 
