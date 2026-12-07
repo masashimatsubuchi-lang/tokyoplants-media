@@ -1832,6 +1832,41 @@
     if (intro && intro.tagName === 'DIV') traits.insertBefore(box, intro.nextSibling);
     else if (acc) acc.parentNode.insertBefore(box, acc);
     else if (traits) traits.parentNode.insertBefore(box, traits.nextSibling);
+    box.dataset.tpCareBox = '1';
+  }
+
+  // 植物のページ: 冬（12〜2月）だけ「冬の発送について」をアルミシート梱包の写真つきで出す（2026-12-07 オーナー指示）。3月になると自動で消える
+  function winterShipPage() {
+    var mo = new Date().getMonth() + 1;
+    if (mo !== 12 && mo > 2) return;
+    var id = (path.match(/^\/items\/(\d+)/) || [])[1];
+    var detail = document.querySelector('.item-detail-inner');
+    if (!id || RICH[id] || SEN[id] || !detail || detail.dataset.tpWinter) return;
+    if (!/[｜|│]\s*観葉植物\s*$/.test(document.title.split(' | tokyoplants')[0])) return;
+    detail.dataset.tpWinter = '1';
+    richCss();
+    var css = document.createElement('style');
+    css.textContent =
+      '.tp-winter{display:flex;gap:16px;align-items:center;background:#fff;border-radius:16px;padding:14px;box-shadow:0 1px 6px rgba(0,0,0,.05)}' +
+      '.tp-winter img{flex:0 0 132px;width:132px;height:132px;border-radius:12px;object-fit:cover;display:block}' +
+      '.tp-winter p{margin:0;font:400 14px/1.8 var(--tp-font);color:var(--tp-ink,#1d1d1f)}' +
+      '.tp-winter b{color:var(--tp-green,#22614c)}' +
+      '@media (max-width:767px){.tp-winter{gap:12px;padding:12px}.tp-winter img{flex-basis:104px;width:104px;height:104px}.tp-winter p{font-size:13px}}';
+    document.head.appendChild(css);
+    var box = document.createElement('div');
+    box.className = 'tp-ins';
+    box.innerHTML = '<section><h2>冬の発送について</h2><div class="tp-winter">' +
+      '<img src="' + MEDIA + '/shop/winter-packing.jpg" alt="アルミシートで包んで梱包した植物" width="132" height="132" loading="lazy">' +
+      '<p>12月〜2月は、鉢ごと<b>アルミシートで包んで防寒</b>し、ひとつずつ丁寧に梱包して発送します。輸送中の冷え込みをやわらげるためです。</p>' +
+      '</div></section>';
+    var care = detail.querySelector('[data-tp-care-box]');
+    var acc = detail.querySelector('.tp-acc');
+    var traits = detail.querySelector('.tp-pdp-traits');
+    var intro = traits && traits.firstElementChild;
+    if (care) care.parentNode.insertBefore(box, care.nextSibling);
+    else if (intro && intro.tagName === 'DIV') traits.insertBefore(box, intro.nextSibling);
+    else if (acc) acc.parentNode.insertBefore(box, acc);
+    else if (traits) traits.parentNode.insertBefore(box, traits.nextSibling);
   }
 
 
@@ -2135,7 +2170,7 @@
     })(0);
     // ソックス・SISHICRAFT: テーマが説明文を節に分け終えてから（.tp-acc ができてから）動かす
     if (/^\/items\/\d+/.test(path)) (function waitSocks(t) {
-      if (document.querySelector('.item-detail-inner .tp-acc') || t > 40) { socksPage(); sishiPage(); senPage(); senAccPage(); richPage(); plantCarePage(); towelXsell(); plantPots(); giftSetRich(); itemSeo(); }
+      if (document.querySelector('.item-detail-inner .tp-acc') || t > 40) { socksPage(); sishiPage(); senPage(); senAccPage(); richPage(); plantCarePage(); winterShipPage(); towelXsell(); plantPots(); giftSetRich(); itemSeo(); }
       else setTimeout(function () { waitSocks(t + 1); }, 100);
     })(0);
   }
