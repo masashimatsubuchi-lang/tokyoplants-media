@@ -5,7 +5,7 @@ import { getPostsByCategory, getAllTags, getPostsByTag } from "@/lib/posts";
 import { categories } from "@/lib/categories";
 import { getPopularPosts } from "@/lib/popular";
 import { AmazonSaleNotice } from "@/components/AmazonSale";
-import { OWN_COLLECTION, OwnProduct, RANKING_LIMIT, READER_RANKING, SEN_COLLECTION_CARD, SHOW_SEN_BANNER } from "@/lib/homeStorefront";
+import { COLLECTION_ORDER, OWN_COLLECTION, OwnProduct, RANKING_LIMIT, READER_RANKING, SEN_COLLECTION_CARD, SHOW_SEN_BANNER } from "@/lib/homeStorefront";
 import ArticleCard from "@/components/ArticleCard";
 import CategoryTabs from "@/components/CategoryTabs";
 import AppShowcase from "./AppShowcase";
@@ -37,7 +37,12 @@ function withExistingVariants(product: OwnProduct): OwnProduct {
 }
 
 export default function StoreHome() {
-  const collection = (SHOW_SEN_BANNER ? OWN_COLLECTION : [SEN_COLLECTION_CARD, ...OWN_COLLECTION]).map(withExistingVariants);
+  // 並びは COLLECTION_ORDER。並びに無い商品は最後に元の順で
+  const rank = (id: string) => (COLLECTION_ORDER.indexOf(id) === -1 ? COLLECTION_ORDER.length : COLLECTION_ORDER.indexOf(id));
+  const collection = (SHOW_SEN_BANNER ? OWN_COLLECTION : [...OWN_COLLECTION, SEN_COLLECTION_CARD])
+    .map((p, i) => ({ p, i }))
+    .sort((a, b) => rank(a.p.id) - rank(b.p.id) || a.i - b.i)
+    .map(({ p }) => withExistingVariants(p));
   const ranking = READER_RANKING.slice(0, RANKING_LIMIT);
   // 読者に選ばれている記事は記事末尾と同じリスト。ショップへのクリック数を主に並べる（scripts/update-popular.mjs で月1回作り直す）
   const editorsPick = getPopularPosts([], 9);

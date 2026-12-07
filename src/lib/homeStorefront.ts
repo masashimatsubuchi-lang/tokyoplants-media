@@ -168,7 +168,12 @@ export const OWN_COLLECTION: OwnProduct[] = [
  * オーナー方針（2026-11-27）：バナーのクリックが乏しければ棚に戻す。判断は ec_click の placement
  * banner-sen / banner-sen-photo と、棚のカード（collection-*）の1枚あたりのクリック数を比べる。
  */
-export const SHOW_SEN_BANNER = true;
+// 2026-12-07 false に（オーナー「Sen を前に出しすぎ」）。バナー後10日で、下の「オリジナル」の棚からのクリックが16→1回、
+// 人気ランキングが15→1回に減り、バナー自体は3回だった（バナー前28日との比較）
+export const SHOW_SEN_BANNER = false;
+
+/** 「オリジナル」の棚の並び（2026-12-07 オーナー承認）。クリスマス前はギフトセットが先頭、売り切れの HYDRO は最後 */
+export const COLLECTION_ORDER = ["gift", "soil", "towel", "socks", "sishicraft", "sen", "hydro"];
 
 /** 棚に戻すときの Sen のカード。価格は BASE（2026-11-27）。S・M は別の商品ページなので切り替えでリンク先も変わる */
 export const SEN_COLLECTION_CARD: OwnProduct = {
