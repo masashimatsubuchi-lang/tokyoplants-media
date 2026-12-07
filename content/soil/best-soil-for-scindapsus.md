@@ -3,6 +3,7 @@ image: "https://images.unsplash.com/photo-1650251811172-9b75a27dfecc?w=1200&q=80
 title: "スキンダプサスの土おすすめと配合レシピ"
 description: "シンダプサス（スキンダプサス）・ピクタスの土おすすめの選び方・配合レシピを解説。着生植物としての根の特性に合った排水性重視の用土の条件、市販品、DIY配合比、植え替え手順まで紹介します。"
 date: "2026-09-05"
+updated: "2026-12-08"
 category: "soil"
 tags: ["シンダプサス", "スキンダプサス", "サテンポトス", "用土", "植え替え", "おすすめ"]
 author: "tokyoplants 編集部"
@@ -63,9 +64,20 @@ amazonProducts:
 
 シンダプサス・ピクタスは、バングラデシュ南東部からマレー半島・スマトラ・ジャワ・ボルネオなど西部〜中部マレシアの熱帯雨林に自生する着生植物です。自生地では樹木の幹に根を張りながら成長するため、土の中に深く根を張る植物とは異なり、常に空気に触れられる環境を好みます。
 
+<!-- character-note character="kuro" type="point" -->
+茎の節から出る気根は、鉢の外へ伸びても切らなくていい。支柱に誘引すれば、気根が表面をつかんで上へ登っていく。根が空気を求めるのは、土の中も外も同じだ。
+<!-- /character-note -->
+
 ### 過湿は根腐れに直結する
 
-水やりは季節に応じて土の表面が乾いてから1〜数日後が目安で、乾かし気味の管理が基本です。過湿は根腐れの直接の原因になるため、土自体の排水性が低いと、正しい頻度で水やりをしていても根にダメージが蓄積してしまいます。
+水やりは季節に応じて土の表面が乾いてから1〜数日後が目安で、乾かし気味の管理が基本です。ただし土そのものの排水性が低いと、水やりの頻度が正しくても次の流れで根が傷みます。
+
+<!-- illust name="flow" title="排水の悪い土で根が傷む流れ" tone="warning" -->
+- 排水性の低い土 | 水やり後も水が抜けにくい
+- 根のまわりが過湿になる | 空気に触れられない
+- 根にダメージが蓄積 | 正しい頻度の水やりでも起きる
+- 根腐れ
+<!-- /illust -->
 
 ### ハイドロカルチャーとの相性も良い
 
@@ -90,15 +102,22 @@ amazonProducts:
 - 保水性の高い花用培養土単体
 - パーライトなどの排水材が入っていない重い培養土
 
+<!-- illust name="soil-grain" title="避けたい土と合う土" caption="イメージ図です" -->
+- 排水材なしの重い培養土 | 細かい粒が詰まり水が残る | fine
+- I'm original SOIL | ココチップ・日向石中心 | mixed | ours
+<!-- /illust -->
+
 ---
 
 ## スキンダプサスの土 配合レシピ
 
 ### 基本配合（標準サイズの鉢）
 
-```
-観葉植物用培養土 65% ：パーライト 20% ：赤玉土（小粒） 15%
-```
+<!-- mix title="基本配合（標準サイズの鉢）" -->
+- 観葉植物用培養土 | 65
+- パーライト | 20
+- 赤玉土（小粒） | 15
+<!-- /mix -->
 
 **ポイント：**
 - 市販の観葉植物用培養土にパーライトを2割程度追加し、排水性を高める
@@ -108,33 +127,14 @@ amazonProducts:
 
 ### 支柱仕立て・大型化を狙う株向け：通気性重視の配合
 
-```
-赤玉土（小粒） 3 ：ココチップ 3 ：軽石（小粒） 2 ：バーク堆肥 2
-```
+<!-- mix title="通気性重視の配合（3：3：2：2）" -->
+- 赤玉土（小粒） | 3
+- ココチップ | 3
+- 軽石（小粒） | 2
+- バーク堆肥 | 2
+<!-- /mix -->
 
 支柱に誘引して大きく育てたい株には、着生植物らしい通気性重視の配合がより適しています。
-
-<div style="margin:1.5rem 0;border:1px solid #d6d3d1;border-radius:1rem;padding:1rem 1.25rem;background:#fafaf9">
-<p style="margin:0 0 0.75rem;font-weight:700;color:#44403c;font-size:14px">配合比率を見る</p>
-<div style="margin-bottom:0.75rem">
-<p style="margin:0 0 4px;font-size:12px;color:#57534e">基本配合（標準サイズの鉢）　観葉植物用培養土65%：パーライト20%：赤玉土（小粒）15%</p>
-<div style="display:flex;height:20px;border-radius:0.375rem;overflow:hidden">
-<div style="flex:65;background:#57534e"></div>
-<div style="flex:20;background:#cbd5e1"></div>
-<div style="flex:15;background:#b45309"></div>
-</div>
-</div>
-<div>
-<p style="margin:0 0 4px;font-size:12px;color:#57534e">支柱仕立て・大型化を狙う株向け　赤玉土3：ココチップ3：軽石2：バーク堆肥2</p>
-<div style="display:flex;height:20px;border-radius:0.375rem;overflow:hidden">
-<div style="flex:3;background:#b45309"></div>
-<div style="flex:3;background:#ca8a04"></div>
-<div style="flex:2;background:#d6d3d1"></div>
-<div style="flex:2;background:#9a3412"></div>
-</div>
-</div>
-<p style="margin:0.75rem 0 0;font-size:11px;color:#57534e"><span style="color:#57534e">■</span>観葉植物用培養土　<span style="color:#cbd5e1">■</span>パーライト　<span style="color:#b45309">■</span>赤玉土　<span style="color:#ca8a04">■</span>ココチップ　<span style="color:#d6d3d1">■</span>軽石　<span style="color:#9a3412">■</span>バーク堆肥</p>
-</div>
 
 <div style="margin:1.5rem 0;border-left:4px solid #78716c;border-radius:0.5rem;padding:0.9rem 1.1rem;background:#fafaf9">
 <p style="margin:0;font-weight:700;color:#44403c;font-size:13px">編集部より</p>
@@ -180,13 +180,30 @@ amazonProducts:
 
 黒く変色した根はハサミで切除します。
 
+<!-- illust name="roots" title="切る根の見分け" -->
+- 黒く変色した根 | 過湿で傷んだ根 | rotten
+- 切る位置 | 黒い部分をハサミで切除 | cut
+<!-- /illust -->
+
 **4. 一回り大きな鉢に植える**
 
-鉢底ネット→鉢底石→新しい配合土の順に入れて植え付けます。仕立て方（支柱誘引かハンギングか）に応じて、鉢の形状も検討しましょう。
+鉢底ネット→鉢底石→新しい配合土の順に入れて植え付けます。
+
+<!-- illust name="pot-section" title="植え付けるときの層" -->
+- 配合土 | 根が張る層 | soil | 3
+- 鉢底石 | 水の抜け道 | stone | 1
+- 鉢底ネット | 最初に敷く | net | 0.15
+<!-- /illust -->
+
+仕立て方（支柱誘引かハンギングか）に応じて、鉢の形状も検討しましょう。
 
 **5. 水やりとその後の管理**
 
 たっぷり水を与え、植え替え後1〜2週間は直射日光を避けた明るい日陰で養生させます。
+
+<!-- character-note character="kuro" type="warning" -->
+植え替え直後の根は、肥料の刺激に弱い。肥料は、新しい葉が動き出してから再開すれば十分だ。
+<!-- /character-note -->
 
 ---
 
@@ -203,6 +220,10 @@ amazonProducts:
 ### 失敗3：乾燥・低湿度環境で土だけ保水性を上げようとする
 
 葉先の枯れ込みは低湿度やエアコンの直風が原因のことが多く、土の保水性を上げるだけでは解決しません。空気中の湿度管理も合わせて行いましょう。
+
+<!-- character-note character="shadee" type="tip" -->
+葉先が枯れ込んできたら、株の高さで風が当たっていないか確かめてね。壁掛けのエアコンの風は高い位置を通りやすいから、棚の上やハンギングの株ほど当たりやすいの。
+<!-- /character-note -->
 
 ### 失敗4：根詰まりに気づかず成長の停滞を放置する
 
