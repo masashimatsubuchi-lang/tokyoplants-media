@@ -1,9 +1,9 @@
 ---
-image: "https://images.unsplash.com/photo-1631413720460-b778100a3d2b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=1080"
+image: "https://baseec-img-mng.akamaized.net/images/item/origin/b78c458097bc4fb2af6e1c4a1039213d.jpg?imformat=generic"
 title: "アロカシア・ヴェノム｜黒緑の光沢葉が禍々しく美しい希少種の育て方図鑑"
 description: "アロカシア・ヴェノム（Alocasia 'Venom'）の基本情報、深い黒緑×白い葉脈のコントラストが美しい特徴、育て方・高湿度管理のポイントを図鑑形式で解説します。"
 date: "2026-06-09"
-updated: "2026-12-01"
+updated: "2026-12-08"
 category: "species"
 tags: ["アロカシア", "コレクター"]
 author: "tokyoplants 編集部"
