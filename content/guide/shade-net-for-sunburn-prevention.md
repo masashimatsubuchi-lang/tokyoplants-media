@@ -3,6 +3,7 @@ image: "https://images.unsplash.com/photo-1773774235180-de511ea41bbe?w=1200&q=80
 title: "観葉植物の遮光ネット・レースカーテンの選び方"
 description: "観葉植物の葉焼け対策として遮光ネット・UVカットレースカーテンを選ぶポイントを解説。遮光率の目安、ベランダ・室内窓際それぞれのおすすめ商品、設置時の注意点まで紹介します。"
 date: "2026-09-02"
+updated: "2026-12-08"
 category: "guide"
 tags: ["遮光ネット", "レースカーテン", "葉焼け対策", "夏の管理", "ベランダ"]
 author: "tokyoplants 編集部"
@@ -40,9 +41,11 @@ amazonProducts:
 
 <mark>観葉植物の葉焼け対策には、ベランダ・屋外なら遮光率40〜70%の遮光ネット、室内窓際ならUVカット率80%以上のレースカーテンを選ぶのが基本です。</mark>置き場所と植物の耐光性によって適切な遮光率が変わるため、以下を目安にしてください。
 
-- **屋外・ベランダで直射日光を大きく遮りたい場合**：遮光率60〜75%
-- **屋外で光量を保ちつつ和らげたい場合**：遮光率40〜50%
-- **室内の窓際で西日・強い直射日光を和らげたい場合**：UVカット率80〜90%のレースカーテン
+<!-- illust name="branch" title="置き場所と遮り方で選ぶ" question="どこで、どれだけ遮りたい？" -->
+- 屋外で直射を大きく遮る | 遮光率60〜75% | 遮光ネット | neutral
+- 屋外で光量を保ちつつ和らげる | 遮光率40〜50% | 遮光ネット | neutral
+- 室内の窓際で西日を和らげる | UVカット率80〜90% | レースカーテン | neutral
+<!-- /illust -->
 
 葉焼けしやすいアンスリウム・アロカシア・カラテア類は高めの遮光率、比較的丈夫なポトス・フィカス類は低めの遮光率から試すのがおすすめです。
 
@@ -71,6 +74,10 @@ amazonProducts:
 
 鉢の真上を覆うようにネットを張り、四隅をしっかり固定します。ネットと植物の間に適度な空間を作ると、熱がこもりにくくなります。真夏の直射日光が特に強い時間帯（11時〜15時頃）だけ設置し、朝夕は外して光合成に必要な光を確保する使い方も効果的です。
 
+<!-- character-note character="shadee" type="tip" -->
+日差しの向きは時間で変わるの。鉢の真上だけ覆っても、午後に西から差し込む日差しは横から鉢に届くことがあるよ。西側にもネットを垂らすか、鉢をネットの影の中心に寄せてあげてね。
+<!-- /character-note -->
+
 <div style="margin:1.5rem 0;border:1px solid #fbbf24;border-radius:1rem;overflow:hidden;background:linear-gradient(135deg,#fffbeb,#fff)">
 <a href="https://www.amazon.co.jp/dp/B06Y28PJH6?tag=tokyoplants0f-22" target="_blank" rel="sponsored noopener noreferrer" style="display:flex;align-items:center;gap:1rem;padding:1rem 1.25rem;text-decoration:none;color:inherit">
 <img src="https://m.media-amazon.com/images/P/B06Y28PJH6.01._SL160_.jpg" alt="" style="width:80px;height:80px;object-fit:contain;border-radius:0.5rem;flex-shrink:0;background:#fffbeb" loading="lazy" />
@@ -93,9 +100,18 @@ amazonProducts:
 - 遮熱加工・ミラー加工付きなら西日対策にもなり、夏の室温上昇も抑えられる
 - 洗濯可能な素材を選ぶと、ほこりや花粉と一緒に清潔に保てる
 
+<!-- character-note character="shadee" type="point" -->
+UVカット率は、紫外線をどれだけ減らすかの数字なの。目に見える光の明るさがどれだけ和らぐかは、織りの密度や透け具合でも変わる。カーテン越しの日だまりがくっきり床に映るなら、光はまだ強いと考えてね。
+<!-- /character-note -->
+
 **設置のコツ**
 
-窓際に置いている植物は、レースカーテンをいつも閉めておくだけで直射日光を大幅に和らげられます。特に西向きの窓は午後の日差しが強いため、レースカーテン1枚でも葉焼けのリスクを大きく下げられます。ただし、真夏の南向き・西向きの窓では、レースカーテン越しでも長時間直射日光が当たると葉焼けするケースがあるため、鉢の位置を窓から30cm〜1m程度離す対策も併用してください。
+窓際に置いている植物は、レースカーテンをいつも閉めておくだけで直射日光を大幅に和らげられます。特に西向きの窓は午後の日差しが強いため、レースカーテン1枚でも葉焼けのリスクを大きく下げられます。
+
+<!-- illust name="room-zones" title="真夏の窓際の置き場所" mode="light" -->
+- 南・西向きの窓辺 | レース越しでも長時間の直射で葉焼けすることがある | window
+- 窓から30cm〜1m | レースカーテンと併用する位置 | good
+<!-- /illust -->
 
 <div style="margin:1.5rem 0;border:1px solid #fbbf24;border-radius:1rem;overflow:hidden;background:linear-gradient(135deg,#fffbeb,#fff)">
 <a href="https://www.amazon.co.jp/dp/B071DBNQ4W?tag=tokyoplants0f-22" target="_blank" rel="sponsored noopener noreferrer" style="display:flex;align-items:center;gap:1rem;padding:1rem 1.25rem;text-decoration:none;color:inherit">
@@ -106,11 +122,20 @@ amazonProducts:
 
 ### 植物ごとに遮光率を調整する
 
-葉焼けへの感受性は植物によって大きく異なります。以下を目安に遮光率・UVカット率を調整してください。
+葉焼けへの感受性は植物によって大きく異なります。屋外の遮光率は、次の図を目安に調整してください。
 
-- **アンスリウム・アロカシア・カラテア類（葉焼けしやすい）**：屋外なら遮光率60〜75%、室内ならUVカット率90%前後のレースカーテンを推奨
-- **モンステラ・フィロデンドロン（中程度）**：屋外なら遮光率40〜50%、室内なら通常のレースカーテンで十分な場合が多い
-- **フィカス・ウンベラータ・サンスベリア（比較的強い）**：慣らしながら光量を増やす前提で、遮光率は低めからで問題ないことが多い
+<!-- illust name="range" title="屋外の遮光率の目安" unit="%" min="0" max="100" step="20" color="green" -->
+- アンスリウム・アロカシア・カラテア類 | 60-75 | 葉焼けしやすい
+- モンステラ・フィロデンドロン | 40-50 | 中程度
+<!-- /illust -->
+
+室内では、葉焼けしやすいアンスリウムなどはUVカット率90%前後のレースカーテンを推奨します。モンステラ・フィロデンドロンは、通常のレースカーテンで十分な場合が多いです。
+
+フィカス・ウンベラータ・サンスベリアは比較的強く、慣らしながら光量を増やす前提なら、遮光率は低めからで問題ないことが多いです。
+
+<!-- character-note character="kuro" type="point" -->
+葉焼けで白や茶色になった部分は、遮光しても元の色には戻らない。対策がうまくいっているかは、その後に出る新しい葉がきれいに開くかで見る。
+<!-- /character-note -->
 
 ## よくある失敗例
 
