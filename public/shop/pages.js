@@ -1836,7 +1836,7 @@
   }
 
   // 植物のページ: BASE の「RELATED ITEMS」（選び方を指定できない）を、在庫ありの株から選び直した3件に差し替える（2026-12-08 オーナー指示）
-  // 選び方は media の /api/shop-related（同じ属を優先・価格が近い順）。取れなければ BASE のまま。押されたら xsell_click（placement=related）
+  // 選び方は media の /api/shop-related（同じ属を優先・価格が近い順、足りなければ土、その次に他の属）。取れなければ BASE のまま。押されたら xsell_click（placement=related）
   function plantRelated() {
     var id = (path.match(/^\/items\/(\d+)/) || [])[1];
     var box = document.querySelector('.related-items');
@@ -1852,7 +1852,7 @@
         return '<li class="item-list-item"><div class="image"><a href="/items/' + it.id + '" data-tp-rel="1">' +
           (img ? '<img src="' + esc(img).replace(/"/g, '&quot;') + '" alt="' + esc(it.name).replace(/"/g, '&quot;') + '" loading="lazy">' : '') + '</a></div>' +
           '<div class="text"><div class="name"><a href="/items/' + it.id + '" data-tp-rel="1">' + esc(it.name) + '</a></div>' +
-          '<div class="price"><span class="default">¥' + Number(it.price || 0).toLocaleString('ja-JP') + '</span></div></div></li>';
+          '<div class="price"><span class="default">¥' + Number(it.price || 0).toLocaleString('ja-JP') + (it.from ? '〜' : '') + '</span></div></div></li>';
       }).join('');
       ul.addEventListener('click', function (e) {
         var a = e.target.closest && e.target.closest('a[data-tp-rel]');
