@@ -76,3 +76,13 @@
 - guide/pebble-tray-humidity-guide：「鉢の周辺湿度を5〜10%底上げ」に出典なし（aglaonema-pictum 系は+5%程度）。表記「ピーブルトレイ」vs adiantum「ペブルトレー」。キャラクター注釈が0個
 - species/genus-anthurium：下限「12〜18℃」（要点）vs「多くの種で15℃以上」（表）
 - guide/alocasia-flower：熟すまで45〜90日の主語（マクロリゾス限定 vs 野生一般）
+
+## 2026-12-08 図解第3弾（15本）で見つかった食い違い（未修正）
+- guide/zamioculcas-winter-care：適温 18〜32℃（IFAS換算）vs species/zamioculcas-zamiifolia・guide/zamioculcas-care-guide 18〜30℃（オーナー判断待ちの既存案件と同じ）
+- guide/greenhouse-thermostat-setting：アンスリウムの下限 10℃（理想15℃）vs winter-hardiness-ranking 13℃前後（UF/IFAS）
+- review/clip-type-grow-light-comparison：frontmatter price と note・本文表の価格が不一致（SANSI ¥3,999/¥3,359、BRIM FLORA ¥2,980/¥2,741、クリップソケット ¥2,123/¥1,910）。CharacterNote 0個
+- species/variegated-monstera-types-comparison：原種デリシオーサの最低温度 10℃ vs 図鑑 耐寒5℃（冬10℃以上望ましい）、湿度「50%前後でも可」vs 図鑑「60%以上が理想」。挿し木湿度 70〜80%（本記事・アルボ）vs 80〜90%（タイコン・ミント）
+- species/aloe-vera：CharacterNote 0個、タイトルに「完全図鑑」、科名「ツルボラン科」vs タグ「アスフォデラケエ科」
+- species/philodendron-hederaceum：CharacterNote 0個。range の「<5」表示（5℃未満）と本文「5℃以下」
+- review/succulent-cactus-grow-light：観葉植物の維持PPFD 50〜150 vs panel-grow-light 80〜150・plant-light-review 30〜80/80〜150
+- species/begonia-snow-capped：「最低12℃」と「12℃以下で下葉が黄変」の境界があいまい
