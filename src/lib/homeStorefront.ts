@@ -50,6 +50,8 @@ export interface OwnProduct {
   /** 白背景の切り抜きではなく、背景ごと撮った写真のとき true。枠いっぱいに角丸で見せる
    *  （手持ち写真の自動切り抜きは品質不足と判断しているため、切り抜かずに使う） */
   photo?: boolean;
+  /** 季節の配色。christmas＝深い赤と金（2026-12-07 ギフトセット）。**12/26 になったら外す** */
+  theme?: "christmas";
   href: string;
 }
 
@@ -60,6 +62,7 @@ export const OWN_COLLECTION: OwnProduct[] = [
   // 価格は BASE（2026-12-03）。変えたら ownProducts.ts・ShopBanner・/items・llms.txt も直す
   {
     id: "gift",
+    theme: "christmas",
     kind: "モンステラ好きに贈る・ギフトバッグ付き",
     name: "Gift Set",
     catchCopy: "好きな植物に、毎日会える贈り物。",
@@ -182,13 +185,13 @@ export const SEN_COLLECTION_CARD: OwnProduct = {
   name: "Sen ローリーポット",
   catchCopy: "光と風が通う、まるい鉢。",
   price: "¥2,600",
-  image: "/images/products/sen/pot-s-bk.jpg",
+  image: "/images/home/sen/cutout-s-bk.png",
   alt: "Sen ローリーポット 丸 S ブラック",
-  photo: true,
+  // 2026-12-07 オーナー指示で切り抜き（メーカー単品写真を Vision で切り抜き、S:M＝直径148:197の実寸比で同じ枠に置いた）
   variantStyle: "size",
   variants: [
-    { name: "S", price: "¥2,600", image: "/images/products/sen/pot-s-bk.jpg", alt: "Sen ローリーポット 丸 S ブラック", href: ecUrl("/items/166998845", "collection-sen-s") },
-    { name: "M", price: "¥3,800", image: "/images/products/sen/pot-m-gy.jpg", alt: "Sen ローリーポット 丸 M グレー", href: ecUrl("/items/166998875", "collection-sen-m") },
+    { name: "S", price: "¥2,600", image: "/images/home/sen/cutout-s-bk.png", alt: "Sen ローリーポット 丸 S ブラック", href: ecUrl("/items/166998845", "collection-sen-s") },
+    { name: "M", price: "¥3,800", image: "/images/home/sen/cutout-m-gy.png", alt: "Sen ローリーポット 丸 M グレー", href: ecUrl("/items/166998875", "collection-sen-m") },
   ],
   href: ecUrl("/items/166998845", "collection-sen-s"),
 };

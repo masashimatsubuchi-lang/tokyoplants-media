@@ -59,6 +59,8 @@ export default function CollectionCard({
   const price = variant?.price ?? product.price;
   const href = variant?.href ?? product.href;
   const sources = pictureSources(image);
+  // クリスマスの配色（深い赤の地に金と白の文字）。product.theme で切り替える
+  const xmas = product.theme === "christmas";
 
   // どの色・容量が見られているかを計測する。GA4に登録済みのカスタムディメンション placement に
   // 「collection-{商品}:{種類名}」の形で載せる（新しいディメンションの登録は管理者権限が要るため）
@@ -68,7 +70,11 @@ export default function CollectionCard({
   };
 
   return (
-    <article className="group relative flex w-[82%] shrink-0 snap-start flex-col overflow-hidden rounded-[28px] bg-white shadow-[0_2px_12px_rgba(0,0,0,0.05)] transition-shadow duration-300 hover:shadow-[0_12px_36px_rgba(0,0,0,0.10)] sm:w-[58%] md:w-[300px]">
+    <article
+      className={`group relative flex w-[82%] shrink-0 snap-start flex-col overflow-hidden rounded-[28px] shadow-[0_2px_12px_rgba(0,0,0,0.05)] transition-shadow duration-300 hover:shadow-[0_12px_36px_rgba(0,0,0,0.10)] sm:w-[58%] md:w-[300px] ${
+        xmas ? "bg-[#7a1c24] bg-[radial-gradient(circle_at_18%_12%,rgba(255,255,255,0.10)_0_1.5px,transparent_2px),radial-gradient(circle_at_72%_28%,rgba(255,255,255,0.08)_0_1.5px,transparent_2px),radial-gradient(circle_at_40%_44%,rgba(255,255,255,0.07)_0_1px,transparent_1.5px)] bg-[length:90px_90px] text-white" : "bg-white"
+      }`}
+    >
       <a
         href={href}
         target="_blank"
@@ -78,7 +84,12 @@ export default function CollectionCard({
       />
       <div className="pointer-events-none relative flex flex-1 flex-col">
         <div className="px-6 pt-7 md:px-7 md:pt-8">
-          <p className="text-[12px] font-semibold text-[#2c6e52]">
+          {xmas && (
+            <p className="mb-2 inline-block rounded-full border border-[#e2c17f]/60 px-2.5 py-0.5 text-[10.5px] font-semibold tracking-[0.14em] text-[#e9cd8f]">
+              CHRISTMAS GIFT
+            </p>
+          )}
+          <p className={`text-[12px] font-semibold ${xmas ? "text-[#e9cd8f]" : "text-[#2c6e52]"}`}>
             {product.kind}
           </p>
           <h3 className="mt-2 text-[26px] font-semibold leading-[1.15] tracking-[-0.02em] xl:text-[24px]">
@@ -87,7 +98,7 @@ export default function CollectionCard({
           <p className="mt-3 text-balance text-[14px] font-semibold leading-snug [word-break:auto-phrase]">
             {product.catchCopy}
           </p>
-          <p className="mt-2 text-[14px] text-[#1d1d1f]">{price}</p>
+          <p className={`mt-2 text-[14px] ${xmas ? "text-white/90" : "text-[#1d1d1f]"}`}>{price}</p>
         </div>
 
         {/* 写真はカードの下端に寄せ、文字の行数が違っても4枚の写真の位置が揃うようにする */}
@@ -119,7 +130,7 @@ export default function CollectionCard({
             {product.variantStyle === "size" && variants.length > 1 && (
               <div className="flex justify-center">
                 <div
-                  className="pointer-events-auto relative z-10 inline-flex rounded-full bg-[#f5f5f7] p-1"
+                  className={`pointer-events-auto relative z-10 inline-flex rounded-full p-1 ${xmas ? "bg-white/15" : "bg-[#f5f5f7]"}`}
                   role="group"
                   aria-label="容量"
                 >
@@ -132,7 +143,9 @@ export default function CollectionCard({
                       className={`rounded-full px-4 py-1 text-[12px] font-semibold transition-colors focus:outline-none focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#16352A] ${
                         i === active
                           ? "bg-white text-[#1d1d1f] shadow-sm"
-                          : "text-[#6e6e73] hover:text-[#1d1d1f]"
+                          : xmas
+                            ? "text-white/75 hover:text-white"
+                            : "text-[#6e6e73] hover:text-[#1d1d1f]"
                       }`}
                     >
                       {v.name}
