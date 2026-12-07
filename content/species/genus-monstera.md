@@ -7,6 +7,7 @@ category: "species"
 tags: ["モンステラ", "品種", "サトイモ科", "完全ガイド"]
 author: "tokyoplants 編集部"
 relatedSlugs:
+  - "species/monstera-white-monster"
   - "research/monstera-species-list"
   - "species/monstera-deliciosa"
   - "guide/monstera-care"

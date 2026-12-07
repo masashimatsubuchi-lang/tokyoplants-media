@@ -8,6 +8,7 @@ category: "species"
 tags: ["ベゴニア", "シュウカイドウ科", "品種", "根茎性", "木立性", "完全ガイド"]
 author: "tokyoplants 編集部"
 relatedSlugs:
+  - "species/saxifraga-stolonifera-tricolor"
   - "species/begonia-maculata"
   - "species/begonia-rex"
   - "species/begonia-pavonina"

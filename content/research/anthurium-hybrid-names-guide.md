@@ -7,6 +7,7 @@ category: "research"
 tags: ["アンスリウム", "交配", "ハイブリッド", "実生", "品種名", "ビロード系"]
 author: "tokyoplants 編集部"
 relatedSlugs:
+  - "species/anthurium-king-of-spades"
   - "guide/anthurium-propagation"
   - "species/genus-anthurium"
   - "research/anthurium-species-list"

@@ -14,6 +14,7 @@ tags:
 author: tokyoplants 編集部
 genus: anthurium
 relatedSlugs:
+  - "species/anthurium-king-of-spades"
   - "guide/anthurium-warocqueanum-care-guide"
   - "species/anthurium-clarinervium"
   - "species/anthurium-crystallinum"

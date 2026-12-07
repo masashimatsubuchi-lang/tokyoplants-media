@@ -11,6 +11,7 @@ tags:
   - サトイモ科
 author: tokyoplants 編集部
 relatedSlugs:
+  - "species/anthurium-king-of-spades"
   - "guide/anthurium-care-for-beginners"
   - "guide/root-rot-causes-and-recovery"
   - "soil/repotting-soil-guide"

@@ -28,6 +28,8 @@ baseProducts:
     url: 'https://www.tokyoplants.com/items/135803882'
     price: '¥2,000'
 siblings:
+  - slug: "species/monstera-white-monster"
+    role: "ホワイトモンスター"
   - slug: "species/monstera-albo-variegata"
     role: "アルボ単体"
   - slug: "species/monstera-thai-constellation"
