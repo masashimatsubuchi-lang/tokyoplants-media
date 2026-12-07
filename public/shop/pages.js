@@ -2179,6 +2179,58 @@
     ], true); // 植物の説明・育て方の目安を先に読んでもらうため、説明の後ろ
   }
 
+  // 植物のページ: 「鉢・用土について」。出品する株の多くは I'm original SOIL で育てているので、鉢上げ・植え替えも同じ土をすすめる（2026-12-08 オーナー指示）
+  // 素材と配合は土のページ（RICH['99620939'].mats）と同じものを使う。水苔で育てている株は MOSS に商品IDを足すと出なくなる
+  var MOSS = {};
+  function plantSoil() {
+    var id = (path.match(/^\/items\/(\d+)/) || [])[1];
+    var detail = document.querySelector('.item-detail-inner');
+    if (!id || MOSS[id] || RICH[id] || SEN[id] || TOWEL[id] || !detail || detail.querySelector('.tp-soilrec')) return;
+    if (!/[｜|│]\s*観葉植物\s*$/.test(document.title.split(' | tokyoplants')[0])) return;
+    var soil = RICH['99620939'];
+    if (!document.getElementById('tp-soilrec-css')) {
+      var css = document.createElement('style');
+      css.id = 'tp-soilrec-css';
+      css.textContent =
+        '.tp-soilrec{margin:26px 0 8px;font-family:var(--tp-font);color:var(--tp-ink,#1d1d1f)}' +
+        '.tp-soilrec h2{margin:0;font:700 17px/1.4 var(--tp-font)}' +
+        '.tp-soilrec>p{margin:6px 0 14px;font:400 14px/1.8 var(--tp-font)}' +
+        '.tp-soilrec-card{background:#fff;border-radius:16px;padding:16px;box-shadow:0 1px 6px rgba(0,0,0,.05)}' +
+        '.tp-soilrec-bar{display:flex;height:14px;border-radius:999px;overflow:hidden}' +
+        '.tp-soilrec-mats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 10px;margin:14px 0 4px;padding:0;list-style:none}' +
+        '.tp-soilrec-mats li{display:flex;gap:8px;align-items:center;font:700 12.5px/1.35 var(--tp-font)}' +
+        '.tp-soilrec-mats img{flex:0 0 34px;width:34px;height:34px;border-radius:50%;object-fit:cover;background:#f2f2f0}' +
+        '.tp-soilrec-mats small{display:block;font:600 12px/1.3 var(--tp-font);color:var(--tp-muted,#6e6e73)}' +
+        '.tp-soilrec-mats i{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:4px;vertical-align:1px}' +
+        '.tp-soilrec-go{display:flex;gap:12px;align-items:center;margin-top:14px;padding-top:14px;border-top:1px solid #eeece7;text-decoration:none;color:inherit}' +
+        '.tp-soilrec-go img{flex:0 0 64px;width:64px;height:64px;border-radius:12px;object-fit:cover}' +
+        '.tp-soilrec-go span{flex:1;font:700 13.5px/1.45 var(--tp-font)}' +
+        '.tp-soilrec-go em{display:block;margin-top:2px;font:600 13px/1.4 var(--tp-font);font-style:normal;color:var(--tp-muted,#4d4d52)}' +
+        '.tp-soilrec-go strong{flex:0 0 auto;padding:10px 14px;border-radius:999px;background:var(--tp-green,#22614c);color:#fff;font:700 13px/1 var(--tp-font)}' +
+        '.tp-soilrec h2{font:700 17px/1.4 var(--tp-font) !important}';
+      document.head.appendChild(css);
+    }
+    var sec = document.createElement('section');
+    sec.className = 'tp-soilrec';
+    sec.innerHTML = '<h2>鉢・用土について</h2>' +
+      '<p>お届けする鉢は、根の様子が観察しやすい軽量プラスチック鉢です。土はオリジナルブレンドの I\'m original SOIL（tokyoplantsプレミアム培養土）を基本用土にしています。鉢上げや植え替えのときも同じ土を使えば、今と同じ環境のまま育てられます。</p>' +
+      '<div class="tp-soilrec-card"><div class="tp-soilrec-bar" role="img" aria-label="6種類の素材の配合">' + soil.mats.map(function (m) {
+        return '<span style="flex:' + m[3] + ';background:' + m[1] + '"></span>';
+      }).join('') + '</div><ul class="tp-soilrec-mats">' + soil.mats.map(function (m) {
+        return '<li><img src="' + BIMG(m[0], 160) + '" alt="" loading="lazy"><span>' + esc(m[2]) + '<small><i style="background:' + m[1] + '"></i>' + m[3] + '%</small></span></li>';
+      }).join('') + '</ul>' +
+      '<a class="tp-soilrec-go" href="' + base + '/items/99620939" data-xs="plant-soil"><img src="' + BIMG(soil.points[0][0], 240) + '" alt="I\'m original SOIL" loading="lazy">' +
+      '<span>I\'m original SOIL<em>2L ¥1,200〜</em></span><strong>土を見る</strong></a></div>';
+    sec.querySelector('a').addEventListener('click', function () {
+      if (typeof window.gtag === 'function') window.gtag('event', 'xsell_click', { send_to: 'G-TZ5ML4HS7P', placement: 'plant-soil', link_url: this.href, link_text: "I'm original SOIL", transport_type: 'beacon' });
+    });
+    // 「飾る鉢も、いっしょに」の後ろ。無ければ商品説明の後ろ
+    var pots = detail.querySelector('.tp-xs');
+    var traits = detail.querySelector('.tp-pdp-traits');
+    if (pots) pots.parentNode.insertBefore(sec, pots.nextSibling);
+    else if (traits) traits.parentNode.insertBefore(sec, traits.nextSibling);
+  }
+
   function run() {
     menuPots();
     if (path === '/') { pickSocks(); pickSishi(); pickSen(); collSen(); collGift(); pickOrder(); topClickTracking(); }
@@ -2198,7 +2250,7 @@
     })(0);
     // ソックス・SISHICRAFT: テーマが説明文を節に分け終えてから（.tp-acc ができてから）動かす
     if (/^\/items\/\d+/.test(path)) (function waitSocks(t) {
-      if (document.querySelector('.item-detail-inner .tp-acc') || t > 40) { socksPage(); sishiPage(); senPage(); senAccPage(); richPage(); plantCarePage(); winterShipPage(); plantRelated(); towelXsell(); plantPots(); giftSetRich(); itemSeo(); }
+      if (document.querySelector('.item-detail-inner .tp-acc') || t > 40) { socksPage(); sishiPage(); senPage(); senAccPage(); richPage(); plantCarePage(); winterShipPage(); plantRelated(); towelXsell(); plantPots(); plantSoil(); giftSetRich(); itemSeo(); }
       else setTimeout(function () { waitSocks(t + 1); }, 100);
     })(0);
   }
