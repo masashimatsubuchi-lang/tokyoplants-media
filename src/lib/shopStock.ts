@@ -38,6 +38,14 @@ const GENUS_BY_CATEGORY: Record<string, Genus> = {
   "7114659": { label: "ベゴニア", latin: ["Begonia"] },
 };
 
+// ECでは「その他 / others」（6382105）にまとめられている属。カテゴリからは属が決まらないので、
+// 図鑑記事のスラッグの属名（phyllanthus-…、saxifraga-…）でだけ使う（2026-12-07）
+const OTHER_GENERA: Genus[] = [
+  { label: "フィランサス", latin: ["Phyllanthus"] },
+  { label: "ユキノシタ", latin: ["Saxifraga"] },
+];
+const OTHERS_CATEGORY = "https://www.tokyoplants.com/categories/6382105";
+
 // 植物ではない商品（レザー作品・雑貨など）。名前に属名が入っていても株ではない
 const NOT_A_PLANT = /SISHICRAFT|Leather|レザー|キーホルダー|しおり|Bookmark|Towel|タオル|Rug|ラグ|Socks|ソックス/i;
 
@@ -95,8 +103,13 @@ export function getShopStock(
     const id = Object.keys(GENUS_BY_CATEGORY).find((k) => GENUS_BY_CATEGORY[k].latin.some((l) => l.toLowerCase() === head));
     if (id) categoryUrl = `https://www.tokyoplants.com/categories/${id}`;
   }
-  if (!categoryUrl) return null;
-  const genus = GENUS_BY_CATEGORY[categoryUrl.match(/\/categories\/(\d+)/)![1]];
+  let genus = categoryUrl ? GENUS_BY_CATEGORY[categoryUrl.match(/\/categories\/(\d+)/)![1]] : undefined;
+  if (!genus && category === "species") {
+    const head = slug.replace(/^genus-/, "").split("-")[0];
+    genus = OTHER_GENERA.find((g) => g.latin.some((l) => l.toLowerCase() === head));
+    if (genus) categoryUrl = OTHERS_CATEGORY;
+  }
+  if (!categoryUrl || !genus) return null;
   const genusRe = new RegExp(`\\b(${genus.latin.join("|")})\\b`, "i");
   const words = slug
     .toLowerCase()
@@ -105,14 +118,21 @@ export function getShopStock(
 
   const scored = (products.products as IndexedProduct[])
     .filter((p) => p.available && genusRe.test(p.name) && !NOT_A_PLANT.test(p.name))
+    // 同じ名前の株（①②…の番号違いを含む）は1つだけ出す。4枠を同じ株で埋めないため（2026-12-07）
+    .filter((p, i, all) => {
+      const key = splitName(p.name).latinName.toLowerCase();
+      // 同名が複数あるときは新しく出品した方（ID が大きい方）を残す
+      return !all.some((q, j) => j !== i && splitName(q.name).latinName.toLowerCase() === key && q.id > p.id);
+    })
     .map((p) => {
       const name = p.name.toLowerCase().replace(/[^a-z0-9]+/g, " ");
-      const score = words.filter((w) => name.includes(w)).length;
+      // 交配種（×）は、記事の品種名と合っていても原種より後ろに置く
+      const score = words.filter((w) => name.includes(w)).length - (words.length > 0 && p.name.includes("×") ? 0.5 : 0);
       return { p, score };
     })
-    .sort((a, b) => b.score - a.score || (a.p.price ?? 0) - (b.p.price ?? 0))
+    .sort((a, b) => b.score - a.score || (a.p.price ?? 0) - (b.p.price ?? 0) || b.p.id - a.p.id)
     .slice(0, limit);
-  const otherVarietiesOnly = !slug.startsWith("genus-") && words.length > 0 && scored.every((x) => x.score === 0);
+  const otherVarietiesOnly = !slug.startsWith("genus-") && words.length > 0 && scored.every((x) => x.score <= 0);
   const items = scored.map(({ p }) => {
       const u = new URL(`https://www.tokyoplants.com/items/${p.id}`);
       u.searchParams.set("utm_source", "media");
