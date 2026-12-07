@@ -3,7 +3,7 @@ image: "https://images.unsplash.com/photo-1740355668562-ee851ac79e1c?w=800&q=80"
 title: "市販の培養土に赤玉土を混ぜるなら6:4｜多肉は5割、アンスリウムは3割"
 description: "市販の培養土に赤玉土を混ぜるなら培養土6：赤玉土4が基本です。なぜこの比率なのか、粒の大きさの選び方、植物のタイプ別に変える割合までを解説します。"
 date: "2026-06-27"
-updated: "2026-11-04"
+updated: "2026-12-08"
 category: "soil"
 tags: ["赤玉土", "土の配合", "用土", "植え替え", "水はけ"]
 author: "tokyoplants 編集部"
@@ -81,7 +81,14 @@ amazonProducts:
 ### なぜ3〜4割なのか
 
 **排水性と保水性のバランス**
-赤玉土が少なすぎると（10〜20%程度）培養土の粘度が勝り、水が停滞しやすくなります。逆に多すぎると（60%以上）水が抜けすぎて保水力が失われ、頻繁な水やりが必要になります。30〜40%はそのバランスが取れる黄金比です。
+
+<!-- illust name="range" title="赤玉土の割合と土の性質" unit="%" min="0" max="100" step="20" color="amber" target="30-40" target-label="基本の目安" -->
+- 少なすぎる | 10-20 | 水が停滞しやすい
+- 基本 | 30-40 | 排水と保水のバランス
+- 多すぎる | 60+ | 抜けすぎて保水力を失う
+<!-- /illust -->
+
+少なすぎると培養土の粘度が勝り、多すぎると頻繁な水やりが必要になります。
 
 **培養土の栄養を活かせる**
 市販の培養土には堆肥や腐葉土などの有機成分が含まれており、植物の生育に必要な栄養が入っています。赤玉土を入れすぎると培養土の割合が下がり、栄養分が不足します。6割の培養土を確保することで、十分な栄養供給が維持されます。
@@ -91,17 +98,17 @@ amazonProducts:
 
 ### 基本配合の例
 
-```
-培養土（観葉植物用）：60%
-赤玉土（小粒〜中粒）：40%
-```
+<!-- mix title="基本配合　培養土6：赤玉土4" -->
+- 培養土（観葉植物用） | 60
+- 赤玉土（小粒〜中粒） | 40
+<!-- /mix -->
 
 または
 
-```
-培養土：70%
-赤玉土：30%
-```
+<!-- mix title="控えめの配合　培養土7：赤玉土3" -->
+- 培養土 | 70
+- 赤玉土 | 30
+<!-- /mix -->
 
 <mark>迷ったらまず「培養土6：赤玉土4」から始めるのがおすすめです。</mark>その後、植物の反応（水はけ、乾き具合）を見ながら調整していきましょう。
 
@@ -129,10 +136,11 @@ amazonProducts:
 
 モンステラは水はけの良い土を好みますが、ある程度の保水力も必要です。
 
-**推奨配合**
-- 培養土：60%
-- 赤玉土（小粒）：30%
-- パーライト：10%
+<!-- mix title="モンステラ　培養土6：赤玉土3：パーライト1" -->
+- 培養土 | 60
+- 赤玉土（小粒） | 30
+- パーライト | 10
+<!-- /mix -->
 
 赤玉土を3割程度に抑え、パーライトを加えることで排水性をさらに高めます。大きな葉から水分を多く蒸散するため、完全に乾燥しすぎる土は適しません。
 
@@ -140,10 +148,11 @@ amazonProducts:
 
 サンスベリアは乾燥を好む多肉質の植物です。過湿は根腐れの原因になるため、赤玉土の割合を多めにします。
 
-**推奨配合**
-- 培養土：40%
-- 赤玉土（小粒〜中粒）：40%
-- 川砂またはパーライト：20%
+<!-- mix title="サンスベリア　培養土4：赤玉土4：川砂またはパーライト2" -->
+- 培養土 | 40
+- 赤玉土（小粒〜中粒） | 40
+- 川砂またはパーライト | 20
+<!-- /mix -->
 
 水分が長く残りすぎないよう、無機質素材を全体の6割以上にするのがポイントです。
 
@@ -151,10 +160,11 @@ amazonProducts:
 
 アンスリウムは湿度を好む反面、根は過湿に弱い傾向があります。適度な保水と通気のバランスが重要です。
 
-**推奨配合**
-- 培養土：50%
-- 赤玉土（小粒）：30%
-- 腐葉土：20%
+<!-- mix title="アンスリウム　培養土5：赤玉土3：腐葉土2" -->
+- 培養土 | 50
+- 赤玉土（小粒） | 30
+- 腐葉土 | 20
+<!-- /mix -->
 
 腐葉土を加えることで保湿性と通気性を同時に確保します。赤玉土は3割を目安に。
 
@@ -162,9 +172,10 @@ amazonProducts:
 
 ポトスは比較的丈夫で土の適応範囲が広いですが、水はけが良いほど根が健康に育ちます。
 
-**推奨配合**
-- 培養土：60〜70%
-- 赤玉土（小粒）：30〜40%
+<!-- mix title="ポトス　培養土60〜70％：赤玉土30〜40％（帯は中間値）" -->
+- 培養土 | 65
+- 赤玉土（小粒） | 35
+<!-- /mix -->
 
 シンプルな2素材配合で十分です。市販の観葉植物用培養土に赤玉土を混ぜるだけで良い環境が作れます。
 
@@ -172,10 +183,11 @@ amazonProducts:
 
 フィカス類は根張りが旺盛で、ある程度の肥料分を必要とします。赤玉土を増やしすぎると栄養不足になりやすいため、3割程度に抑えます。
 
-**推奨配合**
-- 培養土：65%
-- 赤玉土（小粒）：25%
-- 腐葉土：10%
+<!-- mix title="フィカス　培養土65：赤玉土25：腐葉土10" -->
+- 培養土 | 65
+- 赤玉土（小粒） | 25
+- 腐葉土 | 10
+<!-- /mix -->
 
 腐葉土で栄養を補いつつ、赤玉土で水はけを整えます。
 
@@ -183,10 +195,11 @@ amazonProducts:
 
 多肉植物は極端に水はけの良い土が必要です。赤玉土の割合を最大まで引き上げます。
 
-**推奨配合**
-- 赤玉土（小粒）：50%
-- 培養土（多肉・サボテン用）：30%
-- 川砂またはパーライト：20%
+<!-- mix title="多肉植物・サボテン　培養土3：赤玉土5：川砂またはパーライト2" -->
+- 培養土（多肉・サボテン用） | 30
+- 赤玉土（小粒） | 50
+- 川砂またはパーライト | 20
+<!-- /mix -->
 
 <mark>多肉植物は無機質素材を全体の7割以上にすることで、根腐れリスクを大幅に下げられます。</mark>
 
@@ -204,65 +217,6 @@ amazonProducts:
 <!-- character-note character="shadee" type="tip" -->
 表を見ると、水を好む植物ほど赤玉土が少なく、乾燥好きの植物ほど赤玉土が多いのがわかるはず。配合を考えるときは「この植物にどれくらいの頻度で水をあげたいか」から逆算すると失敗しにくいよ。
 <!-- /character-note -->
-
-<div style="margin:1.5rem 0;border:1px solid #d6d3d1;border-radius:1rem;padding:1rem 1.25rem;background:#fafaf9">
-<p style="margin:0 0 0.75rem;font-weight:700;color:#44403c;font-size:14px">配合比率を見る（培養土：赤玉土：その他）</p>
-<div style="margin-bottom:0.75rem">
-<p style="margin:0 0 4px;font-size:12px;color:#57534e">基本配合の目安　培養土60％：赤玉土40％</p>
-<div style="display:flex;height:20px;border-radius:0.375rem;overflow:hidden">
-<div style="flex:60;background:#78716c"></div>
-<div style="flex:40;background:#b45309"></div>
-</div>
-</div>
-<div style="margin-bottom:0.75rem">
-<p style="margin:0 0 4px;font-size:12px;color:#57534e">モンステラ　培養土60％：赤玉土30％：パーライト10％</p>
-<div style="display:flex;height:20px;border-radius:0.375rem;overflow:hidden">
-<div style="flex:60;background:#78716c"></div>
-<div style="flex:30;background:#b45309"></div>
-<div style="flex:10;background:#cbd5e1"></div>
-</div>
-</div>
-<div style="margin-bottom:0.75rem">
-<p style="margin:0 0 4px;font-size:12px;color:#57534e">サンスベリア　培養土40％：赤玉土40％：川砂またはパーライト20％</p>
-<div style="display:flex;height:20px;border-radius:0.375rem;overflow:hidden">
-<div style="flex:40;background:#78716c"></div>
-<div style="flex:40;background:#b45309"></div>
-<div style="flex:20;background:#ca8a04"></div>
-</div>
-</div>
-<div style="margin-bottom:0.75rem">
-<p style="margin:0 0 4px;font-size:12px;color:#57534e">アンスリウム　培養土50％：赤玉土30％：腐葉土20％</p>
-<div style="display:flex;height:20px;border-radius:0.375rem;overflow:hidden">
-<div style="flex:50;background:#78716c"></div>
-<div style="flex:30;background:#b45309"></div>
-<div style="flex:20;background:#78350f"></div>
-</div>
-</div>
-<div style="margin-bottom:0.75rem">
-<p style="margin:0 0 4px;font-size:12px;color:#57534e">ポトス　培養土65％：赤玉土35％（目安の中間値。実際は培養土60〜70％：赤玉土30〜40％の範囲で調整）</p>
-<div style="display:flex;height:20px;border-radius:0.375rem;overflow:hidden">
-<div style="flex:65;background:#78716c"></div>
-<div style="flex:35;background:#b45309"></div>
-</div>
-</div>
-<div style="margin-bottom:0.75rem">
-<p style="margin:0 0 4px;font-size:12px;color:#57534e">フィカス　培養土65％：赤玉土25％：腐葉土10％</p>
-<div style="display:flex;height:20px;border-radius:0.375rem;overflow:hidden">
-<div style="flex:65;background:#78716c"></div>
-<div style="flex:25;background:#b45309"></div>
-<div style="flex:10;background:#78350f"></div>
-</div>
-</div>
-<div>
-<p style="margin:0 0 4px;font-size:12px;color:#57534e">多肉植物　培養土30％：赤玉土50％：川砂20％</p>
-<div style="display:flex;height:20px;border-radius:0.375rem;overflow:hidden">
-<div style="flex:30;background:#78716c"></div>
-<div style="flex:50;background:#b45309"></div>
-<div style="flex:20;background:#ca8a04"></div>
-</div>
-</div>
-<p style="margin:0.75rem 0 0;font-size:11px;color:#57534e"><span style="color:#78716c">■</span>培養土　<span style="color:#b45309">■</span>赤玉土　<span style="color:#cbd5e1">■</span>パーライト　<span style="color:#78350f">■</span>腐葉土　<span style="color:#ca8a04">■</span>川砂／川砂またはパーライト</p>
-</div>
 
 <div style="margin:1.5rem 0;border-left:4px solid #78716c;border-radius:0.5rem;padding:0.9rem 1.1rem;background:#fafaf9">
 <p style="margin:0;font-weight:700;color:#44403c;font-size:13px">編集部より</p>
@@ -286,6 +240,12 @@ amazonProducts:
 ## 粒サイズの選び方
 
 赤玉土は「小粒・中粒・大粒」の3サイズがあり、用途によって使い分けます。
+
+<!-- illust name="soil-grain" title="赤玉土の粒の大きさ" -->
+- 小粒 3〜6mm | 培養土に混ぜる | grain-s
+- 中粒 6〜13mm | 大型株・排水層に | grain-m
+- 大粒 13mm以上 | 鉢底石の代用 | grain-l
+<!-- /illust -->
 
 ### 小粒（3〜6mm）
 
@@ -327,7 +287,12 @@ amazonProducts:
 
 ### 経年劣化（粒の崩れ）
 
-赤玉土は水やりを繰り返すことで、粒が少しずつ崩れて粉状になります。これを**「へたり」**と呼び、通常の赤玉土は1〜2年で顕著になります。粒が崩れると通気性・排水性が失われ、むしろ水はけが悪化します。
+赤玉土は水やりを繰り返すことで、粒が少しずつ崩れて粉状になります。これを**「へたり」**と呼び、通常の赤玉土は1〜2年で顕著になります。
+
+<!-- illust name="soil-grain" title="へたる前と後" -->
+- 粒が残っている | 水と空気が通る | grain-m
+- へたった後 | 粉が詰まり水はけが悪化 | fine
+<!-- /illust -->
 
 対策としては、以下のいずれかを選択します。
 
