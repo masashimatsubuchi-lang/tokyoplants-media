@@ -752,7 +752,7 @@ function PotSection({ block }: { block: IllustBlock }) {
               </g>
             ))}
             {/* 根（roots="small" は根が中心だけ。外側の土が湿ったまま残る） */}
-            {smallRoots && <rect x={0} y={74} width={200} height={140} fill={C.water} opacity={0.28} />}
+            {smallRoots && <rect x={0} y={74} width={200} height={140} fill={C.water} opacity={0.55} />}
             {smallRoots && <rect x={78} y={70} width={44} height={70} rx={14} fill={LAYER_FILL.soil} />}
             <g stroke="#f3ead8" strokeWidth={2} fill="none" strokeLinecap="round" opacity={0.9} transform={smallRoots ? "translate(100 72) scale(0.35 0.6) translate(-100 -72)" : undefined}>
               <path d="M100 72 C94 100 80 120 70 150" />

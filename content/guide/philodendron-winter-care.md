@@ -3,6 +3,7 @@ image: "https://images.unsplash.com/photo-1723470898311-446a07e0e6a7?w=1200&q=80
 title: "フィロデンドロンの冬越しは10℃か15℃か｜斑入りと希少種は高い側"
 description: "ブラジルやセロームなど緑葉の丈夫な種は10℃、バーキン・ホワイトプリンセスなど斑入りや希少種は15℃が冬の下限。つる性・自立型・木立ち性の違い、温度別の水やり間隔まで。"
 date: "2026-11-09"
+updated: "2026-12-08"
 category: "guide"
 tags: ["フィロデンドロン", "冬越し", "温度管理", "水やり", "サトイモ科"]
 author: "tokyoplants 編集部"
@@ -81,14 +82,21 @@ amazonProducts:
 
 ### 品種ごとの冬の最低温度
 
-個別の図鑑記事に書いている最低温度を一覧にしました。購入した株の名前が分かる場合は、この表で自分の株がどちら側かを確認してください。
+個別の図鑑記事に書いている最低温度を、図にまとめました。
 
-| グループ | 品種（図鑑記事） | 冬の最低温度の目安 |
-|---|---|---|
-| 10℃でよい丈夫な種 | [ヘデラセウム（ブラジル・オキシカルジウム）](/species/philodendron-hederaceum)、[ミカンス](/species/philodendron-micans)、[セローム](/species/philodendron-selloum)、[スクアミフェルム](/species/philodendron-squamiferum)、[レッドコンゴ](/species/philodendron-red-congo)、[プリンスオブオレンジ](/species/philodendron-prince-of-orange) | 10℃以上 |
-| 中間 | [グロリオサム](/species/philodendron-gloriosum)、[ベルコサム](/species/philodendron-verrucosum) | 12℃以上 |
-| 中間 | [メラノクリサム](/species/philodendron-melanochrysum)、[ピンクプリンセス](/species/philodendron-pink-princess) | 13℃以上 |
-| 15℃が必要な種 | [バーキン](/species/philodendron-birkin)、[ホワイトプリンセス](/species/philodendron-white-princess)、[ビレティアエ](/species/philodendron-billietiae)、[フロリダビューティー](/species/philodendron-florida-beauty)、[スピリトゥス・サンクティ](/species/philodendron-spiritus-sancti)、[エルチョコレッド](/species/philodendron-el-choco-red)、[ジョセブオノ](/species/philodendron-jose-buono) | 15℃以上 |
+<!-- illust name="range" title="品種ごとの冬の最低温度" unit="℃" min="5" max="30" step="5" color="blue" target="21-27" target-label="UF/IFASの室内の推奨" -->
+- 緑葉の丈夫な種 | 10+ | ブラジル・セローム等
+- グロリオサム等 | 12+ | ベルコサムも同じ
+- メラノクリサム等 | 13+ | ピンクプリンセスも同じ
+- 斑入り・希少種 | 15+ | バーキン等
+<!-- /illust -->
+
+購入した株の名前が分かる場合は、次の図鑑記事で自分の株がどちら側かを確認してください。
+
+- **10℃以上**：[ヘデラセウム（ブラジル・オキシカルジウム）](/species/philodendron-hederaceum)、[ミカンス](/species/philodendron-micans)、[セローム](/species/philodendron-selloum)、[スクアミフェルム](/species/philodendron-squamiferum)、[レッドコンゴ](/species/philodendron-red-congo)、[プリンスオブオレンジ](/species/philodendron-prince-of-orange)
+- **12℃以上**：[グロリオサム](/species/philodendron-gloriosum)、[ベルコサム](/species/philodendron-verrucosum)
+- **13℃以上**：[メラノクリサム](/species/philodendron-melanochrysum)、[ピンクプリンセス](/species/philodendron-pink-princess)
+- **15℃以上**：[バーキン](/species/philodendron-birkin)、[ホワイトプリンセス](/species/philodendron-white-princess)、[ビレティアエ](/species/philodendron-billietiae)、[フロリダビューティー](/species/philodendron-florida-beauty)、[スピリトゥス・サンクティ](/species/philodendron-spiritus-sancti)、[エルチョコレッド](/species/philodendron-el-choco-red)、[ジョセブオノ](/species/philodendron-jose-buono)
 
 名前が分からない株は、**斑入りなら15℃、緑葉でもビロード質（ベルベット）の葉なら12〜13℃、緑葉の光沢のある普及種なら10℃**と考えておけば大きく外しません。
 
@@ -125,7 +133,7 @@ UF/IFASの資料はフィロデンドロンを「つる性（vining）」「自�
 
 <!-- steps title="フィロデンドロンの冬支度" -->
 1. **始める時期を決める**：朝晩の最低気温が15℃を下回り始めたら冬支度を始める（関東平野部では10月中旬〜下旬が目安）
-2. **株の側を確認する**：上の表で10℃側か15℃側かを確認し、置く部屋を決める
+2. **株の側を確認する**：上の図で10℃側か15℃側かを確認し、置く部屋を決める
 3. **夜の置き場所を作る**：窓から30cm〜1m離すか、カーテンの部屋側へ。床置きの大鉢は台に載せる
 4. **水やりを切り替える**：「表土が乾いたら」から「土の中まで乾いて2〜4日後」へ
 5. **肥料を止める**：置き肥は取り除き、液肥も春まで休む
@@ -139,19 +147,26 @@ UF/IFASの資料はフィロデンドロンを「つる性（vining）」「自�
 
 ### 1. 置き場所：夜の窓際と床を避ける
 
-冬の窓際は日中は明るくても、夜は室内の中央より5〜10℃冷えることがあります。昼は窓辺、夜はカーテンの内側か部屋の中央寄り、と分けられれば理想的です。毎晩動かすのが難しい場合は、最初から窓から少し離れた明るい場所を定位置にしてください。部屋ごとの温度の違いは[冬の置き場所マップ](/guide/winter-placement-room-map)にまとめています。
+<!-- illust name="room-zones" title="フィロデンドロンの冬の置き場所" -->
+- 窓際 | 昼は明るいが、夜は5〜10℃冷える | window
+- 窓から30cm〜1m | 冬の定位置。カーテンの部屋側でも | good
+- 暖房の風が当たる所 | 温度は足りても葉先や縁が茶色く | heater
+- 床置きの大鉢 | 台に載せて根鉢の冷えを防ぐ | floor
+<!-- /illust -->
 
-暖房の風が直接当たる場所は避けます。温度は足りても、葉の表面から水分が急に奪われて葉先や葉の縁が茶色くなります。
+昼は窓辺、夜はカーテンの内側か部屋の中央寄り、と分けられれば理想的です。毎晩動かすのが難しい場合は、最初から窓から少し離れた明るい場所を定位置にしてください。部屋ごとの温度の違いは[冬の置き場所マップ](/guide/winter-placement-room-map)にまとめています。
+
+暖房の風が直接当たる場所は避けます。温風は葉の表面から水分を急に奪います。
 
 ### 2. 水やり：温度で間隔を変える
 
 冬の水やりは「土が乾いたか」ではなく「**土の中まで乾いてから何日待つか**」で考えます。
 
-| 最低室温 | 水やりの目安（5〜7号鉢・室内） | 判断のしかた |
-|---|---|---|
-| 15℃以上を保てる | 10〜14日に1回 | 土の中まで乾き、鉢が明らかに軽くなってから |
-| 10〜15℃ | 2〜3週間に1回 | 成長は止まっている。さらに控える |
-| 10℃を下回る日がある | 置き場所の見直しが先 | 水を減らすだけでは根を守れない |
+<!-- illust name="branch" title="冬の水やり間隔（5〜7号鉢）" question="部屋の最低室温は？" -->
+- 15℃以上を保てる | 10〜14日に1回 | 中まで乾き、鉢が軽くなってから | good
+- 10〜15℃ | 2〜3週間に1回 | 成長は止まっている | neutral
+- 10℃を下回る日がある | 置き場所の見直しが先 | 水を減らすだけでは守れない | warning
+<!-- /illust -->
 
 この間隔は[フィロデンドロン初心者向けの記事](/guide/philodendron-for-beginners)と同じ目安です。鉢の大きさや用土で乾き方は変わるので、日数は「確認を始める日」と考え、最後は竹串や鉢の重さで決めてください。与えるのは晴れた日の午前中、水温は室温に近い水がよいとされます。理由は[観葉植物の冬の水やり](/guide/winter-watering-houseplants)で詳しく扱っています。
 
@@ -177,11 +192,13 @@ UF/IFASの資料はフィロデンドロンを「つる性（vining）」「自�
 
 ### 6. 春の戻し方
 
-| 時期の目安 | やること |
-|---|---|
-| 暖房なしでも夜の室温が安定して15℃を超える（関東では4月頃） | 水やり間隔を少しずつ詰める。新芽の動きを確認する |
-| 新芽が動き始めたら | 薄めの液肥から肥料を再開する |
-| 日中20℃以上が続く（5〜6月） | [植え替え](/guide/philodendron-repotting-guide)・剪定・[挿し木](/guide/philodendron-propagation-guide)の適期 |
+<!-- illust name="flow" title="春の戻し方" tone="good" -->
+- 夜の室温が安定して15℃を超える | 暖房なしで。関東では4月頃。水やり間隔を詰める
+- 新芽が動き始める | 薄めの液肥から肥料を再開する
+- 日中20℃以上が続く | 5〜6月。植え替え・剪定・挿し木の適期
+<!-- /illust -->
+
+作業の手順は[フィロデンドロンの植え替え](/guide/philodendron-repotting-guide)と[挿し木](/guide/philodendron-propagation-guide)の記事にまとめています。
 
 <!-- calendar title="フィロデンドロンの年間管理" legend="関東の室内の目安。◎最適 ○通常 △控えめ ×避ける" -->
 | 作業 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 |
@@ -202,7 +219,17 @@ UF/IFASの資料はフィロデンドロンを「つる性（vining）」「自�
 
 ### 失敗2：寒さで葉が黄色くなったのに水を足す
 
-UF/IFASの資料では、**0.5〜4.4℃（33〜40°F）に数時間さらされると下葉が黄色くなる**と書かれています。寒さの症状は黒い水浸状のシミだけでなく、黄変として出ることもあります。冬に下葉が黄色くなったら、水を足す前に夜の置き場所の温度を確認してください。黄色い葉の見分け方は[フィロデンドロンの葉が黄色い・茶色い原因](/guide/philodendron-yellow-leaves)で詳しく扱っています。
+UF/IFASの資料では、**0.5〜4.4℃（33〜40°F）に数時間さらされると下葉が黄色くなる**と書かれています。寒さの症状は黒い水浸状のシミだけでなく、黄変として出ることもあります。
+
+冬に下葉が黄色くなったら、水を足す前に夜の置き場所の温度を確認してください。
+
+<!-- illust name="leaf-check" title="冬の葉の傷みと原因" -->
+- 下葉が黄色くなる | 0.5〜4.4℃に数時間 | yellow
+- 黒い水浸状のシミ | 低温による傷み | black
+- 葉先・縁が茶色い | 暖房の風・湿度不足 | brown-tip
+<!-- /illust -->
+
+黄色い葉の見分け方は[フィロデンドロンの葉が黄色い・茶色い原因](/guide/philodendron-yellow-leaves)で詳しく扱っています。
 
 <!-- character-note character="kuro" type="warning" -->
 冬に傷んだ葉は、春に新しい葉が開いてから切っても遅くない。冬のうちに次々切ると、光合成に使える葉がさらに減る。茎と株元が硬いままなら、根はまだ生きていることが多い。

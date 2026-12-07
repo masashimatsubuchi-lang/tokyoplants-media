@@ -55,3 +55,16 @@
 - species/tank-bromeliad-guide：シャディ注釈「間延びして立ち上がる＝光不足」vs 本文（IFAS）「濃い緑で垂れる＝光不足」
 - guide/monstera-repotting-guide：肥料再開 3〜4週間（表）vs 2週間以降（失敗例）、「2〜3週間で馴染む」vs 活着3〜4週間
 - soil/soil-turns-hard-compacted：植え替えの目安 1〜2年（表・リスト・予防）vs 2年以上（サイン表・クロ）
+
+## 2026-12-08 図解第1弾（15本）で見つかった食い違い（未修正）
+- soil/best-soil-for-monstera：「5割」の内訳（ココチップ＋日向石＝5割 vs stats は バーク堆肥も含めて5割＝実際は7割）。植え替え時期の本文（5〜6月ベスト、次いで4・7月）とカレンダー（3・4月同じ○、7月△）
+- guide/grow-light-color-white-warm：見出しの定義「白色系5000K以上／暖色系3000〜4000K」と FLORA 白色系 4000〜4500K の紹介がずれる
+- review/panel-grow-light-comparison：key-facts「60cmまで1枚・90cm以上2枚」vs 結論「60cmを超えたら2枚」（60〜90cmの扱い）
+- guide/aloe-winter-care：暖房の部屋なら月2〜3回 vs guide/succulent-winter-care「夏型（アロエ含む）は12〜2月断水が基本」
+- review/e26-grow-light-bulb-comparison：観葉植物の開始距離 60〜80cm（本文）vs 70〜80cm（失敗例）
+- guide/anthurium-warocqueanum-care-guide ほか：ワロクアーナムの湿度「70〜80%以上」が範囲か下限か曖昧
+- review/plant-label-maker-review：比較表の価格とamazonProductsの価格が不一致（テプラ Lite LR30 ¥5,500〜 vs ¥5,309、ピータッチキューブ ¥5,480〜 vs ¥4,709）。評価を「実測値」と表記
+- guide/philodendron-winter-care：成長が止まる温度 15℃（結論・まとめ・失敗4）vs 10℃（理由・仕組み）。鉢スタンド「10〜20cm浮かせる」vs 紹介商品は高さ5cm
+- guide/philodendron-repotting-guide：植え替え頻度「1〜2年に1回」（要点）vs「2〜3年に一度」（本文・カード）
+- guide/pachira-winter-care：屋外株を入れる時期「最低気温10℃を切る前」と NC State「約7℃」の併記で基準が迷う
+- 秘書が修正済み：モンステラの土・フィロデンドロン植え替えの肥料再開（→1ヶ月、monstera-repotting-guide に統一）、コーヒーの木の湿度（50%前後→50%以上（50〜60%））
