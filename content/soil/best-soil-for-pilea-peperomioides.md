@@ -3,6 +3,7 @@ image: "https://images.unsplash.com/photo-1714507768652-05176e2c1f1a?w=1200&q=80
 title: "ピレア・ペペロミオイデスの土おすすめ｜子株を増やす植え替え時の配合"
 description: "ピレア・ペペロミオイデスの土おすすめの選び方・配合レシピを解説。過湿に弱い根の特性に合った排水性重視の用土の条件、市販品、DIY配合比、子株を株分けする際の植え替え手順まで紹介します。"
 date: "2026-09-05"
+updated: "2026-12-08"
 category: "soil"
 tags: ["ピレア", "ペペロミオイデス", "用土", "植え替え", "おすすめ", "子株", "株分け"]
 author: "tokyoplants 編集部"
@@ -63,9 +64,15 @@ amazonProducts:
 
 ### 根腐れのサイン
 
-- 複数枚の葉が同時に黄変する
-- 土がいつまでも湿ったまま乾かない
-- 茎の根元が柔らかくなる
+<!-- illust name="flow" title="根腐れのサインが出るまで" tone="warning" -->
+- 土がいつまでも乾かない | 水はけの悪い土に水が残る
+- 根が傷む | 過湿に弱い根が根腐れを起こす
+- 葉と茎にサインが出る | 複数枚の葉が同時に黄変、茎の根元が柔らかい
+<!-- /illust -->
+
+<!-- character-note character="kuro" type="point" -->
+下葉が1枚ずつ黄色くなって落ちるのは、古い葉の入れ替わりのこともある。根を疑うのは、何枚もまとめて黄変したときと、茎の根元を押して柔らかいとき。
+<!-- /character-note -->
 
 ---
 
@@ -90,11 +97,18 @@ amazonProducts:
 
 ## ピレアの土 配合レシピ
 
+<!-- illust name="soil-grain" title="配合で変わる水はけ" -->
+- 重い培養土単体 | 水が残りやすい | fine
+- 培養土8：パーライト2 | 排水と保水の両立 | mixed
+- 子株用の軽い配合 | 乾きやすさを優先 | coarse
+<!-- /illust -->
+
 ### 基本配合（成株・標準サイズの鉢）
 
-```
-観葉植物用培養土 8 ：パーライト 2
-```
+<!-- mix title="基本配合　観葉植物用培養土8：パーライト2" -->
+- 観葉植物用培養土 | 8
+- パーライト | 2
+<!-- /mix -->
 
 **ポイント：**
 - 市販の観葉植物用培養土にパーライトを2割追加するだけのシンプルな配合
@@ -104,36 +118,22 @@ amazonProducts:
 
 ### 子株の植え付け用：より軽い配合
 
-```
-パーライト 4 ：観葉植物用培養土 4 ：ココチップ 2
-```
+<!-- mix title="子株の植え付け用　パーライト4：観葉植物用培養土4：ココチップ2" -->
+- パーライト | 4
+- 観葉植物用培養土 | 4
+- ココチップ | 2
+<!-- /mix -->
 
 根がまだ少ない子株には、通常よりパーライトの比率を上げた軽い配合が適しています。水はけが良いため、根が少ない状態でも過湿による失敗を防ぎやすくなります。
-
-<div style="margin:1.5rem 0;border:1px solid #d6d3d1;border-radius:1rem;padding:1rem 1.25rem;background:#fafaf9">
-<p style="margin:0 0 0.75rem;font-weight:700;color:#44403c;font-size:14px">配合比率を見る</p>
-<div style="margin-bottom:0.75rem">
-<p style="margin:0 0 4px;font-size:12px;color:#57534e">基本配合（成株・標準サイズの鉢）　観葉植物用培養土8：パーライト2</p>
-<div style="display:flex;height:20px;border-radius:0.375rem;overflow:hidden">
-<div style="flex:8;background:#57534e"></div>
-<div style="flex:2;background:#cbd5e1"></div>
-</div>
-</div>
-<div>
-<p style="margin:0 0 4px;font-size:12px;color:#57534e">子株の植え付け用　パーライト4：観葉植物用培養土4：ココチップ2</p>
-<div style="display:flex;height:20px;border-radius:0.375rem;overflow:hidden">
-<div style="flex:4;background:#cbd5e1"></div>
-<div style="flex:4;background:#57534e"></div>
-<div style="flex:2;background:#ca8a04"></div>
-</div>
-</div>
-<p style="margin:0.75rem 0 0;font-size:11px;color:#57534e"><span style="color:#57534e">■</span>観葉植物用培養土　<span style="color:#cbd5e1">■</span>パーライト　<span style="color:#ca8a04">■</span>ココチップ</p>
-</div>
 
 <div style="margin:1.5rem 0;border-left:4px solid #78716c;border-radius:0.5rem;padding:0.9rem 1.1rem;background:#fafaf9">
 <p style="margin:0;font-weight:700;color:#44403c;font-size:13px">編集部より</p>
 <p style="margin:6px 0 0;font-size:14px;color:#57534e;line-height:1.8">子株用の配合はパーライトの割合を大幅に増やし、さらにココチップを加えて通気性を高めています。根が少ないうちは「乾きやすさ」を優先する配合にしておくと管理がしやすくなります。</p>
 </div>
+
+<!-- character-note character="kuro" type="tip" -->
+子株用の軽い土は、根が少ない時期のための仮住まい。根が鉢の中に回って水を吸えるようになったら、次の植え替えで基本配合に移すと水切れしにくくなる。
+<!-- /character-note -->
 
 ### 配合素材の役割まとめ
 
@@ -151,21 +151,14 @@ amazonProducts:
 
 ### 子株の植え付け手順
 
-**1. 根の育ち具合を確認する**
+<!-- illust name="flow" title="子株の植え付けの流れ" tone="good" -->
+- 根の育ち具合を確認 | 高さ3〜5cm、根が1〜2本見えるまで待つ
+- 清潔な道具で切り分ける | できるだけ子株側に根をつけて切り離す
+- 軽い配合の土に植える | 根があればそのまま小さめの鉢へ
+- 明るい日陰で養生する | 直射日光を避け1〜2週間、乾燥気味に
+<!-- /illust -->
 
-子株の高さが3〜5cm程度になり、根元をそっと持ち上げたときに1〜2本の根が確認できる状態まで待ちます。
-
-**2. 清潔な道具で切り分ける**
-
-可能な限り子株側に根がついた状態で親株から切り離します。
-
-**3. 軽い配合の土に植える**
-
-すでに根がある場合はそのまま小さめの鉢に植え付けます。根がほとんどない場合は、切り口を1日ほど乾かしてから水挿しで発根させてから植え替えます。
-
-**4. 独立直後は明るい日陰で養生する**
-
-植え付け直後は直射日光を避けた明るい場所で1〜2週間、乾燥気味に管理します。
+根がほとんどない場合は、切り口を1日ほど乾かしてから水挿しで発根させ、それから土に植え替えます。
 
 配合に足すパーライトと、子株を切り分ける剪定鋏の例です。
 
@@ -189,6 +182,10 @@ amazonProducts:
 ### 失敗2：独立直後の子株に通常量の水やりをする
 
 親株と同じ感覚で水やりをすると、根がまだ少ない子株には水分過多になり、根腐れの原因になります。独立直後は乾かし気味の管理を意識してください。
+
+<!-- character-note character="shadee" type="tip" -->
+小さな鉢は、親株の鉢とは乾くペースがまるで違う。表面だけで決めずに、鉢を持ち上げた軽さでも確かめてね。水やりした日を株ごとにアプリへ記録しておくと、親株と子株の間隔の違いが見えてくるよ。
+<!-- /character-note -->
 
 ### 失敗3：排水性のない土を使い続ける
 
