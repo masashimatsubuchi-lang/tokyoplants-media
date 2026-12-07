@@ -68,3 +68,11 @@
 - guide/philodendron-repotting-guide：植え替え頻度「1〜2年に1回」（要点）vs「2〜3年に一度」（本文・カード）
 - guide/pachira-winter-care：屋外株を入れる時期「最低気温10℃を切る前」と NC State「約7℃」の併記で基準が迷う
 - 秘書が修正済み：モンステラの土・フィロデンドロン植え替えの肥料再開（→1ヶ月、monstera-repotting-guide に統一）、コーヒーの木の湿度（50%前後→50%以上（50〜60%））
+
+## 2026-12-08 図解第2弾（15本）で見つかった食い違い（未修正）
+- review/neo-amateras-review：PPFD 406 の測定距離（本文「LED直下・近距離」vs amazonProducts note・plant-light-review「40cm」）。距離表（多肉15〜20cm・ビカクシダ25〜35cm）と見出し（20〜30cm・30〜40cm）の不一致
+- review/switchbot-humidity-control-houseplants：プラグミニ2個入りの評価が本文に古い値（★4.2・721件、11/04）。「ハブ2に替えて約14,000円」の内訳が不明
+- species/anthurium-luxurians：加湿器フル稼働で「60〜70%が限界」vs「50〜60%」。lux換算 5,500 vs 計算5,600。生育適温 18〜28 vs 原産地温度DB 20〜28。近縁種表のワロクアーナム湿度「80%以上」vs 育て方記事「70〜80%以上」
+- guide/pebble-tray-humidity-guide：「鉢の周辺湿度を5〜10%底上げ」に出典なし（aglaonema-pictum 系は+5%程度）。表記「ピーブルトレイ」vs adiantum「ペブルトレー」。キャラクター注釈が0個
+- species/genus-anthurium：下限「12〜18℃」（要点）vs「多くの種で15℃以上」（表）
+- guide/alocasia-flower：熟すまで45〜90日の主語（マクロリゾス限定 vs 野生一般）
