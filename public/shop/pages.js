@@ -1835,6 +1835,34 @@
     box.dataset.tpCareBox = '1';
   }
 
+  // 植物のページ: BASE の「RELATED ITEMS」（選び方を指定できない）を、在庫ありの株から選び直した3件に差し替える（2026-12-08 オーナー指示）
+  // 選び方は media の /api/shop-related（同じ属を優先・価格が近い順）。取れなければ BASE のまま。押されたら xsell_click（placement=related）
+  function plantRelated() {
+    var id = (path.match(/^\/items\/(\d+)/) || [])[1];
+    var box = document.querySelector('.related-items');
+    var ul = box && box.querySelector('ul');
+    if (!id || !ul || box.dataset.tpRelated) return;
+    if (!/[｜|│]\s*観葉植物\s*$/.test(document.title.split(' | tokyoplants')[0])) return;
+    box.dataset.tpRelated = '1';
+    fetch(MEDIA + '/api/shop-related?id=' + id).then(function (r) { return r.ok ? r.json() : null; }).then(function (d) {
+      var items = d && d.items;
+      if (!items || !items.length) return;
+      ul.innerHTML = items.map(function (it) {
+        var img = it.image ? it.image.replace(/\?.*$/, '') + '?imformat=generic&q=85&im=Resize,width=640,type=normal' : '';
+        return '<li class="item-list-item"><div class="image"><a href="/items/' + it.id + '" data-tp-rel="1">' +
+          (img ? '<img src="' + esc(img).replace(/"/g, '&quot;') + '" alt="' + esc(it.name).replace(/"/g, '&quot;') + '" loading="lazy">' : '') + '</a></div>' +
+          '<div class="text"><div class="name"><a href="/items/' + it.id + '" data-tp-rel="1">' + esc(it.name) + '</a></div>' +
+          '<div class="price"><span class="default">¥' + Number(it.price || 0).toLocaleString('ja-JP') + '</span></div></div></li>';
+      }).join('');
+      ul.addEventListener('click', function (e) {
+        var a = e.target.closest && e.target.closest('a[data-tp-rel]');
+        if (!a || !window.gtag) return;
+        var li = a.closest('li');
+        window.gtag('event', 'xsell_click', { send_to: 'G-TZ5ML4HS7P', placement: 'related', link_url: a.href, link_text: li ? li.querySelector('.name').textContent : '', transport_type: 'beacon' });
+      });
+    }).catch(function () {});
+  }
+
   // 植物のページ: 冬（12〜2月）だけ「冬の発送について」をアルミシート梱包の写真つきで出す（2026-12-07 オーナー指示）。3月になると自動で消える
   function winterShipPage() {
     var mo = new Date().getMonth() + 1;
@@ -2170,7 +2198,7 @@
     })(0);
     // ソックス・SISHICRAFT: テーマが説明文を節に分け終えてから（.tp-acc ができてから）動かす
     if (/^\/items\/\d+/.test(path)) (function waitSocks(t) {
-      if (document.querySelector('.item-detail-inner .tp-acc') || t > 40) { socksPage(); sishiPage(); senPage(); senAccPage(); richPage(); plantCarePage(); winterShipPage(); towelXsell(); plantPots(); giftSetRich(); itemSeo(); }
+      if (document.querySelector('.item-detail-inner .tp-acc') || t > 40) { socksPage(); sishiPage(); senPage(); senAccPage(); richPage(); plantCarePage(); winterShipPage(); plantRelated(); towelXsell(); plantPots(); giftSetRich(); itemSeo(); }
       else setTimeout(function () { waitSocks(t + 1); }, 100);
     })(0);
   }
