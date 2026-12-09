@@ -3,6 +3,7 @@ image: "https://images.unsplash.com/photo-1622383563227-04401ab4e5ea?w=1200&q=80
 title: "観葉植物のカイガラムシ対策完全版"
 description: "観葉植物に発生するカイガラムシの判別、初期対応、駆除手順、再発防止の管理方法を解説。ベタつき・すす病対策と、駆除に使えるおすすめ薬剤も紹介します。"
 date: "2026-02-17"
+updated: "2026-12-10"
 category: "guide"
 tags: ["カイガラムシ", "害虫", "害虫対策"]
 author: "tokyoplants 編集部"
@@ -40,12 +41,12 @@ amazonProducts:
 
 カイガラムシは植物汁液を吸って弱らせるだけでなく、排泄物（甘露）で表面をベタつかせます。この甘露を基質にしてすす病菌が増えると、葉面が黒く覆われ、光合成効率が低下します。
 
-被害の進行構造は次の通りです。
-
-- 吸汁で生育低下
-- 甘露でベタつき発生
-- すす病で葉面機能低下
-- 樹勢低下でさらに害虫に弱くなる
+<!-- illust name="flow" title="被害が進む流れ" tone="warning" -->
+- 吸汁 | 汁を吸われて生育が落ちる
+- 甘露 | 排泄物で葉や床がベタつく
+- すす病 | 葉が黒く覆われ光合成が落ちる
+- 樹勢低下 | さらに害虫に弱くなる
+<!-- /illust -->
 
 この連鎖を止めるには、虫体除去と洗浄の両方が必要です。
 
@@ -54,6 +55,10 @@ amazonProducts:
 ### 1. 発生株を隔離する
 
 まず隔離して被害拡大を防ぎます。棚管理の場合は同じ列の株も点検対象に含めてください。
+
+<!-- character-note character="shadee" type="tip" -->
+孵化したばかりの幼虫は歩いて動けるから、葉が触れ合うほど詰めて並べた棚だと隣の株へ渡りやすいの。隔離したあとも、元の場所の鉢どうしは葉が重ならない程度に間を空けておいてね。
+<!-- /character-note -->
 
 ### 2. 物理除去を最優先する
 
@@ -71,7 +76,16 @@ amazonProducts:
 
 カイガラムシ退治の定番として紹介されるマシン油乳剤は、確認できた製品の登録が樹木類・果樹などで、花き類・観葉植物の行はありません。食品成分のカダンセーフ（登録第20924号）も、花き類・観葉植物の登録はアブラムシ類・ハダニ類・コナジラミ類などで、カイガラムシ類は含まれません。ベニカXファインスプレーも、カイガラムシ類の登録は樹木類などの行だけです。
 
-カイガラムシエアゾールも、殻や蝋に覆われた成虫には効きにくいため、孵化直後の移動幼虫（クローラー）を狙って使い、成虫は物理除去で落とすのが基本です。
+カイガラムシエアゾールも、殻や蝋に覆われた成虫には効きにくい薬剤です。孵化直後に歩き回る幼虫（クローラー）と成虫で、手段を分けます。
+
+<!-- illust name="branch" title="段階で手段を分ける" question="相手はどの段階の虫？" -->
+- 殻や蝋に覆われた成虫 | 物理除去で落とす | 薬剤は効きにくい | neutral
+- 孵化直後の移動幼虫 | 薬剤で狙う | ラベルの回数の範囲で | good
+<!-- /illust -->
+
+<!-- character-note character="shadee" type="tip" -->
+散布した日は、Green Collectionのお世話記録に「薬剤散布」で残しておくと、次に処理する日やラベルの回数を数え間違えにくいよ。
+<!-- /character-note -->
 
 <div style="margin:1.5rem 0;border:1px solid #fbbf24;border-radius:1rem;overflow:hidden;background:linear-gradient(135deg,#fffbeb,#fff)">
 <a href="https://www.amazon.co.jp/dp/B00PVB5GTI?tag=tokyoplants0f-22" target="_blank" rel="sponsored noopener noreferrer" style="display:flex;align-items:center;gap:1rem;padding:1rem 1.25rem;text-decoration:none;color:inherit">
@@ -110,6 +124,10 @@ amazonProducts:
 ### 失敗4: 弱った株へ強い施肥を行う
 
 害虫被害株に急な施肥をすると逆効果になることがあります。回復初期は環境安定を優先します。
+
+<!-- character-note character="kuro" type="warning" -->
+吸汁で弱った株は、根が肥料を受け止める力も落ちている。肥料は、新しい葉が動き出したのを見てから再開すれば間に合う。
+<!-- /character-note -->
 
 ## まとめ
 
