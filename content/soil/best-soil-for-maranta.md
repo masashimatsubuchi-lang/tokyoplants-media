@@ -3,6 +3,7 @@ image: "https://images.unsplash.com/photo-1596476314324-0b00820fd096?w=1200&q=80
 title: "マランタにおすすめの土｜水はけと保水のバランスで選ぶ配合ガイド"
 description: "マランタ 土 おすすめの選び方を解説。カラテアと同じクズウコン科の細根植物に合う配合レシピ、市販品の選び方、植え替え手順、よくある失敗例まで完全ガイド。"
 date: "2026-09-03"
+updated: "2026-12-10"
 category: "soil"
 tags: ["マランタ", "用土", "配合", "植え替え", "クズウコン科"]
 author: "tokyoplants 編集部"
@@ -85,9 +86,14 @@ amazonProducts:
 tokyoplantsの**I'm original SOIL（tokyoplantsプレミアム培養土）**は、ココチップ・日向石・発酵樹皮など天然素材をブレンドし、通気性を保ちながら適度な保水力も両立させた設計です。マランタのように「乾燥にも過湿にも弱い」植物には、極端な配合の専用土よりバランス型の用土の方が扱いやすい傾向があります。[観葉植物におすすめの土をもっと見る](/soil/repotting-soil-guide)
 
 **避けるべき土：**
-- サボテン・多肉植物専用土（排水性が高すぎる）
-- 赤玉土単体、無機質だけの配合（保水性・微生物環境が不足）
-- 極端に重い粘土質の土（通気性不足で根腐れしやすい）
+
+<!-- illust name="soil-grain" title="マランタに合う土・合わない土" caption="イメージ図です" -->
+- サボテン・多肉用土 | 排水性が高すぎる | coarse
+- 重い粘土質の土 | 通気不足で根腐れ | fine
+- I'm original SOIL | 通気と保水を両立 | mixed | ours
+<!-- /illust -->
+
+このほか、赤玉土単体や無機質だけの配合も、保水性・微生物環境が不足するため向きません。
 
 ---
 
@@ -97,9 +103,12 @@ tokyoplantsの**I'm original SOIL（tokyoplantsプレミアム培養土）**は�
 
 ### 基本配合（室内標準）
 
-```
-赤玉土（小粒）4 ：腐葉土（またはバーク堆肥）3 ：パーライト 2 ：くん炭 1
-```
+<!-- mix title="基本配合（室内標準）　赤玉土4：腐葉土3：パーライト2：くん炭1" -->
+- 赤玉土（小粒） | 4
+- 腐葉土（またはバーク堆肥） | 3
+- パーライト | 2
+- くん炭 | 1
+<!-- /mix -->
 
 - 赤玉土は保水と通気のベースとして全体の4割程度
 - 腐葉土・バーク堆肥は保水性と微生物環境を確保する役割
@@ -107,56 +116,34 @@ tokyoplantsの**I'm original SOIL（tokyoplantsプレミアム培養土）**は�
 
 ### 乾燥しやすい環境（エアコン・暖房使用時）
 
-```
-赤玉土（小粒）3 ：腐葉土（またはバーク堆肥）4 ：パーライト 2 ：くん炭 1
-```
+<!-- mix title="保水性を強める配合　赤玉土3：腐葉土4：パーライト2：くん炭1" -->
+- 赤玉土（小粒） | 3
+- 腐葉土（またはバーク堆肥） | 4
+- パーライト | 2
+- くん炭 | 1
+<!-- /mix -->
 
 暖房が効いた部屋やエアコンの風が当たりやすい場所では、腐葉土の割合を増やして保水性を高め、葉先の茶色い枯れ込みを防ぎます。
 
 ### 過湿になりやすい環境（梅雨・風通しが悪い部屋）
 
-```
-赤玉土（小粒）4 ：腐葉土（またはバーク堆肥）2 ：パーライト 3 ：くん炭 1
-```
+<!-- mix title="排水性を強める配合　赤玉土4：腐葉土2：パーライト3：くん炭1" -->
+- 赤玉土（小粒） | 4
+- 腐葉土（またはバーク堆肥） | 2
+- パーライト | 3
+- くん炭 | 1
+<!-- /mix -->
 
 風通しの悪い環境ではパーライトの割合を増やし、通気性・排水性を優先して根腐れを予防します。
-
-<div style="margin:1.5rem 0;border:1px solid #d6d3d1;border-radius:1rem;padding:1rem 1.25rem;background:#fafaf9">
-<p style="margin:0 0 0.75rem;font-weight:700;color:#44403c;font-size:14px">配合比率を見る</p>
-<div style="margin-bottom:0.75rem">
-<p style="margin:0 0 4px;font-size:12px;color:#57534e">基本配合（室内標準）　赤玉土4：腐葉土（バーク堆肥）3：パーライト2：くん炭1</p>
-<div style="display:flex;height:20px;border-radius:0.375rem;overflow:hidden">
-<div style="flex:4;background:#b45309"></div>
-<div style="flex:3;background:#57534e"></div>
-<div style="flex:2;background:#cbd5e1"></div>
-<div style="flex:1;background:#292524"></div>
-</div>
-</div>
-<div style="margin-bottom:0.75rem">
-<p style="margin:0 0 4px;font-size:12px;color:#57534e">乾燥しやすい環境（保水性強化配合）　赤玉土3：腐葉土（バーク堆肥）4：パーライト2：くん炭1</p>
-<div style="display:flex;height:20px;border-radius:0.375rem;overflow:hidden">
-<div style="flex:3;background:#b45309"></div>
-<div style="flex:4;background:#57534e"></div>
-<div style="flex:2;background:#cbd5e1"></div>
-<div style="flex:1;background:#292524"></div>
-</div>
-</div>
-<div>
-<p style="margin:0 0 4px;font-size:12px;color:#57534e">過湿になりやすい環境（排水性強化配合）　赤玉土4：腐葉土（バーク堆肥）2：パーライト3：くん炭1</p>
-<div style="display:flex;height:20px;border-radius:0.375rem;overflow:hidden">
-<div style="flex:4;background:#b45309"></div>
-<div style="flex:2;background:#57534e"></div>
-<div style="flex:3;background:#cbd5e1"></div>
-<div style="flex:1;background:#292524"></div>
-</div>
-</div>
-<p style="margin:0.75rem 0 0;font-size:11px;color:#57534e"><span style="color:#b45309">■</span>赤玉土　<span style="color:#57534e">■</span>腐葉土（バーク堆肥）　<span style="color:#cbd5e1">■</span>パーライト　<span style="color:#292524">■</span>くん炭</p>
-</div>
 
 <div style="margin:1.5rem 0;border-left:4px solid #78716c;border-radius:0.5rem;padding:0.9rem 1.1rem;background:#fafaf9">
 <p style="margin:0;font-weight:700;color:#44403c;font-size:13px">編集部より</p>
 <p style="margin:6px 0 0;font-size:14px;color:#57534e;line-height:1.8">マランタは「乾燥にも過湿にも弱い」という扱いにくさがある一方、比率の調整幅は腐葉土を中心に、赤玉土やパーライトとの間で1割前後動かす程度で十分です。厳密さより、置き場所の湿度に合わせた方向感を大切にしてください。</p>
 </div>
+
+<!-- character-note character="kuro" type="tip" -->
+配合を切り替えるのは植え替えのときだけでいい。季節ごとの乾き方の違いは、土を替えるより水やりの間隔で合わせるほうが、細い根に負担がかからない。
+<!-- /character-note -->
 
 基本配合（赤玉土4：腐葉土3：パーライト2：くん炭1）の素材のうち、赤玉土・腐葉土・パーライトの例です。
 
@@ -171,18 +158,29 @@ tokyoplantsの**I'm original SOIL（tokyoplantsプレミアム培養土）**は�
 
 ### 植え替えの適期
 
-- **ベスト：** 5〜6月（成長期の前半）
-- **OK：** 4月、7〜8月
-- **NG：** 11〜3月（休眠期。根の回復が遅い）
+<!-- calendar title="マランタの植え替え適期" legend="◎ベスト（成長期の前半）　○可　×休眠期で根の回復が遅い" -->
+| 作業 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 植え替え | × | × | × | ○ | ◎ | ◎ | ○ | ○ | - | - | × | × |
+<!-- /calendar -->
 
 ### 手順の要点
 
 1. **前日にしっかり水やりしておく** — マランタの根は乾燥に弱いため、土を乾かしてから作業するのではなく、水分を含んだ状態で行う
 2. **鉢から優しく抜く** — 細い根が多いため無理に引っ張らない
 3. **古い土を1/3程度落とす** — ほぐしすぎず、根への負担を最小限に
-4. **黒く変色した根を整理する** — 健康な根は白〜薄茶色
+4. **黒く変色した根を整理する** — 見分け方は下の図
 5. **一回り大きい鉢に植える** — 深い鉢より幅広く浅めの鉢が向く
 6. **たっぷり水やり後、高湿度を保って養生** — 植え替え後1〜2週間は直射日光を避け、葉水で湿度を補う
+
+<!-- illust name="roots" title="植え替え時の根の見分け" -->
+- 白〜薄茶色の根 | 健康な根。残す | healthy
+- 黒く変色した根 | 整理して取り除く | rotten
+<!-- /illust -->
+
+<!-- character-note character="kuro" type="warning" -->
+植え替え直後の根は傷んでいて、肥料をうまく吸えない。肥料の再開は約1ヶ月後、新しい葉が動き出してからで十分だ。
+<!-- /character-note -->
 
 ---
 
@@ -190,7 +188,12 @@ tokyoplantsの**I'm original SOIL（tokyoplantsプレミアム培養土）**は�
 
 ### 失敗1：排水性重視の土（サボテン用など）を使う
 
-「観葉植物には排水性が大事」という情報だけを鵜呑みにすると、マランタでは土が乾きすぎて葉先が茶色くなったり、葉が閉じたまま開かなくなったりします。
+「観葉植物には排水性が大事」という情報だけを鵜呑みにすると、マランタでは土が乾きすぎて、次のような症状が出ます。
+
+<!-- illust name="leaf-check" title="土が乾きすぎたときのサイン" -->
+- 日中も葉が閉じたまま | 土の乾燥が早すぎる | curl
+- 葉先が茶色い | 土が乾きすぎている | brown-tip
+<!-- /illust -->
 
 ### 失敗2：無機質だけの配合にする
 
@@ -199,6 +202,10 @@ tokyoplantsの**I'm original SOIL（tokyoplantsプレミアム培養土）**は�
 ### 失敗3：土が完全に乾いてから水やりする
 
 サンスベリアのような乾燥に強い植物の感覚で水やりすると、マランタには乾燥しすぎです。土の表面が乾いたタイミングで早めに水を与えるのが基本です。
+
+<!-- character-note character="shadee" type="tip" -->
+表面が乾くまでの日数は、季節や暖房の有無でけっこう変わるよ。Green Collectionで水やりを記録しておくと、今の時期にどのくらいで乾くのかがつかみやすいね。
+<!-- /character-note -->
 
 ### 失敗4：植え替え直前に土を乾燥させる
 
