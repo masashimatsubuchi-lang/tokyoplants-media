@@ -3,6 +3,7 @@ image: "https://images.unsplash.com/photo-1527217621011-81d7d95f5df4?w=1200&q=80
 title: "ディフェンバキアの土おすすめ｜過湿に弱い根を守る配合"
 description: "ディフェンバキアの土おすすめの選び方・配合レシピを解説。過湿による根腐れ・茎腐れに弱いサトイモ科の特性に合った用土の条件、市販品、DIY配合比、植え替え時の毒性への注意点まで紹介します。"
 date: "2026-09-05"
+updated: "2026-12-08"
 category: "soil"
 tags: ["ディフェンバキア", "用土", "植え替え", "おすすめ", "根腐れ", "毒性注意"]
 author: "tokyoplants 編集部"
@@ -65,7 +66,15 @@ amazonProducts:
 
 ### 茎が多肉質で腐敗が進みやすい
 
-ディフェンバキアの茎は肉厚な多肉質で、成長すると下葉が落ちて幹立ちのような樹形になります。多肉質の組織は水分を蓄えやすい反面、一度腐敗が始まると進行が早いため、早期発見と土の見直しが重要です。
+ディフェンバキアの茎は肉厚な多肉質で、成長すると下葉が落ちて幹立ちのような樹形になります。
+
+<!-- illust name="flow" title="過湿から茎腐れへ" tone="warning" -->
+- 排水の悪い土 | 水やりに気をつけても鉢の中が過湿のまま
+- 茎の基部から腐敗 | 多肉質の組織は水分を蓄えやすい
+- 進行が早い | 一度始まると早く広がる
+<!-- /illust -->
+
+早期発見と土の見直しが重要です。
 
 ### 根腐れ・茎腐れのサイン
 
@@ -101,9 +110,12 @@ amazonProducts:
 
 ### 基本配合（標準サイズの鉢）
 
-```
-赤玉土（小粒）4 ：ココチップ 3 ：パーライト 2 ：バーク堆肥 1
-```
+<!-- mix title="基本配合（標準サイズの鉢）　赤玉土4：ココチップ3：パーライト2：バーク堆肥1" -->
+- 赤玉土（小粒） | 4
+- ココチップ | 3
+- パーライト | 2
+- バーク堆肥 | 1
+<!-- /mix -->
 
 **ポイント：**
 - 赤玉土をベースに、ココチップとパーライトで通気性・排水性を高める
@@ -113,34 +125,18 @@ amazonProducts:
 
 ### 大型株向け：さらに排水性を高めた配合
 
-```
-赤玉土（中粒）3 ：ココチップ（粗目）3 ：軽石（中粒）3 ：バーク堆肥 1
-```
+<!-- mix title="大型株向け（排水性強化）　赤玉土3：ココチップ3：軽石3：バーク堆肥1" -->
+- 赤玉土（中粒） | 3
+- ココチップ（粗目） | 3
+- 軽石（中粒） | 3
+- バーク堆肥 | 1
+<!-- /mix -->
 
 鉢が大きくなるほど土の量が増えて乾きにくくなるため、粗い素材の割合を増やして排水性を高めます。
 
-<div style="margin:1.5rem 0;border:1px solid #d6d3d1;border-radius:1rem;padding:1rem 1.25rem;background:#fafaf9">
-<p style="margin:0 0 0.75rem;font-weight:700;color:#44403c;font-size:14px">配合比率を見る</p>
-<div style="margin-bottom:0.75rem">
-<p style="margin:0 0 4px;font-size:12px;color:#57534e">基本配合（標準サイズの鉢）　赤玉土4：ココチップ3：パーライト2：バーク堆肥1</p>
-<div style="display:flex;height:20px;border-radius:0.375rem;overflow:hidden">
-<div style="flex:4;background:#b45309"></div>
-<div style="flex:3;background:#ca8a04"></div>
-<div style="flex:2;background:#cbd5e1"></div>
-<div style="flex:1;background:#78716c"></div>
-</div>
-</div>
-<div>
-<p style="margin:0 0 4px;font-size:12px;color:#57534e">大型株向け（排水性強化配合）　赤玉土3：ココチップ3：軽石3：バーク堆肥1</p>
-<div style="display:flex;height:20px;border-radius:0.375rem;overflow:hidden">
-<div style="flex:3;background:#b45309"></div>
-<div style="flex:3;background:#ca8a04"></div>
-<div style="flex:3;background:#d6d3d1"></div>
-<div style="flex:1;background:#78716c"></div>
-</div>
-</div>
-<p style="margin:0.75rem 0 0;font-size:11px;color:#57534e"><span style="color:#b45309">■</span>赤玉土　<span style="color:#ca8a04">■</span>ココチップ　<span style="color:#cbd5e1">■</span>パーライト　<span style="color:#d6d3d1">■</span>軽石　<span style="color:#78716c">■</span>バーク堆肥</p>
-</div>
+<!-- character-note character="kuro" type="point" -->
+逆に言えば、小さな鉢に大型株向けの配合を使うと乾きすぎることがある。配合は株の大きさではなく、鉢の大きさに合わせて選ぶといい。
+<!-- /character-note -->
 
 ### 配合素材の役割まとめ
 
@@ -168,6 +164,10 @@ amazonProducts:
 
 <mark>ディフェンバキア属の全草にはシュウ酸カルシウムの針状結晶（ラフィード）が含まれており、樹液が皮膚に付着するとかゆみや炎症を起こすことがあります。植え替え・剪定の作業前に必ず手袋を着用してください。</mark>ペットや小さな子供がいる家庭での安全な付き合い方は[こちらの記事](/guide/cats-and-houseplants-safety)も参考にしてください。
 
+<!-- character-note character="kuro" type="warning" -->
+手袋を外したあとも油断しないこと。切り口に触れた手で目や口のまわりを触らないよう、作業が終わるまで顔には手をやらない。
+<!-- /character-note -->
+
 **2. 水やりを控えて土を乾かす**
 
 植え替えの2〜3日前から水やりを止めておきます。
@@ -178,15 +178,30 @@ amazonProducts:
 
 **4. 根・茎の確認**
 
-黒く変色した根、柔らかくなった茎の基部はハサミで切除します。切除後は道具を消毒し、作業後は手をよく洗ってください。
+<!-- illust name="roots" title="切除する部分" -->
+- 黒く変色した根 | ハサミで切除する | cut
+- 柔らかくなった茎の基部 | 切除する | base-rot
+<!-- /illust -->
+
+切除後は道具を消毒し、作業後は手をよく洗ってください。
 
 **5. 一回り大きな鉢に植える**
 
 鉢底ネット→鉢底石→新しい配合土の順に入れ、株を据えます。
 
+<!-- illust name="pot-section" title="植え付けの層" -->
+- 新しい配合土 | 最後に入れて株を据える | soil | 4
+- 鉢底石 | 2番目に入れる | stone | 1
+- 鉢底ネット | 最初に敷く | net | 0.15
+<!-- /illust -->
+
 **6. 水やりとその後の管理**
 
 たっぷり水を与え、植え替え後1〜2週間は直射日光を避けた明るい日陰で養生させます。
+
+<!-- character-note character="shadee" type="tip" -->
+植え替え直後の根はまだ水を吸う力が戻っていないの。最初のたっぷりの後は、土の表面が乾いたのを確かめてから次をあげてね。
+<!-- /character-note -->
 
 基本配合に使う赤玉土（小粒）とパーライト、樹液から手を守る使いきり手袋の例です。
 
