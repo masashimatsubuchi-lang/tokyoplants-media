@@ -1168,7 +1168,10 @@
 
   // PICK UP の並び。新作の SISHICRAFT を先頭に（2026-11-04 オーナー依頼）、明るいカードと暗いカードが交互になるように並べる
   // 2026-11-27 新作の Sen を先頭に（明るい・暗いが交互になるように）
-  var PICK_ORDER = ['sen', 'soil', 'sishi', 'select', 'socks', 'towel'];
+  // 2026-12-12 売上とクリックで並べ替え（オーナー依頼）。11/12〜12/11 の売上はタオル系が約13.8万円で最大、PICK UP のクリックは
+  // SISHICRAFT 31（3番目に置いて最多）・タオル 17（最後に置いて）。Sen は先頭で18クリックだが購入0、土は2番目で5クリック（冬は売れにくい）。
+  // 暗いカード（select・soil）は3番目と6番目
+  var PICK_ORDER = ['towel', 'sishi', 'select', 'sen', 'socks', 'soil'];
   function pickOrder() {
     var list = document.querySelector('.tp-pick');
     if (!list) return;
