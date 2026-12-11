@@ -924,6 +924,47 @@
   // Daily Botanical Socks（2026-11-03 新商品）: 見出しの2段目・ポイント・サイズ表・仕様表
   // 事実の出典はオーナーの商品説明と写真。素材の混率は未確認なので書かない
   var SOCKS = { '164953353': 1 };
+  function socksSizeSvg() {
+    var x = function (cm) { return 10 + (cm - 21.3) * 48; };
+    var t = '';
+    for (var c = 22; c <= 28; c++) t += '<line x1="' + x(c) + '" y1="112" x2="' + x(c) + '" y2="118" stroke="#9a9a9a"/><text x="' + x(c) + '" y="134" text-anchor="middle" font-size="13" fill="#555">' + c + '</text>';
+    return '<svg viewBox="0 0 360 150" role="img" aria-label="足のサイズの目安。S/Mは22〜25cm、M/Lは25〜28cm">' +
+      '<rect x="' + x(22) + '" y="22" width="' + (x(25) - x(22)) + '" height="34" rx="8" fill="#8fb59f"/>' +
+      '<text x="' + (x(22) + x(25)) / 2 + '" y="44" text-anchor="middle" font-size="15" font-weight="700" fill="#14382b">S/M　22〜25cm</text>' +
+      '<rect x="' + x(25) + '" y="64" width="' + (x(28) - x(25)) + '" height="34" rx="8" fill="#22614c"/>' +
+      '<text x="' + (x(25) + x(28)) / 2 + '" y="86" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">M/L　25〜28cm</text>' +
+      '<line x1="' + x(21.6) + '" y1="112" x2="' + x(28.4) + '" y2="112" stroke="#9a9a9a"/>' + t +
+      '<text x="180" y="148" text-anchor="middle" font-size="12" fill="#777">足のサイズ（cm）</text></svg>';
+  }
+  function socksInsights(detail) {
+    if (detail.querySelector('.tp-ins')) return;
+    var traits = detail.querySelector('.tp-pdp-traits');
+    var intro = traits && traits.firstElementChild;
+    if (!intro || intro.tagName !== 'DIV') return;
+    richCss();
+    var box = document.createElement('div');
+    box.className = 'tp-ins';
+    box.innerHTML = '<section><h2>3つのポイント</h2>' + ptsHtml([
+        ['2f6b88e70c13cc4bb89ed252d02c9d9d.jpg', 'モンステラの葉を編み込んだ靴下のアップ', 'モンステラの葉を編み込み', '深いグリーンの地に、ハート形のモンステラの葉。デニムの裾からのぞかせても。'],
+        ['15c3fe2554ed414e0724f89ca75a7db6.png', '靴下の後ろ姿', '両足で「MONSTERA MONDAY」', '後ろ姿の左に「MONSTERA」、右に「MONDAY」。両足がそろうと言葉になります。'],
+        ['be144c267fc0aeeeef1dc0cba99c31bc.jpg', '紙製パッケージに入った靴下', '紙のパッケージ入り', 'オリジナルデザインの紙製パッケージでお届け。植物好きの方への贈り物にも。']
+      ]) + '</section>' +
+      '<section><h2>サイズ</h2><div class="tp-fig">' + socksSizeSvg() + '</div>' +
+      '<table class="tp-ins-table"><tbody>' +
+        '<tr><th>サイズ</th><td>S/M 22〜25cm／M/L 25〜28cm（ユニセックス。「種類」からお選びください）</td></tr>' +
+        '<tr><th>素材</th><td>コーマコットン（短い繊維を取り除いた、毛羽の少ないなめらかな綿）</td></tr>' +
+        '<tr><th>パッケージ</th><td>オリジナルデザインの紙製パッケージ</td></tr>' +
+        '<tr><th>配送</th><td>ゆうパケット（ポスト投函）・全国一律500円・追跡あり</td></tr>' +
+      '</tbody></table></section>';
+    traits.insertBefore(box, intro.nextSibling);
+    // テーマの「サイズ」「素材」の節は上の表と重なるので外す（見出しと、その後ろの段落）
+    Array.prototype.slice.call(traits.querySelectorAll(':scope > h2')).forEach(function (h) {
+      if (!/^(サイズ|素材)$/.test(h.textContent.trim())) return;
+      var n = h.nextElementSibling;
+      if (n && n.tagName === 'DIV') n.remove();
+      h.remove();
+    });
+  }
   function socksPage() {
     var id = (path.match(/^\/items\/(\d+)/) || [])[1];
     var detail = document.querySelector('.item-detail-inner');
@@ -933,7 +974,9 @@
     var h1 = detail.querySelector('h1');
     var sub = (document.title.split(/[｜|]/)[1] || '').trim();
     if (h1 && sub) h1.innerHTML = esc(h1.textContent.trim()) + '<span class="tp-tw-sub">' + esc(sub) + '</span>';
-    // 説明のブロック（ポイント・サイズ・仕様）は出さない。世界観を優先し、説明文をそのまま読んでもらう（2026-11-25 オーナー判断）
+    // 2026-12-12 オーナー依頼で、写真つきの3つのポイント・サイズの図・仕様を出す（11-25 の「説明ブロックなし」から変更）。
+    // 書き出しの段落の後ろに置き、内容が重なるテーマの「サイズ」「素材」の節は外す。写真は商品画像の 3・1・2 枚目（0始まり）
+    socksInsights(detail);
     // ギフトの案内だけはタオルと同じものを出す（ゆうパケットの包み方、2026-12-03 オーナー）
     var buy = detail.querySelector('.purchaseButton__btn--addToCart');
     if (buy) {
