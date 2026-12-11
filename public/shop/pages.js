@@ -1799,28 +1799,9 @@
     mist: '<path d="M4 8c2.5-2 5.5-2 8 0s5.5 2 8 0M4 13c2.5-2 5.5-2 8 0s5.5 2 8 0M4 18c2.5-2 5.5-2 8 0s5.5 2 8 0"/>',
     leaf: '<path d="M5 19C5 10 10 5 20 4c-1 10-6 15-15 15Z"/><path d="M5 19 13 11"/>'
   };
-  // 植物のページ: 説明文の「品種の特徴・育て方・きれいに育てるコツ」を写真と図解で見せる（2026-12-11 オーナー指示）
+  // 植物のページ: 説明文の「基本情報・品種の特徴」を先に、続けて「育て方」を図解で見せる（2026-12-12 オーナー指示）
   // 育て方に【置き場所と光】などの小見出しがある新しい形の説明文だけが対象。図の数字は説明文から読み取るので、値を変えるときは説明文を直す。
   // 全文は折りたたみに残る。図解を出したページでは plantCarePage（属ごとの目安）は出さない
-  var GUIDE_LABEL = [
-    [/ラテン語|ギリシャ語|種小名|属名の|頭文字/, '名前のこと'],
-    [/自生|原産|島西部|属は1,000/, 'ふるさと'],
-    [/一株ずつ/, '一株ごとの個性'],
-    [/仲間です/, 'なかまの植物'],
-    [/育つにつれ|新しい葉は|葉ごとに(変|緑)|次にどんな/, '葉の変化']
-  ];
-  var GUIDE_TIP = [
-    [/シュウ酸|ペット/, '<circle cx="7" cy="10" r="2"/><circle cx="12" cy="7" r="2"/><circle cx="17" cy="10" r="2"/><path d="M12 12c-3 0-5.5 3-5.5 5.3 0 1.8 1.6 2.2 3 1.8 1.7-.5 3.3-.5 5 0 1.4.4 3 0 3-1.8C17.5 15 15 12 12 12Z"/>', '口に入れない場所へ'],
-    [/支柱/, '<path d="M12 2v20M8 22h8"/><path d="M12 8c3 0 5-1.5 6-4-3-.5-5.5.5-6 4ZM12 15c-3 0-5-1.5-6-4 3-.5 5.5.5 6 4Z"/>', '支柱で大きな葉に'],
-    [/太い根/, '<path d="M12 2v7M12 9c0 5-5 5-6 12M12 9c0 5 5 5 6 12M12 9v13"/>', '太い根は切らない'],
-    [/ほこり/, '<path d="M5 19C5 10 10 5 20 4c-1 10-6 15-15 15Z"/><path d="M14 15l2 2M17 12l3 3M11 18l1 3"/>', '葉をやさしく拭く'],
-    [/クリーム色/, '<path d="M5 19C5 10 10 5 20 4c-1 10-6 15-15 15Z"/><path d="M5 19 20 4M10 8v6M14 6v5"/>', '緑の多い葉も残す'],
-    [/新芽を包んで/, '<path d="M12 22V10M12 14c-4 0-6-3-5-9 4 1 6 4 5 9ZM12 12c3 0 5-2 5-6-3 0-5 2-5 6Z"/>', '茶色い鞘は自然なもの'],
-    [/新しい葉は|新芽は/, '<path d="M12 22V11M12 13c-4 0-7-2-7-7 5 0 7 3 7 7ZM12 11c0-4 2-7 7-7 0 5-3 7-7 7Z"/>', '新しい葉は触らない'],
-    [/切れ込み/, '<path d="M12 21C5 18 3 11 6 4c8 0 14 4 13 12l-5-1 3 4c-1.5 1.5-3 2-5 2Z"/><path d="M6 4c3 5 5 10 6 17"/>', '切れ込みは育ってから'],
-    [/窓辺/, '<rect x="4" y="3" width="16" height="18" rx="1"/><path d="M12 3v18M4 12h16"/>', '冬の窓辺に注意'],
-    [/動かさず/, '<path d="M12 22s7-7 7-12a7 7 0 1 0-14 0c0 5 7 12 7 12Z"/><circle cx="12" cy="10" r="2.5"/>', '置き場所を決める']
-  ];
   var GUIDE_PLANT = '<path d="M0 0c-2-18-16-26-30-24 2 14 12 24 30 24ZM0 0c2-20 16-30 31-27-2 15-13 26-31 27ZM0 0c-9-14-7-32 1-42 9 10 9 29-1 42Z" fill="#5b9a6f"/><path d="M0 0C-8-9-16-16-25-21M0 0c9-9 17-17 26-23M0 0v-34" fill="none" stroke="#3b7850" stroke-width="1.5"/><path d="M-17 0h34l-5 30h-24Z" fill="#c9795a"/><path d="M-19-3h38v8h-38Z" fill="#d98e6e"/>';
   function guideFirst(t) { return (String(t || '').split('\n')[0].match(/^[^。]*。/) || [t || ''])[0]; }
   function guidePlace(t) {
@@ -1915,13 +1896,7 @@
       '.tp-guide .fg{margin-top:12px}.tp-guide .fg svg{display:block;width:100%;max-width:440px;height:auto;margin:0 auto;font-family:var(--tp-font)}' +
       '.tp-guide .nt{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}' +
       '.tp-guide .nt i{font:700 12px/1.4 var(--tp-font);font-style:normal;padding:5px 11px;border-radius:999px;background:#e9f3ec;color:#1f5a46}.tp-guide .nt i.ng{background:#fbeeea;color:#a03c29}' +
-      '.tp-gf li{display:grid;grid-template-columns:112px 1fr;gap:14px;align-items:center;background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 1px 6px rgba(0,0,0,.05)}' +
-      '.tp-gf img{display:block;width:100%;height:100%;min-height:132px;object-fit:cover}.tp-gf li:nth-child(even){grid-template-columns:1fr 112px}.tp-gf li:nth-child(even) img{order:2}' +
-      '.tp-gf p{padding:14px 14px 14px 0;font:400 13.5px/1.75 var(--tp-font)}.tp-gf li:nth-child(even) p{padding:14px 0 14px 16px}' +
-      '.tp-gf b{display:block;font:700 14.5px/1.4 var(--tp-font);color:var(--tp-green,#22614c);margin-bottom:4px}' +
-      '.tp-gt li{display:grid;grid-template-columns:48px 1fr;gap:12px;align-items:start;background:#fff;border-radius:16px;padding:14px;box-shadow:0 1px 6px rgba(0,0,0,.05)}' +
-      '.tp-gt svg{width:48px;height:48px;padding:11px;box-sizing:border-box;border-radius:50%;background:#e9f3ec;fill:none;stroke:var(--tp-green,#22614c);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}' +
-      '.tp-gt b{display:block;font:700 14.5px/1.4 var(--tp-font)}.tp-gt span{display:block;margin-top:3px;font:400 13px/1.7 var(--tp-font);color:#4a4a4f}';
+      '.tp-gf{display:grid;gap:10px}.tp-gf p{font:400 15px/1.85 var(--tp-font)}';
     document.head.appendChild(css);
     var take = function (re) { // 見出し（h2）と本文をページから外して本文を返す
       var h = Array.prototype.filter.call(traits.querySelectorAll('h2'), function (n) { return n.parentNode === traits && re.test(n.textContent); })[0];
@@ -1930,23 +1905,15 @@
       traits.removeChild(b); traits.removeChild(h);
       return t;
     };
-    var feat = take(/^品種の特徴/), tips = take(/^きれいに育てるコツ/);
-    var seen = {}, photos = [];
-    Array.prototype.forEach.call(document.querySelectorAll('.swiper-slide img'), function (i) { var u = (i.currentSrc || i.src || '').split('?')[0]; if (/baseec/.test(u) && !seen[u]) { seen[u] = 1; photos.push(u); } });
-    var html = '', used = {};
-    if (feat) html += '<section class="tp-guide"><h2>この植物の魅力</h2><ul class="tp-gf">' + feat.split('\n').filter(Boolean).map(function (t, k) {
-      var lab = (GUIDE_LABEL.filter(function (g) { return g[0].test(t) && !used[g[1]]; })[0] || [0, k ? '楽しみ方' : '見どころ'])[1];
-      if (k === 0) lab = '見どころ';
-      used[lab] = 1;
-      var u = photos.length ? photos[(k + 1) % photos.length] : '';
-      return '<li>' + (u ? '<img src="' + u + '?imformat=generic&amp;q=85&amp;im=Resize,width=480" alt="" loading="lazy">' : '') + '<p><b>' + lab + '</b>' + esc(t) + '</p></li>';
-    }).join('') + '</ul></section>';
+    var feat = take(/^品種の特徴/); take(/^きれいに育てるコツ/); // 「コツ」は出さない（2026-12-12 オーナー指示）
+    var basic = take(/^基本情報/), html = '';
+    // お客様がいちばん知りたい「この植物の詳細」を先に、育て方は後に。写真カードは説明と写真が合わないため使わない（2026-12-12 オーナー指示）
+    if (basic) html += '<section class="tp-guide"><h2>基本情報</h2><table class="tp-ins-table"><tbody>' + basic.split('\n').map(function (l) {
+      var m = l.match(/^([^：]+)：(.+)$/);
+      return m ? '<tr><th>' + esc(m[1]) + '</th><td>' + esc(m[2].replace('｜', ' ／ ')) + '</td></tr>' : '';
+    }).join('') + '</tbody></table></section>';
+    if (feat) html += '<section class="tp-guide"><h2>品種の特徴</h2><div class="tp-gf">' + feat.split('\n').filter(Boolean).map(function (t) { return '<p>' + esc(t) + '</p>'; }).join('') + '</div></section>';
     html += '<section class="tp-guide"><h2>図でわかる育て方</h2><ul class="tp-gd">' + guidePlace(o['置き場所と光']) + (o['水やり'] ? guideWater(o['水やり']) : '') + (o['温度'] ? guideTemp(o['温度']) : '') + (o['湿度'] ? guideHum(o['湿度']) : '') + guideCal(o) + '</ul></section><div data-tp-soilslot="' + (/水苔で植え/.test(care) ? 'moss' : '') + '" hidden></div>';
-    if (tips) html += '<section class="tp-guide"><h2>きれいに育てるコツ</h2><ul class="tp-gt">' + tips.split('\n').filter(Boolean).map(function (t) {
-      t = t.replace(/^・/, '');
-      var g = GUIDE_TIP.filter(function (x) { return x[0].test(t); })[0];
-      return '<li><svg viewBox="0 0 24 24" aria-hidden="true">' + (g ? g[1] : CARE_ICON.leaf) + '</svg><p>' + (g ? '<b>' + g[2] + '</b>' : '') + '<span>' + esc(t) + '</span></p></li>';
-    }).join('') + '</ul></section>';
     var box = document.createElement('div');
     box.className = 'tp-ins';
     box.innerHTML = html;
@@ -1954,17 +1921,7 @@
     var intro = traits.firstElementChild;
     traits.insertBefore(box, intro ? intro.nextSibling : null);
     fold.querySelector('summary').textContent = '育て方を文章でくわしく読む';
-    // 基本情報は表に、お届け・ご相談は折りたたみに
-    var basic = take(/^基本情報/);
-    if (basic) {
-      var sec = document.createElement('section');
-      sec.className = 'tp-guide';
-      sec.innerHTML = '<h2>基本情報</h2><table class="tp-ins-table"><tbody>' + basic.split('\n').map(function (l) {
-        var m = l.match(/^([^：]+)：(.+)$/);
-        return m ? '<tr><th>' + esc(m[1]) + '</th><td>' + esc(m[2].replace('｜', ' ／ ')) + '</td></tr>' : '';
-      }).join('') + '</tbody></table>';
-      box.appendChild(sec);
-    }
+    // お届け・ご相談は折りたたみに
     ['お届けについて', '購入後のご相談'].forEach(function (name) {
       var t = take(new RegExp('^' + name));
       if (!t) return;
@@ -2003,7 +1960,7 @@
     var acc = detail.querySelector('.tp-acc');
     var traits = detail.querySelector('.tp-pdp-traits');
     var intro = traits && traits.firstElementChild;
-    if (intro && intro.tagName === 'DIV') traits.insertBefore(box, intro.nextSibling);
+    if (intro && intro.tagName === 'DIV') traits.appendChild(box); // 植物の詳細を先に見せる（2026-12-12 オーナー指示）
     else if (acc) acc.parentNode.insertBefore(box, acc);
     else if (traits) traits.parentNode.insertBefore(box, traits.nextSibling);
     box.dataset.tpCareBox = '1';
@@ -2066,7 +2023,7 @@
     var traits = detail.querySelector('.tp-pdp-traits');
     var intro = traits && traits.firstElementChild;
     if (care) care.parentNode.insertBefore(box, care.nextSibling);
-    else if (intro && intro.tagName === 'DIV') traits.insertBefore(box, intro.nextSibling);
+    else if (intro && intro.tagName === 'DIV') traits.appendChild(box); // 植物の詳細を先に見せる（2026-12-12 オーナー指示）
     else if (acc) acc.parentNode.insertBefore(box, acc);
     else if (traits) traits.parentNode.insertBefore(box, traits.nextSibling);
   }
