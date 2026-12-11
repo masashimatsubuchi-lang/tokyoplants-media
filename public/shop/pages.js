@@ -2022,7 +2022,11 @@
     var acc = detail.querySelector('.tp-acc');
     var traits = detail.querySelector('.tp-pdp-traits');
     var intro = traits && traits.firstElementChild;
-    if (care) care.parentNode.insertBefore(box, care.nextSibling);
+    // 「品種の特徴」のすぐ後ろ（2026-12-12 オーナー指示）
+    var featH = traits && Array.prototype.filter.call(traits.querySelectorAll('h2'), function (h) { return /^品種の特徴/.test(h.textContent.trim()); })[0];
+    var featEnd = featH && (featH.parentNode.classList.contains('tp-guide') ? featH.parentNode : featH.nextElementSibling);
+    if (featEnd) featEnd.parentNode.insertBefore(box, featEnd.nextSibling);
+    else if (care) care.parentNode.insertBefore(box, care.nextSibling);
     else if (intro && intro.tagName === 'DIV') traits.appendChild(box); // 植物の詳細を先に見せる（2026-12-12 オーナー指示）
     else if (acc) acc.parentNode.insertBefore(box, acc);
     else if (traits) traits.parentNode.insertBefore(box, traits.nextSibling);
