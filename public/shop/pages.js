@@ -1172,6 +1172,18 @@
   // SISHICRAFT 31（3番目に置いて最多）・タオル 17（最後に置いて）。Sen は先頭で18クリックだが購入0、土は2番目で5クリック（冬は売れにくい）。
   // 暗いカード（select・soil）は3番目と6番目
   var PICK_ORDER = ['towel', 'sishi', 'select', 'sen', 'socks', 'soil'];
+  // STORE のアイコン列の並び（2026-12-12 売上とクリックで並べ替え。オーナー依頼）。11/12〜12/11 のクリックは Plants 118・タオル 53・
+  // ラグ 41・靴下 26・SISHICRAFT 23・MOCHI 13・Gift Set 12・HYDRO 11・Sen 11・SOIL 8。売上はタオル・植物・SISHICRAFT の順。
+  // スマホは横スクロールで最初の4つほどしか見えないので、売れる商品と12月のギフトを前に。ここに無いアイコンは後ろに残る
+  var ICON_ORDER = ['/categories/6382090', '/items/135803882', '/categories/7318231', '/categories/7913662', '/items/164953353', '/items/139806348', '/categories/7903585', '/categories/7903586', '/items/99620939', '/items/142692278'];
+  function iconOrder() {
+    var coll = document.querySelector('.tp-coll');
+    if (!coll) return;
+    ICON_ORDER.slice().reverse().forEach(function (p) {
+      var a = coll.querySelector(':scope > [data-tp-path="' + p + '"]');
+      if (a) coll.insertBefore(a, coll.firstChild);
+    });
+  }
   function pickOrder() {
     var list = document.querySelector('.tp-pick');
     if (!list) return;
@@ -2380,7 +2392,7 @@
 
   function run() {
     menuPots();
-    if (path === '/') { pickSocks(); pickSishi(); pickSen(); collSen(); collGift(); pickOrder(); topClickTracking(); }
+    if (path === '/') { pickSocks(); pickSishi(); pickSen(); collSen(); collGift(); iconOrder(); pickOrder(); topClickTracking(); }
     var style = document.createElement('style');
     style.id = 'tp-pages-css';
     style.textContent = CSS;
