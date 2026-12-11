@@ -1799,6 +1799,180 @@
     mist: '<path d="M4 8c2.5-2 5.5-2 8 0s5.5 2 8 0M4 13c2.5-2 5.5-2 8 0s5.5 2 8 0M4 18c2.5-2 5.5-2 8 0s5.5 2 8 0"/>',
     leaf: '<path d="M5 19C5 10 10 5 20 4c-1 10-6 15-15 15Z"/><path d="M5 19 13 11"/>'
   };
+  // 植物のページ: 説明文の「品種の特徴・育て方・きれいに育てるコツ」を写真と図解で見せる（2026-12-11 オーナー指示）
+  // 育て方に【置き場所と光】などの小見出しがある新しい形の説明文だけが対象。図の数字は説明文から読み取るので、値を変えるときは説明文を直す。
+  // 全文は折りたたみに残る。図解を出したページでは plantCarePage（属ごとの目安）は出さない
+  var GUIDE_LABEL = [
+    [/ラテン語|ギリシャ語|種小名|属名の|頭文字/, '名前のこと'],
+    [/自生|原産|島西部|属は1,000/, 'ふるさと'],
+    [/一株ずつ/, '一株ごとの個性'],
+    [/仲間です/, 'なかまの植物'],
+    [/育つにつれ|新しい葉は|葉ごとに(変|緑)|次にどんな/, '葉の変化']
+  ];
+  var GUIDE_TIP = [
+    [/シュウ酸|ペット/, '<circle cx="7" cy="10" r="2"/><circle cx="12" cy="7" r="2"/><circle cx="17" cy="10" r="2"/><path d="M12 12c-3 0-5.5 3-5.5 5.3 0 1.8 1.6 2.2 3 1.8 1.7-.5 3.3-.5 5 0 1.4.4 3 0 3-1.8C17.5 15 15 12 12 12Z"/>', '口に入れない場所へ'],
+    [/支柱/, '<path d="M12 2v20M8 22h8"/><path d="M12 8c3 0 5-1.5 6-4-3-.5-5.5.5-6 4ZM12 15c-3 0-5-1.5-6-4 3-.5 5.5.5 6 4Z"/>', '支柱で大きな葉に'],
+    [/太い根/, '<path d="M12 2v7M12 9c0 5-5 5-6 12M12 9c0 5 5 5 6 12M12 9v13"/>', '太い根は切らない'],
+    [/ほこり/, '<path d="M5 19C5 10 10 5 20 4c-1 10-6 15-15 15Z"/><path d="M14 15l2 2M17 12l3 3M11 18l1 3"/>', '葉をやさしく拭く'],
+    [/クリーム色/, '<path d="M5 19C5 10 10 5 20 4c-1 10-6 15-15 15Z"/><path d="M5 19 20 4M10 8v6M14 6v5"/>', '緑の多い葉も残す'],
+    [/新芽を包んで/, '<path d="M12 22V10M12 14c-4 0-6-3-5-9 4 1 6 4 5 9ZM12 12c3 0 5-2 5-6-3 0-5 2-5 6Z"/>', '茶色い鞘は自然なもの'],
+    [/新しい葉は|新芽は/, '<path d="M12 22V11M12 13c-4 0-7-2-7-7 5 0 7 3 7 7ZM12 11c0-4 2-7 7-7 0 5-3 7-7 7Z"/>', '新しい葉は触らない'],
+    [/切れ込み/, '<path d="M12 21C5 18 3 11 6 4c8 0 14 4 13 12l-5-1 3 4c-1.5 1.5-3 2-5 2Z"/><path d="M6 4c3 5 5 10 6 17"/>', '切れ込みは育ってから'],
+    [/窓辺/, '<rect x="4" y="3" width="16" height="18" rx="1"/><path d="M12 3v18M4 12h16"/>', '冬の窓辺に注意'],
+    [/動かさず/, '<path d="M12 22s7-7 7-12a7 7 0 1 0-14 0c0 5 7 12 7 12Z"/><circle cx="12" cy="10" r="2.5"/>', '置き場所を決める']
+  ];
+  var GUIDE_PLANT = '<path d="M0 0c-2-18-16-26-30-24 2 14 12 24 30 24ZM0 0c2-20 16-30 31-27-2 15-13 26-31 27ZM0 0c-9-14-7-32 1-42 9 10 9 29-1 42Z" fill="#5b9a6f"/><path d="M0 0C-8-9-16-16-25-21M0 0c9-9 17-17 26-23M0 0v-34" fill="none" stroke="#3b7850" stroke-width="1.5"/><path d="M-17 0h34l-5 30h-24Z" fill="#c9795a"/><path d="M-19-3h38v8h-38Z" fill="#d98e6e"/>';
+  function guideFirst(t) { return (String(t || '').split('\n')[0].match(/^[^。]*。/) || [t || ''])[0]; }
+  function guidePlace(t) {
+    var head = /レースカーテン/.test(t) ? 'レースカーテン越しの明るい場所' : /明るい日陰/.test(t) ? '明るい日陰〜半日陰' : '直射日光の当たらない明るい場所';
+    var p = t.match(/PPFD[^0-9]*(?:（[^）]*）)?\s*(\d+)〜(\d+)/);
+    return guideCard('sun', '置き場所と光', head,
+      '<svg viewBox="0 0 320 176" role="img" aria-label="' + esc(head) + 'に置き、直射日光とエアコンの風は避ける"><rect width="320" height="176" rx="12" fill="#f5f2ea"/><rect y="146" width="320" height="30" fill="#e7dfcf"/>' +
+      '<rect x="18" y="18" width="104" height="104" rx="4" fill="#cfe6f2" stroke="#b9a98c" stroke-width="5"/><circle cx="48" cy="46" r="13" fill="#f6c453"/><path d="M48 25v-3M48 70v-3M27 46h-3M72 46h-3M33 31l-2-2M63 61l2 2M33 61l-2 2M63 31l2-2" stroke="#f6c453" stroke-width="3" stroke-linecap="round"/>' +
+      '<path d="M70 20v100M84 20v100M98 20v100M112 20v100" stroke="#fff" stroke-width="11" opacity=".78"/><path d="M122 62 188 112M122 92l58 30" stroke="#f3d488" stroke-width="5" stroke-dasharray="3 8" stroke-linecap="round"/>' +
+      '<g transform="translate(206 126) scale(.82)">' + GUIDE_PLANT + '</g>' +
+      '<rect x="240" y="18" width="62" height="24" rx="5" fill="#fff" stroke="#c9c4b8" stroke-width="2"/><path d="M248 34h46" stroke="#c9c4b8" stroke-width="2"/><path d="M256 50c-4 6 4 8 0 14M271 50c-4 6 4 8 0 14M286 50c-4 6 4 8 0 14" fill="none" stroke="#9db8c9" stroke-width="2.5" stroke-linecap="round"/><path d="M260 46l22 22M282 46l-22 22" stroke="#c9503c" stroke-width="4" stroke-linecap="round"/>' +
+      '<text x="70" y="140" text-anchor="middle" font-size="11.5" font-weight="700" fill="#5a4e3a">レースカーテン</text><text x="271" y="86" text-anchor="middle" font-size="11.5" font-weight="700" fill="#b0432f">直接の風はNG</text></svg>',
+      (p ? '<i>育成ライトなら PPFD ' + p[1] + '〜' + p[2] + '</i>' : '') + '<i class="ng">直射日光は葉焼けのもと</i>');
+  }
+  function guideWater(t) {
+    var moss = /水苔の表面/.test(t), soil = moss ? '水苔' : '土';
+    var pot = function (x, extra, fill) { return '<g transform="translate(' + x + ' 0)"><path d="M-25 62h50l-6 44h-38Z" fill="#efe7dc" stroke="#b7a68d" stroke-width="2"/><path d="M-22.5 70h45l-4.5 32h-36Z" fill="' + fill + '"/><path d="M0 70V50M0 56c-9 0-14-5-14-13 9 0 14 5 14 13ZM0 54c0-9 5-14 14-14 0 9-5 14-14 14Z" fill="#5b9a6f" stroke="#3b7850" stroke-width="1.200"/>' + extra + '</g>'; };
+    var lab = function (x, n, a, b) { return '<circle cx="' + x + '" cy="132" r="9" fill="#22614c"/><text x="' + x + '" y="136" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">' + n + '</text><text x="' + x + '" y="156" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1d1d1f">' + a + '</text><text x="' + x + '" y="171" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1d1d1f">' + b + '</text>'; };
+    var start = /乾き始め/.test(t);
+    return guideCard('drop', '水やり', soil + 'の表面が' + (start ? '乾き始めたら' : '乾いてから') + '、たっぷりと',
+      '<svg viewBox="0 0 320 180" role="img" aria-label="表面の乾きを確かめ、たっぷり与え、受け皿の水を捨てる">' +
+      pot(56, '<g stroke="#a98f6f" stroke-width="1.5"><path d="M-12 74l5 6M6 74l-3 7M14 78l-4 5"/></g><path d="M34 30c-9 8-14 18-16 34" fill="none" stroke="#d9a98b" stroke-width="7" stroke-linecap="round"/>', '#cbb491') +
+      pot(160, '<path d="M-8 22l-3 9M2 20v10M12 22l3 9" stroke="#5aa5cf" stroke-width="3" stroke-linecap="round"/><path d="M20 4h26l4 22H24Z" fill="#8fb7c9"/><path d="M22 12 2 10" stroke="#8fb7c9" stroke-width="5" stroke-linecap="round"/><path d="M-10 108v8M0 108v10M10 108v8" stroke="#5aa5cf" stroke-width="3" stroke-linecap="round"/>', '#7a5f45') +
+      pot(264, '<path d="M-32 106h64l-5 9h-54Z" fill="#d8d1c4" stroke="#b7a68d" stroke-width="2"/><path d="M34 106l12 6M34 100l13-2" stroke="#5aa5cf" stroke-width="3" stroke-linecap="round"/>', '#7a5f45') +
+      '<path d="M100 86h14M204 86h14" stroke="#b9b4aa" stroke-width="3" stroke-linecap="round"/><path d="M110 81l5 5-5 5M214 81l5 5-5 5" fill="none" stroke="#b9b4aa" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>' +
+      lab(56, 1, '表面の乾きを', '指で確かめる') + lab(160, 2, 'たっぷり', '与える') + lab(264, 3, '受け皿の水は', '捨てる') + '</svg>',
+      /冬/.test(t) ? '<i>冬は間をあけて控えめに</i>' : /からから/.test(t) ? '<i class="ng">からからにも、湿ったままにもしない</i>' : /湿った/.test(t) ? '<i class="ng">いつも湿った状態は避ける</i>' : '');
+  }
+  function guideTemp(t) {
+    var r = t.match(/(\d+)〜(\d+)℃/), m = t.match(/(\d+)℃以上/);
+    if (!r || !m) return guideCard('temp', '温度', '冬は暖かい室内で', guideScale('寒い', '暖かい', '#a9cbe0', '#4f9a6b'), '<i class="ng">' + esc(guideFirst(t).replace(/。$/, '')) + '</i>');
+    var x = function (c) { return 12 + (c * 296) / 40; };
+    var a = +r[1], b = +r[2], c = +m[1];
+    return guideCard('temp', '温度', '冬も' + c + '℃以上をキープ',
+      '<svg viewBox="0 0 320 84" role="img" aria-label="' + c + '℃以上を保つ。育ちやすいのは' + a + '〜' + b + '℃"><rect x="12" y="34" width="296" height="18" rx="9" fill="#ece9e2"/><path d="M21 34H' + x(c) + 'v18H21a9 9 0 0 1 0-18Z" fill="#a9cbe0"/><rect x="' + x(c) + '" y="34" width="' + (x(a) - x(c)) + '" height="18" fill="#d5e7d6"/><rect x="' + x(a) + '" y="34" width="' + (x(b) - x(a)) + '" height="18" fill="#4f9a6b"/>' +
+      '<text x="' + (x(a) + x(b)) / 2 + '" y="24" text-anchor="middle" font-size="13" font-weight="700" fill="#22614c">よく育つ ' + a + '〜' + b + '℃</text><text x="' + (12 + x(c)) / 2 + '" y="47" text-anchor="middle" font-size="11" font-weight="700" fill="#2d5f7c">寒い</text><path d="M' + x(c) + ' 30v26" stroke="#c9503c" stroke-width="2.5"/><text x="' + x(c) + '" y="72" text-anchor="middle" font-size="12" font-weight="700" fill="#b0432f">' + c + '℃</text><text x="14" y="72" font-size="11" fill="#6e6e73">0℃</text><text x="306" y="72" text-anchor="end" font-size="11" fill="#6e6e73">40℃</text></svg>', '');
+  }
+  function guideHum(t) {
+    var r = t.match(/(\d+)〜(\d+)%/), m = t.match(/(\d+)%以上/);
+    if (!r && !m) return guideCard('mist', '湿度', '空気の湿った場所が好き', guideScale('乾く', 'しっとり', '#ece9e2', '#4d9dbf'), '<i>加湿器や室内温室が役立ちます</i>');
+    var a = r ? +r[1] : +m[1], b = r ? +r[2] : 100, x = function (c) { return 12 + c * 2.96; };
+    var lab = r ? a + '〜' + b + '%' : a + '%以上';
+    return guideCard('mist', '湿度', lab + 'が目安',
+      '<svg viewBox="0 0 320 84" role="img" aria-label="湿度は' + lab + '"><rect x="12" y="34" width="296" height="18" rx="9" fill="#ece9e2"/><rect x="' + x(a) + '" y="34" width="' + (x(b) - x(a)) + '" height="18" rx="4" fill="#4d9dbf"/><text x="' + (x(a) + x(b)) / 2 + '" y="24" text-anchor="middle" font-size="13" font-weight="700" fill="#24627c">ちょうどいい ' + lab + '</text><text x="70" y="47" text-anchor="middle" font-size="11" font-weight="700" fill="#6e6e73">乾きすぎ</text><text x="14" y="72" font-size="11" fill="#6e6e73">0%</text><text x="306" y="72" text-anchor="end" font-size="11" fill="#6e6e73">100%</text></svg>',
+      /葉水/.test(t) ? '<i>葉水や加湿器で補う</i>' : '<i>加湿器で補う</i>');
+  }
+  // 数値の無い品種用の目盛りなしの帯
+  function guideScale(a, b, c1, c2) {
+    return '<svg viewBox="0 0 320 52" role="img" aria-label="' + a + 'より' + b + '環境を好む"><rect x="12" y="6" width="148" height="18" rx="9" fill="' + c1 + '"/><rect x="160" y="6" width="148" height="18" rx="9" fill="' + c2 + '"/><path d="M234 2l3.6 7.3 8 1.2-5.8 5.7 1.4 8-7.2-3.8-7.2 3.8 1.4-8-5.8-5.7 8-1.2Z" fill="#fff"/><text x="86" y="44" text-anchor="middle" font-size="12" font-weight="700" fill="#6e6e73">' + a + '</text><text x="234" y="44" text-anchor="middle" font-size="12" font-weight="700" fill="#1f5a46">' + b + '</text></svg>';
+  }
+  function guideCal(o) {
+    var rows = [], rep = o['用土と植え替え'] || o['植え替え'] || '', fer = o['肥料'] || '';
+    var f = fer.match(/(\d+)〜(\d+)月/) || (/春から秋/.test(fer) ? [0, 4, 9] : null), p = rep.match(/(\d+)〜(\d+)月/);
+    if (f) rows.push(['肥料', +f[1], +f[2], '#d59a3c']);
+    if (p) rows.push(['植え替え', +p[1], +p[2], '#8a6a4b']);
+    if (!rows.length) return '';
+    var now = new Date().getMonth() + 1, w = 20.5, x0 = 70, h = 34 + rows.length * 30, s = '';
+    s += '<rect x="' + (x0 + (now - 1) * w) + '" y="2" width="' + (w - 1.5) + '" height="' + (h - 4) + '" rx="5" fill="#e4efe8"/>';
+    for (var i = 1; i <= 12; i++) s += '<text x="' + (x0 + (i - .5) * w - .75) + '" y="18" text-anchor="middle" font-size="11.5" font-weight="' + (i === now ? 700 : 400) + '" fill="' + (i === now ? '#22614c' : '#6e6e73') + '">' + i + '</text>';
+    rows.forEach(function (r, k) {
+      var y = 30 + k * 30;
+      s += '<text x="2" y="' + (y + 15) + '" font-size="12.5" font-weight="700" fill="#1d1d1f">' + r[0] + '</text><rect x="' + x0 + '" y="' + (y + 4) + '" width="' + (12 * w - 1.5) + '" height="14" rx="7" fill="#1d1d1f" opacity=".06"/><rect x="' + (x0 + (r[1] - 1) * w) + '" y="' + (y + 4) + '" width="' + ((r[2] - r[1] + 1) * w - 1.5) + '" height="14" rx="7" fill="' + r[3] + '"/>';
+    });
+    var parts = [];
+    if (/水はけ|空気の通る/.test(rep)) parts.push('<i>' + (/粗く/.test(rep) ? '粗くて空気の通る土' : '水はけのよい土') + '</i>');
+    if (/冬は与え/.test(fer)) parts.push('<i class="ng">冬の肥料はお休み</i>');
+    return guideCard('leaf', '1年のお世話', '植え替えと肥料は暖かい時期に'.replace(p ? '' : '植え替えと', ''), '<svg viewBox="0 0 320 ' + h + '" role="img" aria-label="肥料と植え替えの時期（月）">' + s + '</svg>', parts.join(''));
+  }
+  function guideCard(icon, name, head, fig, notes) {
+    return '<li><p class="nm"><svg viewBox="0 0 24 24" aria-hidden="true">' + CARE_ICON[icon] + '</svg>' + name + '</p><p class="hd">' + head + '</p>' + (fig ? '<p class="fg">' + fig + '</p>' : '') + (notes ? '<p class="nt">' + notes + '</p>' : '') + '</li>';
+  }
+  function plantGuide() {
+    var detail = document.querySelector('.item-detail-inner');
+    var acc = detail && detail.querySelector('.tp-acc'), traits = detail && detail.querySelector('.tp-pdp-traits');
+    if (!acc || !traits || detail.dataset.tpCare) return;
+    if (!/[｜|│]\s*観葉植物\s*$/.test(document.title.split(' | tokyoplants')[0])) return;
+    var fold = Array.prototype.filter.call(acc.querySelectorAll('details'), function (d) { return d.querySelector('summary').textContent.trim() === '育て方'; })[0];
+    var text = function (el) { return el.innerHTML.replace(/<br\s*\/?>\s*/g, '\n').replace(/<[^>]+>/g, '').replace(/&amp;/g, '&').replace(/\n{2,}/g, '\n').trim(); };
+    var care = fold ? text(fold.lastElementChild) : '';
+    if (!/【置き場所と光】/.test(care)) return;
+    var o = {};
+    care.split(/(?=【)/).forEach(function (c) { var m = c.match(/^【([^】]+)】\s*([\s\S]*)$/); if (m) o[m[1]] = m[2].trim(); });
+    detail.dataset.tpCare = '1';
+    richCss();
+    var css = document.createElement('style');
+    css.textContent =
+      '.tp-guide{font-family:var(--tp-font);color:var(--tp-ink,#1d1d1f)}.tp-guide ul{list-style:none;margin:0;padding:0;display:grid;gap:12px}.tp-guide li,.tp-guide p{margin:0}' +
+      '.tp-gd li{background:#fff;border-radius:18px;padding:16px;box-shadow:0 1px 6px rgba(0,0,0,.05)}' +
+      '.tp-guide .nm{display:flex;align-items:center;gap:6px;font:700 13px/1.3 var(--tp-font);color:var(--tp-green,#22614c)}' +
+      '.tp-guide .nm svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}' +
+      '.tp-guide .hd{margin:4px 0 0;font:700 17px/1.45 var(--tp-font);text-wrap:balance}' +
+      '.tp-guide .fg{margin-top:12px}.tp-guide .fg svg{display:block;width:100%;max-width:440px;height:auto;margin:0 auto;font-family:var(--tp-font)}' +
+      '.tp-guide .nt{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}' +
+      '.tp-guide .nt i{font:700 12px/1.4 var(--tp-font);font-style:normal;padding:5px 11px;border-radius:999px;background:#e9f3ec;color:#1f5a46}.tp-guide .nt i.ng{background:#fbeeea;color:#a03c29}' +
+      '.tp-gf li{display:grid;grid-template-columns:112px 1fr;gap:14px;align-items:center;background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 1px 6px rgba(0,0,0,.05)}' +
+      '.tp-gf img{display:block;width:100%;height:100%;min-height:132px;object-fit:cover}.tp-gf li:nth-child(even){grid-template-columns:1fr 112px}.tp-gf li:nth-child(even) img{order:2}' +
+      '.tp-gf p{padding:14px 14px 14px 0;font:400 13.5px/1.75 var(--tp-font)}.tp-gf li:nth-child(even) p{padding:14px 0 14px 16px}' +
+      '.tp-gf b{display:block;font:700 14.5px/1.4 var(--tp-font);color:var(--tp-green,#22614c);margin-bottom:4px}' +
+      '.tp-gt li{display:grid;grid-template-columns:48px 1fr;gap:12px;align-items:start;background:#fff;border-radius:16px;padding:14px;box-shadow:0 1px 6px rgba(0,0,0,.05)}' +
+      '.tp-gt svg{width:48px;height:48px;padding:11px;box-sizing:border-box;border-radius:50%;background:#e9f3ec;fill:none;stroke:var(--tp-green,#22614c);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}' +
+      '.tp-gt b{display:block;font:700 14.5px/1.4 var(--tp-font)}.tp-gt span{display:block;margin-top:3px;font:400 13px/1.7 var(--tp-font);color:#4a4a4f}';
+    document.head.appendChild(css);
+    var take = function (re) { // 見出し（h2）と本文をページから外して本文を返す
+      var h = Array.prototype.filter.call(traits.querySelectorAll('h2'), function (n) { return n.parentNode === traits && re.test(n.textContent); })[0];
+      if (!h || !h.nextElementSibling) return '';
+      var b = h.nextElementSibling, t = text(b);
+      traits.removeChild(b); traits.removeChild(h);
+      return t;
+    };
+    var feat = take(/^品種の特徴/), tips = take(/^きれいに育てるコツ/);
+    var seen = {}, photos = [];
+    Array.prototype.forEach.call(document.querySelectorAll('.swiper-slide img'), function (i) { var u = (i.currentSrc || i.src || '').split('?')[0]; if (/baseec/.test(u) && !seen[u]) { seen[u] = 1; photos.push(u); } });
+    var html = '', used = {};
+    if (feat) html += '<section class="tp-guide"><h2>この植物の魅力</h2><ul class="tp-gf">' + feat.split('\n').filter(Boolean).map(function (t, k) {
+      var lab = (GUIDE_LABEL.filter(function (g) { return g[0].test(t) && !used[g[1]]; })[0] || [0, k ? '楽しみ方' : '見どころ'])[1];
+      if (k === 0) lab = '見どころ';
+      used[lab] = 1;
+      var u = photos.length ? photos[(k + 1) % photos.length] : '';
+      return '<li>' + (u ? '<img src="' + u + '?imformat=generic&amp;q=85&amp;im=Resize,width=480" alt="" loading="lazy">' : '') + '<p><b>' + lab + '</b>' + esc(t) + '</p></li>';
+    }).join('') + '</ul></section>';
+    html += '<section class="tp-guide"><h2>図でわかる育て方</h2><ul class="tp-gd">' + guidePlace(o['置き場所と光']) + (o['水やり'] ? guideWater(o['水やり']) : '') + (o['温度'] ? guideTemp(o['温度']) : '') + (o['湿度'] ? guideHum(o['湿度']) : '') + guideCal(o) + '</ul></section><div data-tp-soilslot="' + (/水苔で植え/.test(care) ? 'moss' : '') + '" hidden></div>';
+    if (tips) html += '<section class="tp-guide"><h2>きれいに育てるコツ</h2><ul class="tp-gt">' + tips.split('\n').filter(Boolean).map(function (t) {
+      t = t.replace(/^・/, '');
+      var g = GUIDE_TIP.filter(function (x) { return x[0].test(t); })[0];
+      return '<li><svg viewBox="0 0 24 24" aria-hidden="true">' + (g ? g[1] : CARE_ICON.leaf) + '</svg><p>' + (g ? '<b>' + g[2] + '</b>' : '') + '<span>' + esc(t) + '</span></p></li>';
+    }).join('') + '</ul></section>';
+    var box = document.createElement('div');
+    box.className = 'tp-ins';
+    box.innerHTML = html;
+    box.dataset.tpCareBox = '1';
+    var intro = traits.firstElementChild;
+    traits.insertBefore(box, intro ? intro.nextSibling : null);
+    fold.querySelector('summary').textContent = '育て方を文章でくわしく読む';
+    // 基本情報は表に、お届け・ご相談は折りたたみに
+    var basic = take(/^基本情報/);
+    if (basic) {
+      var sec = document.createElement('section');
+      sec.className = 'tp-guide';
+      sec.innerHTML = '<h2>基本情報</h2><table class="tp-ins-table"><tbody>' + basic.split('\n').map(function (l) {
+        var m = l.match(/^([^：]+)：(.+)$/);
+        return m ? '<tr><th>' + esc(m[1]) + '</th><td>' + esc(m[2].replace('｜', ' ／ ')) + '</td></tr>' : '';
+      }).join('') + '</tbody></table>';
+      box.appendChild(sec);
+    }
+    ['お届けについて', '購入後のご相談'].forEach(function (name) {
+      var t = take(new RegExp('^' + name));
+      if (!t) return;
+      var d = document.createElement('details');
+      d.innerHTML = '<summary>' + name + '</summary><div>' + t.split('\n').map(esc).join('<br>') + '</div>';
+      acc.appendChild(d);
+    });
+  }
   function plantCarePage() {
     var id = (path.match(/^\/items\/(\d+)/) || [])[1];
     var detail = document.querySelector('.item-detail-inner');
@@ -2224,6 +2398,15 @@
     sec.querySelector('a').addEventListener('click', function () {
       if (typeof window.gtag === 'function') window.gtag('event', 'xsell_click', { send_to: 'G-TZ5ML4HS7P', placement: 'plant-soil', link_url: this.href, link_text: "I'm original SOIL", transport_type: 'beacon' });
     });
+    // 図解の育て方があるページでは、その中の「用土と植え替え」として見せる（2026-12-11 オーナー指示）
+    var slot = detail.querySelector('[data-tp-soilslot]');
+    if (slot) {
+      sec.style.margin = '0';
+      sec.querySelector('h2').textContent = '用土と植え替え';
+      sec.querySelector('p').innerHTML = '<b>tokyoplants のオリジナル培養土「I\'m original SOIL」がおすすめです。</b><br>' + (slot.dataset.tpSoilslot === 'moss' ? 'この株は水苔で植えています。土に切り替えるときは、水はけと通気のよいこの土をお使いください。' : 'お届けする株も、この土を基本にしています。植え替えても、今と同じ環境のまま育てられます。');
+      slot.parentNode.replaceChild(sec, slot);
+      return;
+    }
     // 「飾る鉢も、いっしょに」の後ろ。無ければ商品説明の後ろ
     var pots = detail.querySelector('.tp-xs');
     var traits = detail.querySelector('.tp-pdp-traits');
@@ -2250,7 +2433,7 @@
     })(0);
     // ソックス・SISHICRAFT: テーマが説明文を節に分け終えてから（.tp-acc ができてから）動かす
     if (/^\/items\/\d+/.test(path)) (function waitSocks(t) {
-      if (document.querySelector('.item-detail-inner .tp-acc') || t > 40) { socksPage(); sishiPage(); senPage(); senAccPage(); richPage(); plantCarePage(); winterShipPage(); plantRelated(); towelXsell(); plantPots(); plantSoil(); giftSetRich(); itemSeo(); }
+      if (document.querySelector('.item-detail-inner .tp-acc') || t > 40) { socksPage(); sishiPage(); senPage(); senAccPage(); richPage(); plantGuide(); plantCarePage(); winterShipPage(); plantRelated(); towelXsell(); plantPots(); plantSoil(); giftSetRich(); itemSeo(); }
       else setTimeout(function () { waitSocks(t + 1); }, 100);
     })(0);
   }
