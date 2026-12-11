@@ -155,3 +155,39 @@ export function getShopStock(
   cat.searchParams.set("utm_content", "stock");
   return { genusLabel: genus.label, categoryUrl: cat.toString(), items, otherVarietiesOnly };
 }
+
+/**
+ * 属を問わず、販売中の株を手頃な価格から返す（本文の <!-- shop-stock --> 用。2026-12-12）。
+ * 100均・初心者向けなど、特定の属の記事ではないが株を見せたい記事に使う。商品名が「｜観葉植物」で終わる株だけ
+ */
+export function getAnyShopStock(limit = 4): ShopStock | null {
+  const items = (products.products as IndexedProduct[])
+    .filter((p) => p.available && p.price && /[｜|│]\s*観葉植物\s*$/.test(p.name) && !NOT_A_PLANT.test(p.name))
+    .filter((p, i, all) => {
+      const key = splitName(p.name).latinName.toLowerCase();
+      return !all.some((q, j) => j !== i && splitName(q.name).latinName.toLowerCase() === key && q.id > p.id);
+    })
+    .sort((a, b) => (a.price ?? 0) - (b.price ?? 0) || b.id - a.id)
+    .slice(0, limit)
+    .map((p) => {
+      const u = new URL(`https://www.tokyoplants.com/items/${p.id}`);
+      u.searchParams.set("utm_source", "media");
+      u.searchParams.set("utm_medium", "article");
+      u.searchParams.set("utm_campaign", "plant-stock");
+      u.searchParams.set("utm_content", "stock-any");
+      return {
+        id: p.id,
+        ...splitName(p.name),
+        price: `¥${(p.price ?? 0).toLocaleString("ja-JP")}`,
+        image: smallImage(p.image),
+        url: u.toString(),
+      };
+    });
+  if (items.length === 0) return null;
+  const cat = new URL("https://www.tokyoplants.com/categories/6382090");
+  cat.searchParams.set("utm_source", "media");
+  cat.searchParams.set("utm_medium", "article");
+  cat.searchParams.set("utm_campaign", "plant-stock");
+  cat.searchParams.set("utm_content", "stock-any");
+  return { genusLabel: "株", categoryUrl: cat.toString(), items, otherVarietiesOnly: false };
+}

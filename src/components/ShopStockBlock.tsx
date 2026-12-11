@@ -6,11 +6,11 @@ import type { ShopStock } from "@/lib/shopStock";
  * 図鑑記事のECクリックは100PVあたり0.14〜0.27回だった（2026-10-08〜11-04）。
  * 在庫の元データは週1回の更新なので、売り切れていることがある旨を必ず添える。
  */
-export default function ShopStockBlock({ stock }: { stock: ShopStock }) {
+export default function ShopStockBlock({ stock, heading }: { stock: ShopStock; heading?: string }) {
   return (
     <section className="not-prose my-8 rounded-2xl border border-emerald-200 bg-emerald-50/40 p-4 sm:p-5">
       <div className="flex items-baseline justify-between gap-3">
-        <p className="text-[15px] font-bold text-zinc-800">tokyoplants で販売中の{stock.genusLabel}</p>
+        <p className="text-[15px] font-bold text-zinc-800">{heading || `tokyoplants で販売中の${stock.genusLabel}`}</p>
         <a
           href={stock.categoryUrl}
           target="_blank"

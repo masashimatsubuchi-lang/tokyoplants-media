@@ -3,13 +3,12 @@ image: "https://images.unsplash.com/photo-1503149779833-1de50ebe5f8a?w=1200&q=80
 title: "モンステラにライトは必要？育成ライトの選び方と光量の目安"
 description: "モンステラに育成ライトを使うメリットと注意点を解説。デリシオーサ・アダンソニー・斑入り品種（アルボ・タイコン）それぞれの光量目安と、徒長を防ぐライトの選び方を紹介します。"
 date: "2026-06-08"
-updated: "2026-12-01"
+updated: "2026-12-12"
 category: "guide"
 tags:
   - 育成ライト
   - 観葉植物 光
   - モンステラ
-  - 育成ライト
   - 斑入り
 author: "tokyoplants 編集部"
 relatedSlugs:
@@ -25,16 +24,21 @@ baseProducts:
     url: "https://www.tokyoplants.com/items/99620939"
     price: "¥1,200〜"
 amazonProducts:
-  - title: "BARREL NEO AMATERAS LED 20W 植物育成ライト"
-    asin: "B0BXPKS4S7"
-    image: "https://m.media-amazon.com/images/I/51vuCabBGSL._AC_SL200_.jpg"
-    note: "Ra97高演色・自然光に近い光質。斑入りモンステラ（アルボ・タイコン）の斑の発色や大型株の光量確保に向くハイパワータイプ。★4.7・在庫あり・Prime対象だが、レビューは8件と少なめ（2026-09-27にAmazon商品ページで確認）"
-    price: "¥14,000"
-  - title: "BRIM FLORA クリップ式 植物育成ライト"
+  - title: "BRIM SOL 24W 植物育成ライト 白色系 5800K（E26）"
+    asin: "B0B3M47RQJ"
+    image: "https://m.media-amazon.com/images/I/71B+1-FFtjL._AC_SL200_.jpg"
+    price: "¥3,426"
+    note: "40cmでPPFD 700を公表している、電球型の定番。★4.4・レビュー691件・在庫あり・出荷元Amazon・販売元BRIM（Prime対象・2026-11-25にAmazon商品ページで確認）"
+  - title: "BRIM クリップソケット E26（CS01）"
+    asin: "B0C2JTFF2Y"
+    image: "https://m.media-amazon.com/images/I/61hYCiIfKUL._AC_SL200_.jpg"
+    price: "¥2,123"
+    note: "E26の電球型を棚板や机に挟んで留めるソケット。★4.3・レビュー318件・在庫あり・出荷元Amazon（Prime対象・2026-11-25にAmazon商品ページで確認）"
+  - title: "BRIM FLORA 植物育成ライト 26W 3ヘッド（クリップ式・10段階調光・タイマー）"
     asin: "B0CLD6QSDD"
     image: "https://m.media-amazon.com/images/I/81nywh0p0lL._AC_SL200_.jpg"
-    note: "クリップ式・調光タイマー付き。小〜中型株の補光入門や窓際の光量不足対策に導入しやすい（2026-09-04時点でAmazon上に出品継続を確認。価格・在庫・評価は変動する可能性あり）"
     price: "¥4,780"
+    note: "挟むだけで使え、調光とタイマーが本体に付いたクリップ式。★4.3・レビュー1,023件・在庫あり・出荷元Amazon・販売元BRIM（Prime対象・2026-11-25にAmazon商品ページで確認）"
 ---
 
 ## モンステラに育成ライトは必要？
@@ -110,6 +114,9 @@ amazonProducts:
 - 8〜12時間 | 1日の照射時間 | 8時間で最低限の補完、10〜12時間で成長促進と斑の維持に有効
 <!-- /stats -->
 
+<!-- amazon-cards title="モンステラの株の大きさで選ぶライト" -->
+<!-- /amazon-cards -->
+
 光源の種類やPPFDの測り方など、モンステラに限らない育成ライトの基礎は[観葉植物の育成ライト完全ガイド](/research/houseplant-grow-light-guide)にまとめています。
 
 ---
@@ -151,8 +158,8 @@ amazonProducts:
 
 ## おすすめのライトの組み合わせ
 
-- **斑入り品種（アルボ・タイコン）や大型株**：高PPFD・高演色の「BARREL NEO AMATERAS LED 20W」で斑の発色と光合成量を確保する
-- **小〜中型株・窓際の補光目的**：クリップで手軽に設置できる「BRIM FLORA クリップ式 植物育成ライト」で調光・タイマー管理を組み合わせる（記事末尾に商品カードを掲載しています）
+- **斑入り品種（アルボ・タイコン）や大型株**：明るさのある電球型「BRIM SOL 24W」をクリップソケットで真上から当て、株の大きさに合わせて距離を調整する
+- **小〜中型株・窓際の補光目的**：挟むだけで使え、調光とタイマーが本体に付いた「BRIM FLORA」で手軽に光を足す
 
 具体的なスペック比較・価格は **[植物育成ライト おすすめ12選](/review/plant-light-review)** を参照してください。
 

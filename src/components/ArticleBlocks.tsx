@@ -4,6 +4,8 @@ import { OWN_PRODUCTS, findOwnInBaseProducts, ownProductUrl } from "@/lib/ownPro
 import { amazonIsPrime, amazonPrice, amazonShortNote } from "@/lib/amazonDisplay";
 import PrimeBadge from "@/components/PrimeBadge";
 import ShopCompare from "@/components/ShopCompare";
+import ShopStockBlock from "@/components/ShopStockBlock";
+import { getAnyShopStock } from "@/lib/shopStock";
 import Illustration from "@/components/Illustration";
 import { AmazonSaleNotice } from "@/components/AmazonSale";
 
@@ -530,6 +532,10 @@ export default function ArticleBlock({
       return <Figure block={block} />;
     case "shop-compare":
       return <ShopCompare id={block.id} title={block.title} />;
+    case "shop-stock": {
+      const stock = getAnyShopStock();
+      return stock ? <ShopStockBlock stock={stock} heading={block.title || undefined} /> : null;
+    }
     case "illust":
       return <Illustration block={block} />;
     case "product-cards":

@@ -17,6 +17,8 @@
  *       自社商品（soil / hydro / pot）を写真つきの商品カードで出す。箇条書きはその商品の良い点・注意点。
  *       amazon="true" なら frontmatter の amazonProducts を「他の選択肢」として下に並べる
  *   <!-- shop-compare id="monstera-8" --><!-- /shop-compare -->
+ *   <!-- shop-stock title="..." --><!-- /shop-stock -->
+ *       属を問わず、販売中の株を手頃な価格から4つ（src/lib/shopStock.ts の getAnyShopStock）。図鑑以外の記事の本文に置く（2026-12-12）
  *   <!-- illust name="soil-grain" title="…" caption="…" -->  - ラベル | 説明 | 種類 ...  <!-- /illust -->
  *       手描き風のSVG図解（2026-11-26 導入）。name ごとの図は src/components/Illustration.tsx。
  *       箇条書きは「|」区切りの列として図に渡す（列の意味は図ごとに違う。Illustration.tsx の各図のコメント参照）
@@ -26,7 +28,7 @@
  * 入れ子のブロックには対応しない。
  */
 
-export const BLOCK_NAMES = ["key-facts", "stats", "steps", "callout", "cards", "calendar", "mix", "amazon-cards", "figure", "product-cards", "shop-compare", "illust"] as const;
+export const BLOCK_NAMES = ["key-facts", "stats", "steps", "callout", "cards", "calendar", "mix", "amazon-cards", "figure", "product-cards", "shop-compare", "illust", "shop-stock"] as const;
 export type BlockName = (typeof BLOCK_NAMES)[number];
 
 export interface KeyFactItem {
@@ -67,6 +69,7 @@ export type ParsedBlock =
   | { kind: "product-cards"; title: string; own: OwnProductType | null; showAmazon: boolean; points: KeyFactItem[] }
   | { kind: "figure"; src: string; caption: string; credit: string; align: "wide" | "normal" }
   | { kind: "shop-compare"; title: string; id: string }
+  | { kind: "shop-stock"; title: string }
   | { kind: "illust"; name: string; title: string; caption: string; attrs: Record<string, string>; rows: string[][] };
 
 export type OwnProductType = "soil" | "hydro" | "pot" | "sen" | "gift";
@@ -170,6 +173,8 @@ export function parseBlock(name: BlockName, attrs: Record<string, string>, inner
     }
     case "shop-compare":
       return { kind: "shop-compare", title, id: attrs.id ?? "" };
+    case "shop-stock":
+      return { kind: "shop-stock", title };
     case "illust":
       return {
         kind: "illust",
