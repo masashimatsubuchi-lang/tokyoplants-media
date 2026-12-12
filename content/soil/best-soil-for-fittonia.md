@@ -3,6 +3,7 @@ image: "https://images.unsplash.com/photo-1751147465529-34222ac0ab4a?w=1200&q=80
 title: "フィットニアの土の選び方｜多湿を好む葉物に合う配合レシピ"
 description: "フィットニア（ナーブプランツ）の土おすすめ・配合の選び方を解説。極端に乾燥に弱い細根植物に合う保水性重視の配合、テラリウム利用時の注意点、植え替え手順まで詳しく紹介します。"
 date: "2026-09-03"
+updated: "2026-12-13"
 category: "soil"
 tags: ["フィットニア", "ナーブプランツ", "用土", "配合", "テラリウム"]
 author: "tokyoplants 編集部"
@@ -47,7 +48,7 @@ amazonProducts:
 1. **保水性が非常に高い**（土がすぐに乾ききらない）
 2. **通気性もある程度確保する**（過湿による根腐れも避けたい）
 3. **有機質をしっかり含む**（乾燥に弱い細根を保護する）
-4. **極端な排水性重視の土は絶対に避ける**
+4. **極端な排水性重視の土は避ける**
 
 <mark>フィットニアは観葉植物の中でも特に乾燥への耐性が低く、「土の表面が乾いたら水やり」という一般的なルールすら間に合わないことがあります。</mark>保水性を最優先しつつ、根腐れを防ぐための最低限の通気性も確保するというバランス設計が必要です。
 
@@ -61,7 +62,14 @@ amazonProducts:
 
 ### 極端に細い根と低い乾燥耐性
 
-フィットニアの根は非常に細く、貯水機能をほとんど持ちません。そのため土がわずかに乾いただけで水分を吸収できなくなり、葉がすぐに萎れます。萎れた状態からでも水やりで回復することが多いですが、この「萎れる→復活する」を繰り返すこと自体が株に大きなストレスを与え、徐々に株を弱らせる原因になります。
+フィットニアの根は非常に細く、貯水機能をほとんど持ちません。萎れても水やりで回復することが多いものの、「萎れる→復活する」の繰り返しそのものが株の負担になります。
+
+<!-- illust name="flow" title="萎れをくり返すと弱る" tone="warning" -->
+- 土がわずかに乾く | 細い根は水を蓄えられない
+- 葉が萎れる | 水分を吸収できなくなる
+- 水やりで回復 | 萎れる→復活をくり返す
+- 株が弱る | くり返しのストレスで徐々に
+<!-- /illust -->
 
 ### テラリウム・ケース内での栽培に向く
 
@@ -82,7 +90,7 @@ tokyoplantsの**I'm original SOIL（tokyoplantsプレミアム培養土）**は�
 
 **避けるべき土：**
 - サボテン・多肉植物用土（乾燥しすぎる）
-- 赤玉土・軽石主体の無機質配合（保水力が全く足りない）
+- 赤玉土・軽石主体の無機質配合（保水力が足りない）
 - 粒の粗いバーク主体の着生植物用土
 
 ---
@@ -91,9 +99,12 @@ tokyoplantsの**I'm original SOIL（tokyoplantsプレミアム培養土）**は�
 
 ### 基本配合（鉢植え・室内標準）
 
-```
-ピートモス（または腐葉土）4 ：赤玉土（小粒）3 ：パーライト 2 ：バーミキュライト 1
-```
+<!-- mix title="基本配合（鉢植え・室内標準）　ピートモス4：赤玉土3：パーライト2：バーミキュライト1" -->
+- ピートモス（または腐葉土） | 4
+- 赤玉土（小粒） | 3
+- パーライト | 2
+- バーミキュライト | 1
+<!-- /mix -->
 
 - ピートモスを主体にして保水性を最優先する
 - 赤玉土は土台としての通気性を担う
@@ -102,33 +113,18 @@ tokyoplantsの**I'm original SOIL（tokyoplantsプレミアム培養土）**は�
 
 ### テラリウム・ケース栽培の場合
 
-```
-赤玉土（小粒）4 ：パーライト 3 ：水苔（細かくほぐしたもの）3
-```
+<!-- mix title="テラリウム・ケース栽培　赤玉土4：パーライト3：水苔3" -->
+- 赤玉土（小粒） | 4
+- パーライト | 3
+- 水苔（細かくほぐしたもの） | 3
+<!-- /mix -->
 
-密閉空間では過湿になりやすいため、鉢植えよりもやや排水性を高めた配合にします。底面に軽石やハイドロボールを敷いて排水層を作ると、水の滞留を防げます。水苔の選び方は[水苔おすすめ5選](/soil/sphagnum-moss-recommended)で詳しく解説しています。
+密閉空間では過湿になりやすいため、鉢植えよりもやや排水性を高めた配合にします。容器の底には排水層を作り、水の滞留を防ぎます。水苔の選び方は[水苔おすすめ5選](/soil/sphagnum-moss-recommended)で詳しく解説しています。
 
-<div style="margin:1.5rem 0;border:1px solid #d6d3d1;border-radius:1rem;padding:1rem 1.25rem;background:#fafaf9">
-<p style="margin:0 0 0.75rem;font-weight:700;color:#44403c;font-size:14px">配合比率を見る</p>
-<div style="margin-bottom:0.75rem">
-<p style="margin:0 0 4px;font-size:12px;color:#57534e">基本配合（鉢植え・室内標準）　ピートモス4：赤玉土3：パーライト2：バーミキュライト1</p>
-<div style="display:flex;height:20px;border-radius:0.375rem;overflow:hidden">
-<div style="flex:4;background:#451a03"></div>
-<div style="flex:3;background:#b45309"></div>
-<div style="flex:2;background:#cbd5e1"></div>
-<div style="flex:1;background:#eab308"></div>
-</div>
-</div>
-<div>
-<p style="margin:0 0 4px;font-size:12px;color:#57534e">テラリウム・ケース栽培（排水性強化配合）　赤玉土4：パーライト3：水苔3</p>
-<div style="display:flex;height:20px;border-radius:0.375rem;overflow:hidden">
-<div style="flex:4;background:#b45309"></div>
-<div style="flex:3;background:#cbd5e1"></div>
-<div style="flex:3;background:#4d7c0f"></div>
-</div>
-</div>
-<p style="margin:0.75rem 0 0;font-size:11px;color:#57534e"><span style="color:#451a03">■</span>ピートモス　<span style="color:#b45309">■</span>赤玉土　<span style="color:#cbd5e1">■</span>パーライト　<span style="color:#eab308">■</span>バーミキュライト　<span style="color:#4d7c0f">■</span>水苔</p>
-</div>
+<!-- illust name="pot-section" title="テラリウムの層" pot="glass" -->
+- 配合土 | 赤玉土・パーライト・水苔 | soil | 4
+- 排水層 | 軽石やハイドロボールを敷く | stone | 1
+<!-- /illust -->
 
 <div style="margin:1.5rem 0;border-left:4px solid #78716c;border-radius:0.5rem;padding:0.9rem 1.1rem;background:#fafaf9">
 <p style="margin:0;font-weight:700;color:#44403c;font-size:13px">編集部より</p>
@@ -170,6 +166,10 @@ tokyoplantsの**I'm original SOIL（tokyoplantsプレミアム培養土）**は�
 5. **植え替え後はすぐたっぷり水やり** — 乾燥させる期間を作らない
 6. **高湿度・明るい日陰で養生** — 直射日光と乾燥した風を避ける
 
+<!-- character-note character="kuro" type="warning" -->
+細い根が新しい土に伸びるまで、肥料は足さない。再開は約1ヶ月後、新しい葉が動き出してからだ。
+<!-- /character-note -->
+
 ---
 
 ## よくある失敗例
@@ -177,6 +177,10 @@ tokyoplantsの**I'm original SOIL（tokyoplantsプレミアム培養土）**は�
 ### 失敗1：他の観葉植物と同じ感覚で水やり間隔を空ける
 
 「土の表面が乾いてから水やり」を徹底すると、フィットニアでは間に合わず葉がぐったり萎れます。他の植物より早め・こまめな水やりを心がけてください。
+
+<!-- character-note character="shadee" type="tip" -->
+水やり直後の鉢を持ち上げて、重さを覚えておくといいよ。軽くなり始めたら次の水の合図。アプリの水やり記録で何日おきにあげているかを見返すと、萎れる前の間隔もつかめるね。
+<!-- /character-note -->
 
 ### 失敗2：排水性重視の配合にしてしまう
 
