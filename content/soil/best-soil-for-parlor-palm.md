@@ -3,7 +3,7 @@ image: "https://images.unsplash.com/photo-1608270691744-3bd1b5a7833f?w=1200&q=80
 title: "テーブルヤシの土は観葉植物用でOK。花用培養土は保水しすぎて避けたい"
 description: "排水性を優先すれば市販の観葉植物用の土で十分育ちます。自作するなら赤玉土5：腐葉土2：パーライト2：くん炭1が基本。花用培養土を避ける理由や植え替え手順も紹介します。"
 date: "2026-09-03"
-updated: "2026-10-27"
+updated: "2026-12-14"
 category: "soil"
 tags: ["テーブルヤシ", "用土", "配合", "初心者", "植え替え"]
 author: "tokyoplants 編集部"
@@ -60,11 +60,31 @@ amazonProducts:
 
 ### 根は細めだが過湿には弱い
 
-テーブルヤシの根はモンステラやパキラのような太い根ではなく、比較的細い根が多く伸びるタイプです。過湿環境が続くと根腐れが進みやすく、葉先が茶色く枯れ込む症状が出ることがあります。一方で、極端な乾燥にも弱く、水切れが続くと葉が黄色くパリパリに乾いてしまいます。
+テーブルヤシの根はモンステラやパキラのような太い根ではなく、比較的細い根が多く伸びるタイプです。
+
+<!-- illust name="flow" title="過湿が続くと" tone="warning" -->
+- 過湿が続く | 細い根が空気不足になる
+- 根腐れが進む | 根が黒く変色する
+- 葉先が枯れ込む | 茶色く枯れる症状が出る
+<!-- /illust -->
+
+一方で、極端な乾燥にも弱く、水切れが続くと葉が黄色くパリパリに乾いてしまいます。
+
+<!-- character-note character="shadee" type="tip" -->
+葉先が茶色くなったら、水不足と決めつけて水を増やす前に土の湿り具合を見てね。湿っているのに傷むなら、原因は過湿の側。水やりした日をGreen Collectionのお世話の記録に残しておくと、どちらに偏っていたか振り返りやすいよ。
+<!-- /character-note -->
 
 ### 成長が緩やかで根詰まりしやすい
 
-テーブルヤシは成長スピードが穏やかな反面、根が鉢の中で密に絡み合いやすい性質があります。長期間植え替えていないと根詰まりを起こし、水はけの悪化や生育不良につながります。
+テーブルヤシは成長スピードが穏やかな反面、根が鉢の中で密に絡み合いやすい性質があります。
+
+<!-- illust name="roots" title="根の状態" -->
+- 健康な根 | 細い根が土に広がる | healthy
+- 根詰まり | 長く植え替えず密に絡む | bound
+- 根腐れ | 過湿で黒く変色する | rotten
+<!-- /illust -->
+
+根詰まりは水はけの悪化や生育不良につながります。
 
 ---
 
@@ -77,7 +97,12 @@ amazonProducts:
 - 「観葉植物の土」として販売されているもので問題ない
 - 極端に保水性の高い花用培養土は避ける
 
-tokyoplantsの**I'm original SOIL（tokyoplantsプレミアム培養土）**はココチップ・日向石・パーライトなどをバランス良く配合しており、テーブルヤシが求める排水性と、室内でも清潔に使える設計を両立しています。初めての植え替えでも配合を考える必要がなく、そのまま使える手軽さも初心者向けの一鉢に適しています。[観葉植物におすすめの土をもっと見る](/soil/repotting-soil-guide)
+tokyoplantsの**I'm original SOIL（tokyoplantsプレミアム培養土）**はココチップ・日向石・蘭の発酵樹皮・ミミズ堆肥・ピートモス・パーライトを配合した有機質主体の用土で、粗めの粒で排水性を確保しています。初めての植え替えでも配合を考える必要がなく、そのまま使える手軽さも初心者向けの一鉢に適しています。[観葉植物におすすめの土をもっと見る](/soil/repotting-soil-guide)
+
+<!-- illust name="soil-grain" title="選ぶ土・避ける土" -->
+- 花用の培養土・微塵の多い土 | 保水しすぎ、水はけが悪い | fine
+- 粒状素材を含む観葉植物の土 | 赤玉土やパーライトで水が抜ける | coarse
+<!-- /illust -->
 
 **避けるべき土：**
 - 花用の培養土（保水性が高すぎる）
@@ -90,50 +115,32 @@ tokyoplantsの**I'm original SOIL（tokyoplantsプレミアム培養土）**は�
 
 ### 基本配合（室内標準）
 
-```
-赤玉土（小粒）5 ：腐葉土（またはバーク堆肥）2 ：パーライト 2 ：くん炭 1
-```
+<!-- mix title="基本配合（室内標準）　赤玉土5：腐葉土2：パーライト2：くん炭1" -->
+- 赤玉土（小粒） | 5
+- 腐葉土（またはバーク堆肥） | 2
+- パーライト | 2
+- くん炭 | 1
+<!-- /mix -->
 
 - 赤玉土を主体にして排水性と保水性のバランスを取る
 - 腐葉土は控えめにし、有機質過多による虫・カビを避ける
 - パーライトで通気性を補う
-- くん炭は根腐れ防止・抗菌に役立つ
+- くん炭を少量混ぜる配合もある
 
 ### 乾燥しやすい環境の場合
 
-```
-赤玉土（小粒）4 ：腐葉土 3 ：パーライト 2 ：くん炭 1
-```
+<!-- mix title="乾燥しやすい環境の場合　赤玉土4：腐葉土3：パーライト2：くん炭1" -->
+- 赤玉土（小粒） | 4
+- 腐葉土 | 3
+- パーライト | 2
+- くん炭 | 1
+<!-- /mix -->
 
 エアコンの風が当たりやすい場所や、乾燥しがちな冬場の管理では、腐葉土をやや増やして保水性を補います。
 
-<div style="margin:1.5rem 0;border:1px solid #d6d3d1;border-radius:1rem;padding:1rem 1.25rem;background:#fafaf9">
-<p style="margin:0 0 0.75rem;font-weight:700;color:#44403c;font-size:14px">配合比率を見る</p>
-<div style="margin-bottom:0.75rem">
-<p style="margin:0 0 4px;font-size:12px;color:#57534e">基本配合（室内標準）　赤玉土5：腐葉土2：パーライト2：くん炭1</p>
-<div style="display:flex;height:20px;border-radius:0.375rem;overflow:hidden">
-<div style="flex:5;background:#b45309"></div>
-<div style="flex:2;background:#78716c"></div>
-<div style="flex:2;background:#cbd5e1"></div>
-<div style="flex:1;background:#292524"></div>
-</div>
-</div>
-<div>
-<p style="margin:0 0 4px;font-size:12px;color:#57534e">乾燥しやすい環境の場合　赤玉土4：腐葉土3：パーライト2：くん炭1</p>
-<div style="display:flex;height:20px;border-radius:0.375rem;overflow:hidden">
-<div style="flex:4;background:#b45309"></div>
-<div style="flex:3;background:#78716c"></div>
-<div style="flex:2;background:#cbd5e1"></div>
-<div style="flex:1;background:#292524"></div>
-</div>
-</div>
-<p style="margin:0.75rem 0 0;font-size:11px;color:#57534e"><span style="color:#b45309">■</span>赤玉土　<span style="color:#78716c">■</span>腐葉土　<span style="color:#cbd5e1">■</span>パーライト　<span style="color:#292524">■</span>くん炭</p>
-</div>
-
-<div style="margin:1.5rem 0;border-left:4px solid #78716c;border-radius:0.5rem;padding:0.9rem 1.1rem;background:#fafaf9">
-<p style="margin:0;font-weight:700;color:#44403c;font-size:13px">編集部より</p>
-<p style="margin:6px 0 0;font-size:14px;color:#57534e;line-height:1.8">乾燥しやすい環境向けの配合は、腐葉土をわずかに増やして保水性を補う程度の調整です。排水性を最優先にする基本方針そのものは変えないよう意識してください。</p>
-</div>
+<!-- callout type="info" title="編集部より" -->
+乾燥しやすい環境向けの配合は、腐葉土をわずかに増やして保水性を補う程度の調整です。排水性を最優先にする基本方針そのものは変えないよう意識してください。
+<!-- /callout -->
 
 ---
 
@@ -160,6 +167,15 @@ tokyoplantsの**I'm original SOIL（tokyoplantsプレミアム培養土）**は�
 4. 一回り大きい鉢に鉢底石を敷いてから植える
 5. たっぷり水やり後、明るい日陰で1〜2週間養生する
 
+<!-- illust name="pot-section" title="植え替え後の鉢の中" -->
+- 用土 | 排水性重視の配合 | soil | 4
+- 鉢底石 | 鉢底に敷く | stone | 1
+<!-- /illust -->
+
+<!-- character-note character="kuro" type="tip" -->
+寄せ株で売られていることが多い植物だ。抜いたときに根元が分かれていたら、そこで株分けもできる。根が細いので、無理に引きはがさず手でほぐすこと。
+<!-- /character-note -->
+
 自分で配合する場合の、基本配合（赤玉土5：腐葉土2：パーライト2：くん炭1）に使う素材の例です。
 
 <!-- amazon-cards title="配合レシピの素材" -->
@@ -183,7 +199,11 @@ tokyoplantsの**I'm original SOIL（tokyoplantsプレミアム培養土）**は�
 
 ### 失敗4：大きすぎる鉢に一気に植え替える
 
-根に対して大きすぎる鉢は土が乾きにくく、過湿の原因になります。一回り大きいサイズを守りましょう。
+<!-- illust name="pot-section" title="大きすぎる鉢の中" roots="small" -->
+- 用土 | 根の届かない外側が乾きにくい | soil
+<!-- /illust -->
+
+一回り大きいサイズを守りましょう。
 
 ---
 
@@ -195,12 +215,12 @@ tokyoplantsの**I'm original SOIL（tokyoplantsプレミアム培養土）**は�
 - 成長は穏やかだが根詰まりしやすいため、2〜3年に一度は植え替える
 - 植え替えは5〜7月がベスト
 
-テーブルヤシは丈夫で初心者にも扱いやすい植物ですが、「多湿を好む」という思い込みによる水やりのしすぎが最大の落とし穴です。排水性の良い土と適切な水やりで、涼やかな葉を長く楽しんでください。
+テーブルヤシは丈夫で初心者にも扱いやすい植物ですが、「多湿を好む」という思い込みによる水やりのしすぎが大きな落とし穴です。排水性の良い土と適切な水やりで、涼やかな葉を長く楽しんでください。
 
 ---
 
 ## tokyoplantsおすすめ用土
 
-テーブルヤシの植え替えには、排水性と清潔さを両立したtokyoplantsのオリジナル用土『I'm original SOIL』がおすすめです。配合の手間なくそのまま使え、初めての植え替えにも安心です。
+テーブルヤシの植え替えには、粗めの粒で排水性を確保したtokyoplantsのオリジナル用土『I'm original SOIL』も選択肢です。配合の手間なくそのまま使え、初めての植え替えにも安心です。
 
 [I'm original SOIL を見る](https://www.tokyoplants.com/items/99620939)
