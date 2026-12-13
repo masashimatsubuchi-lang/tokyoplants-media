@@ -210,7 +210,7 @@ amazonProducts:
 | 44 | *Alocasia lauterbachiana* | (Engl.) A.Hay | — |
 | 45 | *Alocasia lecomtei* | Engl. | — |
 | 46 | *Alocasia longiloba* | Miq. | [図鑑](/species/alocasia-longiloba) |
-| 47 | *Alocasia macrorrhizos* | (L.) G.Don | — |
+| 47 | *Alocasia macrorrhizos* | (L.) G.Don | [図鑑（スティングレイ）](/species/alocasia-stingray) |
 | 48 | *Alocasia maquilingensis* | Merr. | — |
 | 49 | *Alocasia megawatiae* | Yuzammi & A.Hay | — |
 | 50 | *Alocasia melo* | A.Hay, P.C.Boyce & K.M.Wong | [図鑑](/species/alocasia-melo) |

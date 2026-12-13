@@ -308,7 +308,7 @@ function AmazonCards({
                 // 従来の images/P/{ASIN} 形式は商品によって1x1の空画像しか返さないため、
                 // 商品ページから取得した images/I/{ID} を image に入れておくこと。
                 src={p.image || `https://m.media-amazon.com/images/P/${p.asin}.01._SL200_.jpg`}
-                alt=""
+                alt={p.title}
                 className="h-[72px] w-[72px] shrink-0 rounded-lg bg-white object-contain"
                 loading="lazy"
               />
@@ -459,7 +459,7 @@ function ProductCards({
                   // eslint-disable-next-line @next/next/no-img-element
                   <img
                     src={p.image || `https://m.media-amazon.com/images/P/${p.asin}.01._SL200_.jpg`}
-                    alt=""
+                    alt={p.title}
                     className="h-[64px] w-[64px] shrink-0 rounded-lg bg-white object-contain"
                     loading="lazy"
                   />

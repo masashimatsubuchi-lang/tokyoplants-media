@@ -83,7 +83,7 @@ amazonProducts:
 - コンパクトな草姿
 - 高湿度環境を好む
 
-クワズイモ（*A. macrorrhizos*）やウッドアンウー（*A. wentii*）のような大型のアロカシアとは区別され、コレクター人気が高いグループです。各品種の学名との対応関係は[アロカシア属 全種一覧｜Kew POWO準拠の学名データベース](/research/alocasia-species-list)で整理しています。
+クワズイモ（*A. macrorrhizos*）やウッドアンウー（*A. wentii*）のような大型のアロカシアとは区別され、コレクター人気が高いグループです（人気の背景は[アロカシアの人気再燃の理由](/research/alocasia-popularity-science)で考察しています）。各品種の学名との対応関係は[アロカシア属 全種一覧｜Kew POWO準拠の学名データベース](/research/alocasia-species-list)で整理しています。
 
 ---
 
@@ -113,6 +113,8 @@ amazonProducts:
 **Black Velvet と Frydek**：黒いのがBlack Velvet、緑なのがFrydek。サイズも倍近く違います。
 **Dragon Scale と Holy Grail**：葉脈が**沈んでいる**のがDragon Scale、**盛り上がっている**のがHoly Grail。斜めから光を当てると一目瞭然です。
 <!-- /callout -->
+
+この4品種のほかに、黒緑の葉に光沢がある[アロカシア・ヴェノム](/species/alocasia-venom)も、ダークカラーのアロカシアとしてBlack Velvetと比べられることの多い品種です。
 
 ---
 

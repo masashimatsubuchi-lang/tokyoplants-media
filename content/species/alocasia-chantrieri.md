@@ -69,7 +69,7 @@ amazonProducts:
 
 ### 金属的な光沢をもつ葉
 
-1887年の原記載は葉の表面を「金属的な光沢がある（Folia supra metallice nitide）」、主脈と主な側脈を「白っぽい」と記しています。この金属光沢は交配親の*A. cuprea*から受け継いだ形質とされ、azlanii・black velvetのようなマットなベルベット質の葉とは質感が異なります。
+1887年の原記載は葉の表面を「金属的な光沢がある（Folia supra metallice nitide）」、主脈と主な側脈を「白っぽい」と記しています。この金属光沢は交配親の*A. cuprea*（[アロカシア・クプレア](/species/alocasia-cuprea)）から受け継いだ形質とされ、azlanii・black velvetのようなマットなベルベット質の葉とは質感が異なります。
 
 ### 白っぽく浮き出る葉脈
 

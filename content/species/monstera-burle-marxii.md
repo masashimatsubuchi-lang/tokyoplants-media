@@ -91,7 +91,7 @@ amazonProducts:
 
 「burle-marxii」という種小名を持つ植物は、実はかなり多い。
 
-フィロデンドロン（*Philodendron burle-marxii*）、クテナンテ（*Ctenanthe burle-marxii*）、クリプタンサス、アルカンタレア、ヘリコニアなど、複数の属に正式記載された種が存在する。
+フィロデンドロン（*Philodendron burle-marxii*）、クテナンテ（*Ctenanthe burle-marxii*、[クテナンテ・ブルレマルクシーの図鑑](/species/ctenanthe-burle-marxii)）、クリプタンサス、アルカンタレア、ヘリコニアなど、複数の属に正式記載された種が存在する。
 
 ### モンステラ属にだけは存在しない
 

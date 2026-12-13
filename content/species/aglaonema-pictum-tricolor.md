@@ -301,7 +301,7 @@ amazonProducts:
 | 葉裏に白い点・クモの巣状の糸 | ハダニ（乾燥・風通し不足） | 葉裏に微細な点。葉表に白いカスリ状の跡 | 葉裏まで水で洗い流す。湿度を上げると発生しにくくなる |
 | 葉や茎に褐色の固着物 | カイガラムシ | 動かない褐色〜白の突起。べたつきを伴う | 歯ブラシ等で物理的に除去。数が多ければ用土ごと見直す |
 
-根腐れの進行度合いと復活の手順は[根腐れの原因と復活方法](/guide/root-rot-causes-and-recovery)、植え替えの具体的な作業は[観葉植物の植え替え完全ガイド](/guide/repotting-houseplants-complete-guide)で解説しています。
+根腐れの進行度合いと復活の手順は[根腐れの原因と復活方法](/guide/root-rot-causes-and-recovery)、植え替えの具体的な作業は[観葉植物の植え替え完全ガイド](/guide/repotting-houseplants-complete-guide)で解説しています。ハダニ・カイガラムシに使える薬剤の確認方法は[アグラオネマの害虫・病気](/guide/aglaonema-pests-diseases)にまとめています。
 
 ---
 

@@ -132,7 +132,7 @@ amazonProducts:
 
 ハイポニカ液体肥料はA液・B液を規定量ずつ混合して使う2液式の水耕栽培用肥料で、★4.3・レビュー1,600件超、Amazonのカテゴリ内でベストセラー実績もある製品です。土栽培にも使えますが、真価を発揮するのはハイドロカルチャー・水耕栽培での運用です。
 
-tokyoplantsの「HYDRO MINERAL」のようにオスモコート（緩効性肥料）配合の培地を使っている場合は8〜9ヶ月ほど追加施肥が不要ですが、それ以降や無機培地のみで管理している場合は、ハイポニカのような水耕専用液肥での追肥を検討してください。
+tokyoplantsの「HYDRO MINERAL」のようにオスモコート（緩効性肥料）配合の培地を使っている場合は8〜9ヶ月ほど追加施肥が不要ですが、それ以降や無機培地のみで管理している場合は、ハイポニカのような水耕専用液肥での追肥を検討してください。ハイドロ向けの液肥を複数製品で比べたい場合は[ハイドロカルチャー用肥料おすすめ比較](/review/hydroculture-fertilizer-products-comparison)にまとめています。
 
 [HYDRO MINERAL 2L を見る](https://www.tokyoplants.com/items/142692278) ｜ [アロカシアをハイドロカルチャーで育てる方法](https://media.tokyoplants.com/guide/alocasia-hydroculture)
 

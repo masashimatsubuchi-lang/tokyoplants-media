@@ -147,4 +147,4 @@ SNSやウェブの情報は速く広いですが、系統立てて学ぶ・品�
 | コーデックス専門の情報が欲しい | ④ 多肉植物&コーデックスGuideBook |
 | 育て方の丁寧な解説書が欲しい | ⑤ 決定版 よくわかる観葉植物 |
 
-ビザールプランツ専門誌 **INDOOR JUNGLE** シリーズについては、[別記事で全号を詳しく解説しています](/review/indoor-jungle-magazine-review)。
+ビザールプランツ専門誌 **INDOOR JUNGLE** シリーズについては、[別記事で全号を詳しく解説しています](/review/indoor-jungle-magazine-review)。インテリア向けの本やエッセイまで含めて選びたい場合は[植物好きにおすすめの本5選](/research/plant-books-recommended)も参考にしてください。

@@ -101,7 +101,7 @@ PlantCam は窓に貼って植物を撮り続ける、植物のために作ら�
 
 就眠運動のしくみは「[カラテア・マランタの葉が閉じる『就眠運動』のしくみ](/research/prayer-plant-nyctinasty-science)」で解説しています。
 
-被写体には、動きのわかりやすいマランタ（「[マランタとカラテアの違い](/species/maranta-leuconeura)」）や、夜に葉を閉じるエバーフレッシュ（「[エバーフレッシュの土の選び方](/soil/best-soil-for-everfresh)」）も向いています。
+被写体には、動きのわかりやすいマランタ（「[マランタとカラテアの違い](/species/maranta-leuconeura)」）や、夜に葉を閉じるエバーフレッシュ（「[エバーフレッシュの土の選び方](/soil/best-soil-for-everfresh)」「[エバーフレッシュの就眠運動と育て方](/species/cojoba-arborea-everfresh)」）も向いています。
 
 ### 夜は撮らない（暗いコマがちらつきの原因）
 

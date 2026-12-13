@@ -309,4 +309,4 @@ tokyoplantsの「I'm original SOIL（tokyoplantsプレミアム培養土）」�
 
 誕生日は「持ち物を1つ増やす日」でもあります。植物好きの部屋でいちばん貴重なのはスペースです。そこを圧迫せずに日常へ入り込めるものを選べれば、それが最良のプレゼントになります。
 
-関連記事：[観葉植物好きへのギフトアイデア](/research/houseplant-lover-gift-ideas)／[引っ越し祝いに贈る植物ギフト](/research/hikkoshi-iwai-plant-lover-gift)／[1万円以上のプレミアム植物ギフト](/research/premium-plant-gift-over-10000)
+関連記事：[観葉植物好きへのギフトアイデア](/research/houseplant-lover-gift-ideas)／[引っ越し祝いに贈る植物ギフト](/research/hikkoshi-iwai-plant-lover-gift)／[1万円以上のプレミアム植物ギフト](/research/premium-plant-gift-over-10000)／[母の日 植物好きな母へのギフト](/research/mothers-day-gift-plant-lover)

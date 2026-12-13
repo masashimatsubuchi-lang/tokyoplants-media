@@ -129,7 +129,7 @@ amazonProducts:
 
 ブラックベルベットを含む小型で葉の質感や色彩が際立つアロカシアのグループは、園芸的に「ジュエル・アロカシア（Jewel Alocasia）」と呼ばれる。宝石のように小さく美しいことに由来する通称で、分類学上の正式な区分ではない。
 
-[ドラゴンスケール](/species/alocasia-dragon-scale)、[シルバードラゴン](/species/alocasia-silver-dragon)、[メロ](/species/alocasia-melo)、クプレアなどが同グループに含まれることが多い。グループ全体の性格の違いは[ジュエルアロカシアの種類比較](/guide/jewel-alocasia-types-comparison)にまとめている。
+[ドラゴンスケール](/species/alocasia-dragon-scale)、[シルバードラゴン](/species/alocasia-silver-dragon)、[メロ](/species/alocasia-melo)、[クプレア（レッドシークレット）](/species/alocasia-cuprea)などが同グループに含まれることが多い。グループ全体の性格の違いは[ジュエルアロカシアの種類比較](/guide/jewel-alocasia-types-comparison)にまとめている。
 
 ---
 
@@ -144,7 +144,7 @@ amazonProducts:
 | [シルバードラゴン](/species/alocasia-silver-dragon)<br>*A. baginda* 'Silver Dragon' | シルバーがかった淡い色 | ドラゴンスケールと同様の深い凹凸 | ドラゴンスケールに近い | 光量をやや多く必要とする。葉色は本種とほぼ正反対 |
 | [フライデック](/species/alocasia-frydek)<br>*A. micholitziana* 'Frydek' | 濃い緑（黒ではない） | ベルベット質だが黒くはない | 40〜60cm | 根量が多く過湿にやや強い。鉢も水量も一段大きくなる |
 
-ブラックベルベットとシルバードラゴンは「黒と銀」で真逆の色世界を持つため、コレクションとして並べて飾る愛好家が多い。
+ブラックベルベットとシルバードラゴンは「黒と銀」で真逆の色世界を持つため、コレクションとして並べて飾る愛好家が多い。*A. reginula* とメロの交配という説がある（交配親は未確認）[アロカシア・マハラニ](/species/alocasia-maharani)も、本種より大きい暗色系として比べられることが多い。
 
 ---
 
