@@ -232,7 +232,7 @@ tokyoplants が独自配合した『I'm original SOIL』は、排水性と保水
 
 柄まですべてステンレス製で錆びにくく、耐久性を重視する人に向いています。評価★4.4・レビュー361件（確認済み）。大鉢の植え替えなど、一度に多くの土を扱う場面で扱いやすいサイズです。
 
-ガーデニング用の大きなスコップは室内作業には向きません。上記のような小〜中型スコップや、100均の小型スコップが室内での植え替えには使いやすいです。
+ガーデニング用の大きなスコップは室内作業には向きません。上記のような小〜中型スコップや、100均の小型スコップが室内での植え替えには使いやすいです。鉢のサイズや用土の粒の大きさ別の選び方は[移植ゴテ・スコップのおすすめ比較](/review/potting-trowel-scoop-comparison)で詳しく比べています。
 
 ---
 
@@ -262,6 +262,7 @@ tokyoplants が独自配合した『I'm original SOIL』は、排水性と保水
 
 - 先端のノズルが細かく（シャワータイプ）、やさしく水をかけられるもの
 - 室内用なら容量1〜2Lの小型タイプが扱いやすい
+- ノズルの長さ・容量・素材の違いは[観葉植物用じょうろのおすすめ比較](/review/watering-can-comparison)で詳しく解説しています
 
 <div style="margin:1.5rem 0;border:1px solid #fbbf24;border-radius:1rem;overflow:hidden;background:linear-gradient(135deg,#fffbeb,#fff)">
 <a href="https://www.amazon.co.jp/dp/B09HQP851S?tag=tokyoplants0f-22" target="_blank" rel="sponsored noopener noreferrer" style="display:flex;align-items:center;gap:1rem;padding:1rem 1.25rem;text-decoration:none;color:inherit">

@@ -140,6 +140,7 @@ amazonProducts:
 | クリスプラント | *Alocasia sanderiana* | 受理種そのもの（78番） | 確定 | [図鑑](/species/alocasia-sanderiana) |
 | ロンギロバ | *Alocasia longiloba* | 受理種そのもの（46番） | 確定 | [図鑑](/species/alocasia-longiloba) |
 | ウェンティ | *Alocasia wentii* | 受理種そのもの（88番） | 確定 | [図鑑](/species/alocasia-wentii) |
+| ジャックリン | *Alocasia tandurusa* | 受理種そのもの（85番）。流通名が先に広まり、のちに新種として記載された | 確定 | [ジャックリンの図鑑](/species/alocasia-jacklyn) |
 | ノビリス | *Alocasia sanderiana* 'Nobilis' | 1895年にAndréが*A. sanderiana* var. *nobilis*として記載した変種に由来する選抜品種 | 確定（独立種ではない） | [図鑑](/species/alocasia-nobillis) |
 | チャントリエリ | *Alocasia* × *chantrieri* André | POWOに登録済みの交配種（1887年、フランス） | 確定（交配種） | [図鑑](/species/alocasia-chantrieri) |
 | アマゾニカ（'Polly'含む） | *Alocasia* × *amazonica* | 交配種 | 交配親は未確定（*A. longiloba* × *A. sanderiana* が有力説） | [図鑑](/species/alocasia-amazonica) |
