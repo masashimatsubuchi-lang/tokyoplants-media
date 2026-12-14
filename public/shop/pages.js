@@ -1215,6 +1215,44 @@
   // SISHICRAFT 31（3番目に置いて最多）・タオル 17（最後に置いて）。Sen は先頭で18クリックだが購入0、土は2番目で5クリック（冬は売れにくい）。
   // 暗いカード（select・soil）は3番目と6番目
   var PICK_ORDER = ['towel', 'sishi', 'select', 'sen', 'socks', 'soil'];
+  // NEW 欄（2026-12-14 オーナー指示「新着植物の概念を変えよう」）。テーマがTOPに渡す商品は一部だけで、販売中の植物が6株しか出ず
+  // PC の4列で2マス空いていた。media の /api/shop-new（在庫ありの植物を新しい出品順）で並べ直す。PC は最大8株（4列×2段）、
+  // スマホは今まで通り2列×3段（6株）。どちらも行末に空きマスを作らない。取れなければテーマの並びのまま空きだけ詰める。
+  function newGridStyle(pcN, cols) {
+    var st = document.createElement('style');
+    st.textContent = '@media (min-width:768px){.tp-new{grid-template-columns:repeat(' + cols + ',1fr)!important}.tp-new-item.tp-new-pcx{display:none!important}}' +
+      '@media (max-width:767px){.tp-new-item.is-x{display:none!important}}';
+    document.head.appendChild(st);
+  }
+  function newGridFit(items) {
+    var n = items.length; if (!n) return;
+    var pcN = n >= 8 ? 8 : (n >= 4 ? 4 : n);
+    var spN = Math.min(n, 6); if (spN > 1 && spN % 2) spN--;
+    items.forEach(function (a, i) { a.classList.toggle('tp-new-pcx', i >= pcN); a.classList.toggle('is-x', i >= spN); });
+    newGridStyle(pcN, Math.min(pcN, 4));
+  }
+  function newGrid() {
+    var grid = document.querySelector('.tp-new'); if (!grid || grid.dataset.tpNew) return;
+    grid.dataset.tpNew = '1';
+    var fallback = function (t) {
+      var shown = [].slice.call(grid.querySelectorAll('.tp-new-item.is-shown'));
+      if (!shown.length && t < 30) return setTimeout(function () { fallback(t + 1); }, 100);
+      newGridFit(shown);
+    };
+    fetch(MEDIA + '/api/shop-new?limit=8').then(function (r) { return r.ok ? r.json() : null; }).then(function (d) {
+      var items = d && d.items;
+      if (!items || items.length < 4) return fallback(0);
+      grid.innerHTML = items.map(function (it) {
+        var img = it.image ? it.image.replace(/\?.*$/, '') + '?imformat=generic&q=85&im=Resize,width=640,type=normal' : '';
+        var nm = esc(it.name).replace(/"/g, '&quot;');
+        return '<a class="tp-new-item is-shown" href="/items/' + it.id + '" data-title="' + nm + '">' +
+          (img ? '<img src="' + esc(img).replace(/"/g, '&quot;') + '" alt="' + nm + '" loading="lazy">' : '') +
+          '<p class="tp-new-name">' + esc(it.name) + '</p><p class="tp-new-price">¥' + Number(it.price || 0).toLocaleString('ja-JP') + '</p></a>';
+      }).join('');
+      newGridFit([].slice.call(grid.querySelectorAll('.tp-new-item')));
+    }).catch(function () { fallback(0); });
+  }
+
   // STORE のアイコン列の並び（2026-12-12 売上とクリックで並べ替え。オーナー依頼）。11/12〜12/11 のクリックは Plants 118・タオル 53・
   // ラグ 41・靴下 26・SISHICRAFT 23・MOCHI 13・Gift Set 12・HYDRO 11・Sen 11・SOIL 8。売上はタオル・植物・SISHICRAFT の順。
   // スマホは横スクロールで最初の4つほどしか見えないので、売れる商品と12月のギフトを前に。ここに無いアイコンは後ろに残る
@@ -2435,7 +2473,7 @@
 
   function run() {
     menuPots();
-    if (path === '/') { pickSocks(); pickSishi(); pickSen(); collSen(); collGift(); iconOrder(); pickOrder(); topClickTracking(); }
+    if (path === '/') { pickSocks(); pickSishi(); pickSen(); collSen(); collGift(); iconOrder(); pickOrder(); newGrid(); topClickTracking(); }
     var style = document.createElement('style');
     style.id = 'tp-pages-css';
     style.textContent = CSS;
