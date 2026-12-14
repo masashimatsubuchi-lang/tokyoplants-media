@@ -14,7 +14,6 @@ tags:
 author: "tokyoplants 編集部"
 relatedSlugs:
   - "guide/pothos-care"
-  - "species/pothos-epipremnum-aureum"
   - "species/tradescantia-zebrina"
   - "soil/best-soil-for-pothos"
   - "soil/best-soil-for-tradescantia"
@@ -175,4 +174,4 @@ baseProducts:
 
 → 関連商品リンク: [観葉植物の土『 I'm original SOIL（tokyoplantsプレミアム培養土） 』](https://www.tokyoplants.com/items/99620939)
 
-→ 関連記事: [ポトスの育て方｜置き場所・水やり・増やし方](/guide/pothos-care)｜[ポトス（エピプレムナム）｜品種・育て方・飾り方まで徹底解説](/species/pothos-epipremnum-aureum)｜[トラデスカンティア・ゼブリナの育て方](/species/tradescantia-zebrina)
+→ 関連記事: [ポトスの育て方｜置き場所・水やり・増やし方](/guide/pothos-care)｜[ポトス（エピプレムナム）｜品種・育て方・飾り方まで徹底解説](/guide/pothos-care)｜[トラデスカンティア・ゼブリナの育て方](/species/tradescantia-zebrina)

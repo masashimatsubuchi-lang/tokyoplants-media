@@ -8,7 +8,6 @@ category: "soil"
 tags: ["キノコ", "用土", "腐生菌"]
 author: "tokyoplants 編集部"
 relatedSlugs:
-  - "soil/bugs-in-houseplant-soil"
   - "soil/mold-on-houseplant-soil"
   - "guide/types-of-soil-bugs-comparison"
   - "soil/when-to-replace-soil"
@@ -33,7 +32,7 @@ amazonProducts:
 
 ある朝、観葉植物の鉢を見たら、土から小さなキノコがニョキッと生えていた。「植物が病気になったのでは」「土が腐っているのでは」と驚いて検索する方は少なくありません。
 
-**先にお伝えしたいのは、この記事は「キノコバエ」という小さな虫についての記事ではないということです。** 「観葉植物 きのこ」で検索すると、コバエやキノコバエに関する記事がヒットすることがありますが、それらは虫の話であり、この記事で扱うのは土から生える本物のキノコ（菌類の子実体）についてです。キノコバエをお探しの方は「[観葉植物の土に虫が湧く原因と対策](/soil/bugs-in-houseplant-soil)」「[コバエ・キノコバエ・トビムシの違いと土別対策](/guide/types-of-soil-bugs-comparison)」をご覧ください。
+**先にお伝えしたいのは、この記事は「キノコバエ」という小さな虫についての記事ではないということです。** 「観葉植物 きのこ」で検索すると、コバエやキノコバエに関する記事がヒットすることがありますが、それらは虫の話であり、この記事で扱うのは土から生える本物のキノコ（菌類の子実体）についてです。キノコバエをお探しの方は「[観葉植物の土に虫が湧く原因と対策](/guide/types-of-soil-bugs-comparison)」「[コバエ・キノコバエ・トビムシの違いと土別対策](/guide/types-of-soil-bugs-comparison)」をご覧ください。
 
 それでは、本物のキノコについて、正体・原因・植物への影響・対処法まで詳しく解説します。
 
@@ -145,7 +144,7 @@ amazonProducts:
 
 両方が同時に発生することもありますが、原因（有機質＋過湿）が共通しているだけで、正体はまったく異なる生物である点を押さえておきましょう。
 
-キノコバエの詳しい見分け方・駆除方法は「[観葉植物の土に虫が湧く原因と対策](/soil/bugs-in-houseplant-soil)」「[コバエ・キノコバエ・トビムシの違いと土別対策](/guide/types-of-soil-bugs-comparison)」で詳しく解説しています。
+キノコバエの詳しい見分け方・駆除方法は「[観葉植物の土に虫が湧く原因と対策](/guide/types-of-soil-bugs-comparison)」「[コバエ・キノコバエ・トビムシの違いと土別対策](/guide/types-of-soil-bugs-comparison)」で詳しく解説しています。
 
 ---
 
@@ -171,4 +170,4 @@ amazonProducts:
 
 植え替えを機に古い土を新しくしたい方は、水はけと通気性を考えた[観葉植物の土『 I'm original SOIL（tokyoplantsプレミアム培養土） 』](https://www.tokyoplants.com/items/99620939)への入れ替えも選択肢の一つです。
 
-キノコバエなど土に発生する虫との違いをさらに詳しく知りたい方は、「[観葉植物の土に虫が湧く原因と対策](/soil/bugs-in-houseplant-soil)」「[コバエ・キノコバエ・トビムシの違いと土別対策](/guide/types-of-soil-bugs-comparison)」もあわせてご覧ください。カビとの見分け方は「[観葉植物の土にカビが生える原因と対策](/soil/mold-on-houseplant-soil)」で解説しています。
+キノコバエなど土に発生する虫との違いをさらに詳しく知りたい方は、「[観葉植物の土に虫が湧く原因と対策](/guide/types-of-soil-bugs-comparison)」「[コバエ・キノコバエ・トビムシの違いと土別対策](/guide/types-of-soil-bugs-comparison)」もあわせてご覧ください。カビとの見分け方は「[観葉植物の土にカビが生える原因と対策](/soil/mold-on-houseplant-soil)」で解説しています。

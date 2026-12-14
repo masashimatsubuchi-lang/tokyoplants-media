@@ -8,7 +8,6 @@ category: "review"
 tags: ["肥料", "液体肥料", "観葉植物", "ハイドロカルチャー", "製品比較"]
 author: "tokyoplants 編集部"
 relatedSlugs:
-  - "guide/houseplant-fertilizer-calendar"
   - "research/houseplant-fertilizer-guide"
   - "guide/repotting-houseplants-complete-guide"
   - "guide/alocasia-hydroculture"
@@ -37,7 +36,7 @@ amazonProducts:
 
 観葉植物の肥料は「ハイポネックス」「マグァンプK」「プロミック」など似たような名前の製品が多く、園芸店やAmazonの棚を見ても「結局どれを買えばいいのか」で迷う人が多いテーマです。この記事では、施肥の「時期・頻度」ではなく**「どの製品を選ぶか」**に絞って、評価・レビュー数が確認できる肥料製品をタイプ別に比較します。
 
-なお、施肥の**時期・カレンダー**（いつ与える／止めるか）を先に知りたい方は[観葉植物の肥料カレンダー完全版](https://media.tokyoplants.com/guide/houseplant-fertilizer-calendar)を、N・P・Kの役割など**肥料の基礎知識**から体系的に理解したい方は[観葉植物の肥料｜N・P・Kの役割から与え方まで徹底解説](https://media.tokyoplants.com/research/houseplant-fertilizer-guide)をあわせてご覧ください。本記事はそれらを読んだ上で「実際に何を買うか」を決めるための製品比較に特化しています。
+なお、施肥の**時期・カレンダー**（いつ与える／止めるか）を先に知りたい方は[観葉植物の肥料カレンダー完全版](/research/houseplant-fertilizer-guide)を、N・P・Kの役割など**肥料の基礎知識**から体系的に理解したい方は[観葉植物の肥料｜N・P・Kの役割から与え方まで徹底解説](https://media.tokyoplants.com/research/houseplant-fertilizer-guide)をあわせてご覧ください。本記事はそれらを読んだ上で「実際に何を買うか」を決めるための製品比較に特化しています。
 
 ## 結論：タイプで選べば失敗しない
 
@@ -177,7 +176,7 @@ tokyoplantsの「HYDRO MINERAL」のようにオスモコート（緩効性肥�
 - **手間を減らしたい追肥** → プロミック 観葉植物用
 - **ハイドロカルチャー・水耕栽培** → ハイポニカ液体肥料
 
-製品選びと合わせて、施肥の時期（成長期に与え、休眠期は止める）を守ることも同じくらい重要です。詳しい施肥スケジュールは[観葉植物の肥料カレンダー完全版](https://media.tokyoplants.com/guide/houseplant-fertilizer-calendar)、N・P・Kの基礎から学びたい方は[観葉植物の肥料｜N・P・Kの役割から与え方まで徹底解説](https://media.tokyoplants.com/research/houseplant-fertilizer-guide)をあわせてご覧ください。
+製品選びと合わせて、施肥の時期（成長期に与え、休眠期は止める）を守ることも同じくらい重要です。詳しい施肥スケジュールは[観葉植物の肥料カレンダー完全版](/research/houseplant-fertilizer-guide)、N・P・Kの基礎から学びたい方は[観葉植物の肥料｜N・P・Kの役割から与え方まで徹底解説](https://media.tokyoplants.com/research/houseplant-fertilizer-guide)をあわせてご覧ください。
 
 肥料と同じくらい、根が健全に働ける土台（用土）も重要です。植え替え時にはtokyoplantsのオリジナル用土『I'm original SOIL（tokyoplantsプレミアム培養土）』、ハイドロカルチャーへの移行には『HYDRO MINERAL』もあわせてご検討ください。
 

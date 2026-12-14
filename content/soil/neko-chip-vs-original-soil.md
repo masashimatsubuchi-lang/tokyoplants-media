@@ -13,7 +13,7 @@ relatedSlugs:
   - "soil/lava-rock-for-houseplants"
   - "soil/how-to-mix-soil-for-houseplants"
   - "soil/commercial-soil-ingredients"
-  - "soil/bugs-in-houseplant-soil"
+  - "guide/types-of-soil-bugs-comparison"
   - "soil/mold-on-houseplant-soil"
   - "guide/repotting-houseplants-complete-guide"
   - "guide/winter-watering-houseplants"
@@ -492,7 +492,7 @@ I'm original SOILは、tokyoplantsが自社で管理・販売している観葉�
 
 つまり「ねこチップ＝虫ゼロ保証」ではなく、「虫の餌になりやすい未分解の有機質を減らし、通気性を高めることで発生リスクを下げる」というのが正確な理解です。
 
-土に虫が湧く仕組みと対策については[観葉植物の土に虫が湧く原因と対策](/soil/bugs-in-houseplant-soil)で詳しく解説しています。
+土に虫が湧く仕組みと対策については[観葉植物の土に虫が湧く原因と対策](/guide/types-of-soil-bugs-comparison)で詳しく解説しています。
 
 ### Q. ねこチップは根腐れ対策になる？
 

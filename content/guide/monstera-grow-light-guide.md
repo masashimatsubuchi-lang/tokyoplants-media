@@ -16,7 +16,6 @@ relatedSlugs:
   - "review/plant-light-review"
   - "research/houseplant-grow-light-guide"
   - "guide/monstera-winter-care"
-  - "species/monstera-deliciosa"
   - "species/monstera-albo-variegata"
   - "species/monstera-thai-constellation"
 baseProducts:
@@ -81,7 +80,7 @@ amazonProducts:
 - オブリクア | 150-250 | 薄い葉に強光は注意
 <!-- /illust -->
 
-緑一色の[デリシオーサ（原種）](/species/monstera-deliciosa)は幅が広く、斑入りの[アルボ・バリエガータ](/species/monstera-albo-variegata)や[タイコンステレーション](/species/monstera-thai-constellation)は一段高い範囲が目安です。
+緑一色の[デリシオーサ（原種）](/guide/monstera-care)は幅が広く、斑入りの[アルボ・バリエガータ](/species/monstera-albo-variegata)や[タイコンステレーション](/species/monstera-thai-constellation)は一段高い範囲が目安です。
 
 <!-- character-note character="shadee" type="point" -->
 同じ「モンステラ」でも品種によって必要な光量にはかなり幅があるんだ。図の数字はあくまで目安だから、まずは低めの数値から試して、葉の反応を見ながら少しずつ光を強くしていくのが安全だよ。

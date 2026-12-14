@@ -11,7 +11,6 @@ relatedSlugs:
   - "soil/kunzan-for-houseplants"
   - "soil/repotting-soil-guide"
   - "soil/how-to-mix-soil-for-houseplants"
-  - "species/pothos-epipremnum-aureum"
   - "guide/pothos-care"
   - "guide/repotting-houseplants-complete-guide"
 baseProducts:
@@ -313,7 +312,7 @@ tokyoplantsの『 I'm original SOIL（tokyoplantsプレミアム培養土） 』
 - [観葉植物の土『 I'm original SOIL（tokyoplantsプレミアム培養土） 』](https://www.tokyoplants.com/items/99620939)
 
 → 関連記事
-- [ポトス（エピプレムナム）｜品種・育て方・飾り方](/species/pothos-epipremnum-aureum)
+- [ポトス（エピプレムナム）｜品種・育て方・飾り方](/guide/pothos-care)
 - [ポトスの育て方｜置き場所・水やり・増やし方](/guide/pothos-care)
 - [観葉植物の土おすすめ7選](/soil/repotting-soil-guide)
 - [観葉植物の植え替え完全ガイド](/guide/repotting-houseplants-complete-guide)

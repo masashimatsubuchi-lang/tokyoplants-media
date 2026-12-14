@@ -9,7 +9,7 @@ tags: ["レビュー"]
 author: "tokyoplants 編集部"
 relatedSlugs:
   - "soil/mold-on-houseplant-soil"
-  - "soil/bugs-in-houseplant-soil"
+  - "guide/types-of-soil-bugs-comparison"
   - "review/plant-light-review"
   - "review/switchbot-humidity-control-houseplants"
 baseProducts:

@@ -50,8 +50,6 @@ siblings:
     role: "冬越し"
   - slug: "guide/monstera-repotting-guide"
     role: "植え替え"
-  - slug: "species/monstera-deliciosa"
-    role: "図鑑・品種情報"
   - slug: "review/monstera-online-shop-comparison"
     role: "通販で買う"
 ---
@@ -88,7 +86,7 @@ siblings:
 
 ### 10℃と5℃、2つの温度ラインの意味
 
-モンステラの生育適温は20〜30℃で、[モンステラ・デリシオーサの図鑑記事](/species/monstera-deliciosa)にある通り、5℃以下で組織に障害が出ます。
+モンステラの生育適温は20〜30℃で、[モンステラ・デリシオーサの図鑑記事](/guide/monstera-care)にある通り、5℃以下で組織に障害が出ます。
 
 <!-- illust name="range" title="冬の温度ライン" unit="℃" min="0" max="30" step="5" color="blue" target="20-30" target-label="生育適温" -->
 - 緑葉種 | 5/10+ | デリシオーサなど

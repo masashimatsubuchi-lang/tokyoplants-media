@@ -10,7 +10,6 @@ author: "tokyoplants 編集部"
 relatedSlugs:
   - "guide/pothos-care"
   - "guide/rooting-failure-common-causes"
-  - "species/pothos-epipremnum-aureum"
   - "soil/best-soil-for-pothos"
   - "guide/root-rot-causes-and-recovery"
   - "review/propagation-station-glass-vase-comparison"

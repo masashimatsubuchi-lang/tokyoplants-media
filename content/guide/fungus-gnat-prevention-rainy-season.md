@@ -9,7 +9,7 @@ tags: ["コバエ", "梅雨", "害虫", "害虫対策"]
 author: "tokyoplants 編集部"
 relatedSlugs:
   - "guide/rainy-season-houseplant-care"
-  - "soil/bugs-in-houseplant-soil"
+  - "guide/types-of-soil-bugs-comparison"
   - "soil/repotting-soil-guide"
   - "review/fungus-gnat-control-products-comparison"
 baseProducts:

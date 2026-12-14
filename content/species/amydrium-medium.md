@@ -11,7 +11,6 @@ genus: "amydrium"
 relatedSlugs:
   - "species/rhaphidophora-tetrasperma"
   - "species/monstera-adansonii"
-  - "species/monstera-deliciosa"
   - "guide/monstera-care"
   - "soil/sphagnum-moss-recommended"
 baseProducts:
@@ -89,7 +88,7 @@ amazonProducts:
 
 ## 近縁種との比較
 
-| 特徴 | アミドリウム・メディウム | [モンステラ・デリシオサ](/species/monstera-deliciosa) | [ラフィドフォーラ・テトラスペルマ](/species/rhaphidophora-tetrasperma) | エピプレムナム・ピナタム |
+| 特徴 | アミドリウム・メディウム | [モンステラ・デリシオサ](/guide/monstera-care) | [ラフィドフォーラ・テトラスペルマ](/species/rhaphidophora-tetrasperma) | エピプレムナム・ピナタム |
 |------|------|------|------|------|
 | 成熟葉の穴 | あり（深い切れ込み＋穴） | あり（大型の穴） | 切れ込みのみ | 切れ込み＋穴 |
 | 成熟葉サイズ | 30〜50 cm | 60 cm以上 | 15〜25 cm | 30〜60 cm |
@@ -265,6 +264,6 @@ amazonProducts:
 2. **着生植物としての根の性質を理解し、過湿を避ける**ことが長期維持の最大のポイントです。保水性を足す方向の配合変更は、この植物では逆効果になりやすいので注意してください。
 3. **成熟には6か月〜2年かかります。**光・支柱・湿度・温度を固定して待つことが、結果的にいちばん早い方法です。
 
-同じモンステラ族の植物は[モンステラ・デリシオサ](/species/monstera-deliciosa)・[モンステラ・アダンソニー](/species/monstera-adansonii)・[ラフィドフォーラ・テトラスペルマ](/species/rhaphidophora-tetrasperma)でも解説しています。着生栽培に使う水苔の選び方は[水苔のおすすめと選び方](/soil/sphagnum-moss-recommended)を参考にしてください。
+同じモンステラ族の植物は[モンステラ・デリシオサ](/guide/monstera-care)・[モンステラ・アダンソニー](/species/monstera-adansonii)・[ラフィドフォーラ・テトラスペルマ](/species/rhaphidophora-tetrasperma)でも解説しています。着生栽培に使う水苔の選び方は[水苔のおすすめと選び方](/soil/sphagnum-moss-recommended)を参考にしてください。
 
 株を探している方は、[tokyoplantsのすべての植物一覧](https://www.tokyoplants.com/categories/6382090)からご覧いただけます。

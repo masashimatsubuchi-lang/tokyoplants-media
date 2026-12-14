@@ -13,7 +13,6 @@ relatedSlugs:
   - "species/monstera-adansonii"
   - "species/genus-monstera"
   - "guide/monstera-care"
-  - "species/monstera-deliciosa"
   - "guide/monstera-repotting-guide"
   - "soil/best-soil-for-monstera"
 baseProducts:
@@ -264,7 +263,7 @@ tokyoplants でも入荷時に限定で取り扱っているが、在庫は安�
 | 希少性 | 非常に高い | 高い | 中程度 | 低〜中 |
 | 難易度 | ★★★☆☆ | ★★★☆☆ | ★★★☆☆ | ★★☆☆☆ |
 
-モンステラの代表種である[デリシオーサ](/species/monstera-deliciosa)と比べても、フレームの切れ込みは不規則さが際立つ。
+モンステラの代表種である[デリシオーサ](/guide/monstera-care)と比べても、フレームの切れ込みは不規則さが際立つ。
 
 ## 肥料・植え替え
 

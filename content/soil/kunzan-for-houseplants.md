@@ -13,7 +13,7 @@ relatedSlugs:
   - "soil/soil-ph-adjustment"
   - "soil/akadama-ratio-for-houseplants"
   - "soil/neko-chip-vs-original-soil"
-  - "soil/bugs-in-houseplant-soil"
+  - "guide/types-of-soil-bugs-comparison"
   - "soil/best-soil-for-alocasia"
   - "guide/repotting-houseplants-complete-guide"
 baseProducts:
@@ -371,7 +371,7 @@ amazonProducts:
 
 ### Q. くん炭を使うと虫が減りますか？
 
-**A.** くん炭自体に抗菌・脱臭効果はありますが、コバエなどの虫の発生を直接防ぐ効果は限定的です。虫の発生を根本から抑えたい場合は、有機質の少ない無機質中心の配合にすることが重要です。詳しくは[観葉植物の土に虫が湧く原因と対策](/soil/bugs-in-houseplant-soil)を参照してください。
+**A.** くん炭自体に抗菌・脱臭効果はありますが、コバエなどの虫の発生を直接防ぐ効果は限定的です。虫の発生を根本から抑えたい場合は、有機質の少ない無機質中心の配合にすることが重要です。詳しくは[観葉植物の土に虫が湧く原因と対策](/guide/types-of-soil-bugs-comparison)を参照してください。
 
 ---
 

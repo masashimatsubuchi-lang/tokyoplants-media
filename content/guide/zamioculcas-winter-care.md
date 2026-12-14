@@ -10,7 +10,7 @@ author: "tokyoplants 編集部"
 relatedSlugs:
   - "guide/zamioculcas-care-guide"
   - "species/zamioculcas-zamiifolia"
-  - "species/zamioculcas-raven"
+  - "research/zamioculcas-raven-color-science"
   - "guide/zamioculcas-repotting-signs"
   - "soil/best-soil-for-zamioculcas"
   - "guide/root-rot-causes-and-recovery"
@@ -77,7 +77,7 @@ amazonProducts:
 - 葉柄が根元から倒れる | 付け根がやわらかくなる
 <!-- /illust -->
 
-数値は[観葉植物の耐寒性ランキング](/guide/winter-hardiness-ranking-houseplants)、[ザミオクルカスの図鑑](/species/zamioculcas-zamiifolia)と揃えています。黒葉品種の[レイブン](/species/zamioculcas-raven)も同じく最低10℃以上が目安です。
+数値は[観葉植物の耐寒性ランキング](/guide/winter-hardiness-ranking-houseplants)、[ザミオクルカスの図鑑](/species/zamioculcas-zamiifolia)と揃えています。黒葉品種の[レイブン](/research/zamioculcas-raven-color-science)も同じく最低10℃以上が目安です。
 
 ### 冬の置き場所
 

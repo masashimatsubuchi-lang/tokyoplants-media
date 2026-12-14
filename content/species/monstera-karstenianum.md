@@ -11,7 +11,6 @@ genus: "monstera"
 relatedSlugs:
   - "species/genus-monstera"
   - "species/monstera-adansonii"
-  - "species/monstera-deliciosa"
   - "guide/monstera-care"
   - "guide/monstera-hydroculture"
 baseProducts:

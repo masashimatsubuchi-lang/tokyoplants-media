@@ -8,7 +8,6 @@ category: "soil"
 tags: ["ウンベラータ", "用土", "植え替え", "フィカス", "おすすめ"]
 author: "tokyoplants 編集部"
 relatedSlugs:
-  - "guide/umbellata-care"
   - "guide/umbellata-repotting-guide"
   - "soil/repotting-soil-guide"
   - "species/ficus-umbellata"
@@ -23,8 +22,6 @@ baseProducts:
     url: "https://www.tokyoplants.com/items/99620939"
     price: "¥1,200〜"
 siblings:
-  - slug: "guide/umbellata-care"
-    role: "育て方の実務"
   - slug: "guide/umbellata-winter-care"
     role: "冬越し"
   - slug: "species/ficus-umbellata"
@@ -311,7 +308,7 @@ tokyoplants の I'm original SOIL のように排水性と適度な保水性を�
 
 根腐れの場合は速やかに排水性の高い新しい土に植え替えます。季節的な落葉（特に冬の気温低下時）は一時的なものが多いため、落葉のタイミングや量も確認してみてください。
 
-寒さ・水切れ・環境変化・自然な入れ替わりなど土以外の原因の見分け方は[ウンベラータの育て方｜葉が落ちる原因と対策](/guide/umbellata-care)で症状別に整理しています。
+寒さ・水切れ・環境変化・自然な入れ替わりなど土以外の原因の見分け方は[ウンベラータの育て方｜葉が落ちる原因と対策](/species/ficus-umbellata)で症状別に整理しています。
 
 ### Q3. 植え替え後、白い樹液（ラテックス）が止まりません。どうすればいいですか？
 

@@ -12,7 +12,6 @@ tags:
 author: "tokyoplants 編集部"
 genus: "epipremnum"
 relatedSlugs:
-  - "species/pothos-epipremnum-aureum"
   - "species/scindapsus-pictus"
   - "species/rhaphidophora-tetrasperma"
   - "guide/pothos-care"
@@ -127,7 +126,7 @@ amazonProducts:
 
 つる性のサトイモ科は姿が似ており、店頭のラベルだけでは判断しにくいことがあります。**選ぶ基準になる列**を添えて並べました。
 
-| 比較項目 | セブブルー | [ポトス（ゴールデン）](/species/pothos-epipremnum-aureum) | [シンダプサス・ピクタス](/species/scindapsus-pictus) | [テトラスペルマ](/species/rhaphidophora-tetrasperma) |
+| 比較項目 | セブブルー | [ポトス（ゴールデン）](/guide/pothos-care) | [シンダプサス・ピクタス](/species/scindapsus-pictus) | [テトラスペルマ](/species/rhaphidophora-tetrasperma) |
 |----------|----------|---------------|-----------------|----------|
 | 学名 | *Epipremnum pinnatum* | *Epipremnum aureum* | *Scindapsus pictus* | *Rhaphidophora tetrasperma* |
 | 葉の色 | 銀緑〜ブルーグレー | イエローグリーン | 緑地に銀の斑 | 濃緑 |

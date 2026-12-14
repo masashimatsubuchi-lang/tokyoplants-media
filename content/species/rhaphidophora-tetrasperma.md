@@ -10,7 +10,6 @@ author: "tokyoplants 編集部"
 genus: "rhaphidophora"
 relatedSlugs:
   - "species/monstera-adansonii"
-  - "species/monstera-deliciosa"
   - "guide/monstera-care"
   - "soil/repotting-soil-guide"
   - "soil/hydroculture-complete-guide"

@@ -9,7 +9,6 @@ tags: ["モンステラ", "ハイドロカルチャー", "水耕栽培", "無機
 author: "tokyoplants 編集部"
 genus: "monstera"
 relatedSlugs:
-  - "species/monstera-deliciosa"
   - "guide/monstera-care"
   - "guide/bottom-watering-houseplants"
   - "soil/hydroculture-medium-comparison"
@@ -174,7 +173,7 @@ amazonProducts:
 - **支柱は早めに立てる**：茎が傾いてから立てると根を傷めます。モスポール（水苔を巻いた支柱）は気根が絡みやすく、葉が大型化しやすいのが利点です（[モスポール比較](/review/moss-pole-comparison)）
 - **重さで安定させる**：軽い培地だけで不安定なら、容器の底に溶岩石の大粒を厚めに敷いて重心を下げます
 
-品種ごとの生育特性や葉の切れ込みの出方は[モンステラ・デリシオサの図鑑](/species/monstera-deliciosa)、土栽培での基本管理は[モンステラの育て方](/guide/monstera-care)も参考にしてください。
+品種ごとの生育特性や葉の切れ込みの出方は[モンステラ・デリシオサの図鑑](/guide/monstera-care)、土栽培での基本管理は[モンステラの育て方](/guide/monstera-care)も参考にしてください。
 
 ## 容器・鉢の選び方
 

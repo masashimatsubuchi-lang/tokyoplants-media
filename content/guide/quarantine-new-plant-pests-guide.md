@@ -11,7 +11,7 @@ relatedSlugs:
   - "guide/scale-insects-houseplants-control"
   - "guide/spider-mites-houseplants-control"
   - "guide/fungus-gnat-prevention-rainy-season"
-  - "soil/bugs-in-houseplant-soil"
+  - "guide/types-of-soil-bugs-comparison"
   - "review/houseplant-pest-control-tools"
   - "guide/buying-houseplants-online-in-winter"
 baseProducts:
@@ -87,7 +87,7 @@ STEP1とSTEP3で葉裏や茎の付け根を拡大して見るルーペと、隔�
 
 ### STEP4: 土の状態が気になる場合は植え替えを検討する
 
-購入時の土に虫の混入が疑われる場合や、コバエの発生源になりやすい有機質の多い土である場合は、隔離期間中に排水性の良い土へ植え替えることで、発生リスクを下げられます。土に潜む虫の種類と見分け方は[土に湧く虫の種類と見分け方](/soil/bugs-in-houseplant-soil)を参照してください。
+購入時の土に虫の混入が疑われる場合や、コバエの発生源になりやすい有機質の多い土である場合は、隔離期間中に排水性の良い土へ植え替えることで、発生リスクを下げられます。土に潜む虫の種類と見分け方は[土に湧く虫の種類と見分け方](/guide/types-of-soil-bugs-comparison)を参照してください。
 
 ### STEP5: 異常がなければ通常のスペースに移動する
 

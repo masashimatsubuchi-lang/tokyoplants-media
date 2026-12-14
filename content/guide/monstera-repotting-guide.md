@@ -10,7 +10,6 @@ author: "tokyoplants 編集部"
 appCta: "次の植え替え時期は、前回の日付が残っていれば逆算できます。"
 relatedSlugs:
   - "guide/monstera-care"
-  - "species/monstera-deliciosa"
   - "soil/best-soil-for-monstera"
   - "guide/plant-not-recovering-after-repotting"
   - "review/large-planter-pot-comparison"
@@ -31,8 +30,6 @@ siblings:
     role: "冬越し"
   - slug: "guide/monstera-repotting-guide"
     role: "植え替え"
-  - slug: "species/monstera-deliciosa"
-    role: "図鑑・品種情報"
   - slug: "review/monstera-online-shop-comparison"
     role: "通販で買う"
 ---
@@ -198,7 +195,7 @@ siblings:
 <!-- amazon-cards title="植え替えと同時に立てるなら（2026-10-27時点）" note="Amazonアソシエイトリンクを含みます。価格・在庫・評価は2026-10-27に商品ページで直接確認した数値です。変動するため購入前にご確認ください。" -->
 <!-- /amazon-cards -->
 
-設置のタイミングや後付けの手順は[モスポール（支柱）の使い方](/guide/moss-pole-usage-guide)で詳しく解説しています。
+設置のタイミングや後付けの手順は[モスポール（支柱）の使い方](/review/moss-pole-guide)で詳しく解説しています。
 
 ## 植え替え後の管理と回復の目安
 

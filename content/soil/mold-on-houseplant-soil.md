@@ -110,7 +110,7 @@ amazonProducts:
 - 胞子の飛散 | 室内の空気質 | アレルギー・喘息の家庭は早めに | warning
 <!-- /illust -->
 
-キノコバエの見分け方と対策は[土に虫が湧く原因と対策](/soil/bugs-in-houseplant-soil)にまとめています。
+キノコバエの見分け方と対策は[土に虫が湧く原因と対策](/guide/types-of-soil-bugs-comparison)にまとめています。
 
 ---
 

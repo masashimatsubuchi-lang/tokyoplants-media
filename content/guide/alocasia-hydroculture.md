@@ -18,7 +18,6 @@ relatedSlugs:
   - soil/hydroculture-medium-comparison
   - guide/bottom-watering-houseplants
   - guide/hydroculture-to-soil-transition
-  - soil/hydroculture-vs-soil
   - guide/philodendron-hydroculture
   - species/alocasia-sanderiana
   - review/hydroponic-kit-comparison
@@ -52,7 +51,7 @@ amazonProducts:
 - **移行時期**：5〜7月がベスト。9月以降は避ける
 <!-- /key-facts -->
 
-ハイドロカルチャーの基礎から知りたい方は[ハイドロカルチャー完全ガイド](/soil/hydroculture-complete-guide)、そもそも土とどちらが自分に合うか迷っている方は[ハイドロカルチャーと土栽培の違い](/soil/hydroculture-vs-soil)もご覧ください。
+ハイドロカルチャーの基礎から知りたい方は[ハイドロカルチャー完全ガイド](/soil/hydroculture-complete-guide)、そもそも土とどちらが自分に合うか迷っている方は[ハイドロカルチャーと土栽培の違い](/soil/hydroponics-vs-hydroculture)もご覧ください。
 
 ---
 

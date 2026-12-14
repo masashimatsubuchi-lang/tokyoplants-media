@@ -8,7 +8,6 @@ category: "soil"
 tags: ["ハイドロカルチャー", "培地", "溶岩石", "ゼオライト", "根腐れ", "無機培地"]
 author: "tokyoplants 編集部"
 relatedSlugs:
-  - "soil/hydroculture-vs-soil"
   - "soil/hydroculture-medium-comparison"
   - "soil/lava-rock-for-houseplants"
   - "soil/zeolite-for-houseplants"
@@ -123,7 +122,7 @@ hubIndex:
 「無機培地には栄養がない」というのは、裏を返せば「根が余計なものに邪魔されず呼吸に集中できる」ということでもあるよ。土のような有機物の分解が起きない分、根腐れの原因菌も繁殖しにくいんだ。
 <!-- /character-note -->
 
-土栽培との比較は[ハイドロカルチャーと土栽培の違い](/soil/hydroculture-vs-soil)、土を使わない育て方全般は[観葉植物を土なしで育てる方法](/soil/growing-houseplants-without-soil)で深掘りしています。
+土栽培との比較は[ハイドロカルチャーと土栽培の違い](/soil/hydroponics-vs-hydroculture)、土を使わない育て方全般は[観葉植物を土なしで育てる方法](/soil/growing-houseplants-without-soil)で深掘りしています。
 
 ---
 

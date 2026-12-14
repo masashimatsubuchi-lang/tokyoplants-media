@@ -11,7 +11,6 @@ genus: "scindapsus"
 relatedSlugs:
   - "species/scindapsus-treubii-dark-form"
   - "species/scindapsus-pictus"
-  - "species/pothos-epipremnum-aureum"
   - "species/rhaphidophora-tetrasperma"
   - "guide/pothos-care"
   - "soil/hydroculture-complete-guide"

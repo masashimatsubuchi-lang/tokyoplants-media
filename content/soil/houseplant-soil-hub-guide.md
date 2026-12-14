@@ -20,7 +20,6 @@ relatedSlugs:
   - soil/improve-drainage-for-houseplants
   - soil/repotting-soil-guide
   - soil/when-to-replace-soil
-  - soil/bugs-in-houseplant-soil
   - soil/mold-on-houseplant-soil
   - soil/white-particles-in-soil
   - soil/reusing-houseplant-soil
@@ -205,7 +204,7 @@ amazonProducts:
 
 虫、カビ、根腐れは同時に起きることがあり、原因も単一とは限りません。症状ごとに切り分けて対処する必要があります。
 
-- [土に虫がわく原因と対策](https://media.tokyoplants.com/soil/bugs-in-houseplant-soil)
+- [土に虫がわく原因と対策](/guide/types-of-soil-bugs-comparison)
 - [土の表面にカビが出る原因と対策](https://media.tokyoplants.com/soil/mold-on-houseplant-soil)
 - [土の白い粒の正体と見分け方](https://media.tokyoplants.com/soil/white-particles-in-soil)
 

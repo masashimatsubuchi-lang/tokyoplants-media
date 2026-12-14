@@ -12,7 +12,7 @@ relatedSlugs:
   - "soil/best-soil-for-alocasia"
   - "soil/best-soil-for-philodendron"
   - "soil/repotting-soil-guide"
-  - "soil/bugs-in-houseplant-soil"
+  - "guide/types-of-soil-bugs-comparison"
   - "soil/mold-on-houseplant-soil"
   - "guide/repotting-houseplants-complete-guide"
 baseProducts:
@@ -455,7 +455,7 @@ I'm original SOILは、ベラボンと同じヤシ由来の繊維（ココチッ
 
 **発生しにくくなりますが、絶対に出ないわけではありません。** あく抜き加工により虫を誘引する成分は抑えられていますが、他の有機資材と配合している場合や、受け皿に水が溜まったままの場合は虫が発生することがあります。
 
-土に虫が湧く仕組み全般については[観葉植物の土に虫が湧く原因と対策](/soil/bugs-in-houseplant-soil)をご覧ください。
+土に虫が湧く仕組み全般については[観葉植物の土に虫が湧く原因と対策](/guide/types-of-soil-bugs-comparison)をご覧ください。
 
 ### Q. ベラボンの水やり頻度の目安は？
 

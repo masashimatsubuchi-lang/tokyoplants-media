@@ -8,7 +8,6 @@ category: "guide"
 tags: ["肥料", "冬越し", "冬の管理", "液体肥料", "置き肥", "再開時期"]
 author: "tokyoplants 編集部"
 relatedSlugs:
-  - "guide/houseplant-fertilizer-calendar"
   - "research/houseplant-fertilizer-guide"
   - "review/houseplant-fertilizer-products-comparison"
   - "research/houseplant-dormancy-winter"
@@ -39,7 +38,7 @@ amazonProducts:
 
 「冬も肥料をあげたほうが、春に元気に育つのでは」「暖房の部屋で新芽が出ているけれど、肥料は止めるべき？」。冬の肥料は、与えるかどうかより、**いつやめて、いつ再開するか**で迷うことが多いテーマです。
 
-この記事では、冬の肥料をやめる時期と、土に残っている肥料の扱い、暖房で育っている株の例外、春に再開する合図をまとめます。1年を通した肥料の与え方は[観葉植物の肥料カレンダー完全版](/guide/houseplant-fertilizer-calendar)で扱っていて、この記事の数値はそれにそろえています。
+この記事では、冬の肥料をやめる時期と、土に残っている肥料の扱い、暖房で育っている株の例外、春に再開する合図をまとめます。1年を通した肥料の与え方は[観葉植物の肥料カレンダー完全版](/research/houseplant-fertilizer-guide)で扱っていて、この記事の数値はそれにそろえています。
 
 <!-- key-facts title="30秒でわかる冬の肥料" -->
 - **答え**：成長が止まる冬は、原則いらない
@@ -126,7 +125,7 @@ amazonProducts:
 
 ## 例外：暖房で冬も育っている株
 
-暖房で冬でも室温が保たれる部屋では、12〜2月にも新しい葉を開く株があります。次の3つが**すべて**そろう場合に限って、ごく薄く与えます（[肥料カレンダー完全版](/guide/houseplant-fertilizer-calendar)）。
+暖房で冬でも室温が保たれる部屋では、12〜2月にも新しい葉を開く株があります。次の3つが**すべて**そろう場合に限って、ごく薄く与えます（[肥料カレンダー完全版](/research/houseplant-fertilizer-guide)）。
 
 1. **夜の最低室温も15℃以上**で安定している。昼だけ暖かい部屋は当てはまらない
 2. **新しい葉が実際に開いている**。芽がふくらんだだけでは足りない

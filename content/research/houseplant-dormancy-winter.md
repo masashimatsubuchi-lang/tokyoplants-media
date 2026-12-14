@@ -13,7 +13,7 @@ relatedSlugs:
   - "guide/winter-watering-houseplants"
   - "research/winter-daylight-and-houseplants"
   - "guide/stephania-dormancy-and-sprouting"
-  - "guide/houseplant-fertilizer-calendar"
+  - "research/houseplant-fertilizer-guide"
   - "guide/alocasia-winter-care"
 baseProducts:
   - title: "観葉植物の土『 I'm original SOIL（tokyoplantsプレミアム培養土） 』"
@@ -92,7 +92,7 @@ Considineらの総説自体が、休眠・一時停止・寒さへの備えの�
 
 **2. 光が減る。** 東京の12月に地面に届く光のエネルギーは、5月の半分以下です。窓際でぎりぎり足りていた株ほど、冬は光不足になります（[冬の日照不足と観葉植物](/research/winter-daylight-and-houseplants)）。
 
-どちらも外側の条件なので、暖房と育成ライトで補えば、冬でも成長を続けられます。実際、[肥料のカレンダー](/guide/houseplant-fertilizer-calendar)でも、暖房の効いた部屋で12〜2月に新芽が動く株の扱いを別に書いています。
+どちらも外側の条件なので、暖房と育成ライトで補えば、冬でも成長を続けられます。実際、[肥料のカレンダー](/research/houseplant-fertilizer-guide)でも、暖房の効いた部屋で12〜2月に新芽が動く株の扱いを別に書いています。
 
 <!-- illust name="range" title="冬の室温と成長の目安" unit="℃" min="0" max="30" step="5" color="blue" target="20-28" target-label="生育適温" caption="当サイトの既存記事の値" -->
 - 低温障害が出やすい | 10未満 | この状態を続けない
@@ -137,7 +137,7 @@ Considineらの総説自体が、休眠・一時停止・寒さへの備えの�
 
 | 冬の状態 | 水やり | 肥料 | 植え替え |
 |---|---|---|---|
-| 暖房と光が足りて、新しい葉が出ている | 乾いたら与える。夏より間隔は長め | 条件がそろえば薄めを月1回まで（[肥料のカレンダー](/guide/houseplant-fertilizer-calendar)） | 急ぎでなければ春まで待つ |
+| 暖房と光が足りて、新しい葉が出ている | 乾いたら与える。夏より間隔は長め | 条件がそろえば薄めを月1回まで（[肥料のカレンダー](/research/houseplant-fertilizer-guide)） | 急ぎでなければ春まで待つ |
 | 15℃前後で新しい葉が止まっている（一時停止） | 鉢の中まで乾いてから。間隔は春夏の1.5〜2倍 | 与えない | 春まで待つ |
 | 塊根植物などが葉を落として休眠している | ほぼ止める（種類ごとの記事を参照） | 与えない | 芽が動き出してから |
 

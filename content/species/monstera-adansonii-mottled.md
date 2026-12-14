@@ -13,7 +13,6 @@ relatedSlugs:
   - "species/monstera-thai-constellation"
   - "species/genus-monstera"
   - "guide/monstera-care"
-  - "species/monstera-deliciosa"
   - "guide/monstera-repotting-guide"
   - "soil/best-soil-for-monstera"
 baseProducts:

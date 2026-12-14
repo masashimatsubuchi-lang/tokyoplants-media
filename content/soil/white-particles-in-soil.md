@@ -9,7 +9,7 @@ tags: ["用土", "カビ"]
 author: "tokyoplants 編集部"
 relatedSlugs:
   - "soil/mold-on-houseplant-soil"
-  - "soil/bugs-in-houseplant-soil"
+  - "guide/types-of-soil-bugs-comparison"
   - "soil/commercial-soil-ingredients"
   - "guide/repotting-houseplants-complete-guide"
   - "guide/march-houseplant-care-reset"
@@ -135,7 +135,7 @@ amazonProducts:
 
 ### 対処
 
-不要です。粒が残っていても養分が抜けていることがあるため、肥料を与えるかどうかは粒の有無ではなく、株の生育と季節で判断してください（[観葉植物の肥料カレンダー完全版](/guide/houseplant-fertilizer-calendar)）。
+不要です。粒が残っていても養分が抜けていることがあるため、肥料を与えるかどうかは粒の有無ではなく、株の生育と季節で判断してください（[観葉植物の肥料カレンダー完全版](/research/houseplant-fertilizer-guide)）。
 
 ---
 
@@ -187,7 +187,7 @@ amazonProducts:
 
 **キノコバエ類の幼虫（半透明で黒い頭）**
 
-体長数mmで、表土2〜3cmに潜んでいます。成虫が飛んでいるなら高確率でこれです。対策は表土を乾かすこと。詳しくは[土に虫が湧く原因と対策](/soil/bugs-in-houseplant-soil)を参照してください。
+体長数mmで、表土2〜3cmに潜んでいます。成虫が飛んでいるなら高確率でこれです。対策は表土を乾かすこと。詳しくは[土に虫が湧く原因と対策](/guide/types-of-soil-bugs-comparison)を参照してください。
 
 **コナカイガラムシ（白いワタ状の虫）**
 

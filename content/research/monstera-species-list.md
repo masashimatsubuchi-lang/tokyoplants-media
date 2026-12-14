@@ -19,7 +19,6 @@ relatedSlugs:
   - "research/monstera-leaf-fenestration-science"
   - "research/philodendron-species-list"
   - "research/anthurium-species-list"
-  - "species/monstera-deliciosa"
   - "species/monstera-adansonii"
   - "species/monstera-adansonii-mottled"
   - "species/monstera-albo-variegata"
@@ -130,7 +129,7 @@ tokyoplantsの属解説記事では「モンステラ属は約50種」と紹介�
 | 学名 | 命名者 | tokyoplants記事 |
 |------|--------|-----------------|
 | *Monstera adansonii* | Schott | [育て方図鑑](/species/monstera-adansonii)・[斑入り品種の図鑑](/species/monstera-adansonii-mottled) |
-| *Monstera deliciosa* | Liebm. | [育て方図鑑](/species/monstera-deliciosa)・[斑入り品種アルボの図鑑](/species/monstera-albo-variegata)・[品種ミントの図鑑](/species/monstera-mint)・[品種タイコンステレーションの図鑑](/species/monstera-thai-constellation) |
+| *Monstera deliciosa* | Liebm. | [育て方図鑑](/guide/monstera-care)・[斑入り品種アルボの図鑑](/species/monstera-albo-variegata)・[品種ミントの図鑑](/species/monstera-mint)・[品種タイコンステレーションの図鑑](/species/monstera-thai-constellation) |
 | *Monstera dubia* | (Kunth) Engl. & K.Krause | [育て方図鑑](/species/monstera-dubia) |
 | *Monstera obliqua* | Miq. | [育て方図鑑](/species/monstera-obliqua) |
 | *Monstera siltepecana* | Matuda | [育て方図鑑](/species/monstera-siltepecana) |
@@ -186,7 +185,7 @@ tokyoplantsの属解説記事では「モンステラ属は約50種」と紹介�
 | 18 | *Monstera corana* | M.Cedeño & O.Ortiz |
 | 19 | *Monstera costaricensis* | (Engl. & K.Krause) Croat & Grayum |
 | 20 | *Monstera croatii* | M.Cedeño & A.Hay |
-| 21 | **Monstera deliciosa** | Liebm.（[育て方図鑑あり](/species/monstera-deliciosa)） |
+| 21 | **Monstera deliciosa** | Liebm.（[育て方図鑑あり](/guide/monstera-care)） |
 | 22 | *Monstera dissecta* | (Schott) Croat & Grayum |
 | 23 | *Monstera donosoensis* | Croat, M.Cedeño & O.Ortiz |
 | 24 | **Monstera dubia** | (Kunth) Engl. & K.Krause（[育て方図鑑あり](/species/monstera-dubia)） |

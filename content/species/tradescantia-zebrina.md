@@ -10,7 +10,7 @@ author: "tokyoplants 編集部"
 genus: "tradescantia"
 relatedSlugs:
   - "species/syngonium-podophyllum"
-  - "species/pothos-epipremnum-aureum"
+  - "guide/pothos-care"
   - "soil/repotting-soil-guide"
   - "guide/houseplant-pruning-basics"
   - "review/propagation-station-glass-vase-comparison"

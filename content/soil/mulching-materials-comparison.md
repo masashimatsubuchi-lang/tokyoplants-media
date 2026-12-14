@@ -11,7 +11,6 @@ relatedSlugs:
   - "soil/pumice-hyuga-soil-for-houseplants"
   - "soil/zeolite-for-houseplants"
   - "soil/how-to-check-soil-dryness"
-  - "soil/bugs-in-houseplant-soil"
   - "guide/types-of-soil-bugs-comparison"
   - "soil/mold-on-houseplant-soil"
   - "guide/winter-watering-houseplants"
@@ -203,7 +202,7 @@ amazonProducts:
 - **すでに幼虫が土中にいる**：上から覆っても中の個体は死なない。発生中は薬剤や用土交換と併用する
 - **受け皿に水を溜めている**：表土が乾かず、どんな素材でも湿ったままになる
 
-虫の種類ごとの見分け方は[コバエ・キノコバエ・トビムシの違い](/guide/types-of-soil-bugs-comparison)を、発生源そのものの対処は[観葉植物の土に虫が湧く原因と対策](/soil/bugs-in-houseplant-soil)を参照してください。
+虫の種類ごとの見分け方は[コバエ・キノコバエ・トビムシの違い](/guide/types-of-soil-bugs-comparison)を、発生源そのものの対処は[観葉植物の土に虫が湧く原因と対策](/guide/types-of-soil-bugs-comparison)を参照してください。
 <!-- /callout -->
 
 ## 素材別・こんな人に向く

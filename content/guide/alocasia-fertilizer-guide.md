@@ -10,7 +10,7 @@ author: "tokyoplants 編集部"
 relatedSlugs:
   - "guide/alocasia-care-guide"
   - "guide/alocasia-hydroculture"
-  - "guide/houseplant-fertilizer-calendar"
+  - "research/houseplant-fertilizer-guide"
 baseProducts:
   - title: "観葉植物の土『 I'm original SOIL（tokyoplantsプレミアム培養土） 』"
     url: "https://www.tokyoplants.com/items/99620939"
@@ -167,6 +167,6 @@ amazonProducts:
 
 肥料は「多く与えるほど良く育つ」ものではなく、適切な時期に適量を与えることが何より重要です。生育期のメリハリを意識して、アロカシアの大きな葉をしっかり育てていきましょう。
 
-季節ごとの施肥の考え方をさらに詳しく知りたい方は、[観葉植物の肥料カレンダー完全版](/guide/houseplant-fertilizer-calendar)もあわせてご覧ください。
+季節ごとの施肥の考え方をさらに詳しく知りたい方は、[観葉植物の肥料カレンダー完全版](/research/houseplant-fertilizer-guide)もあわせてご覧ください。
 
 [I'm original SOIL（tokyoplantsプレミアム培養土） を見る](https://www.tokyoplants.com/items/99620939)

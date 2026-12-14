@@ -11,7 +11,7 @@ relatedSlugs:
   - "guide/plant-not-recovering-after-repotting"
   - "guide/root-rot-causes-and-recovery"
   - "research/humidity-and-leaf-damage-thresholds"
-  - "soil/bugs-in-houseplant-soil"
+  - "guide/types-of-soil-bugs-comparison"
   - "review/houseplant-pest-control-tools"
   - "guide/houseplant-pests-identification-chart"
 amazonProducts:

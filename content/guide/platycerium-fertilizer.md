@@ -16,7 +16,7 @@ relatedSlugs:
   - "soil/platycerium-moss-mounting-medium"
   - "species/genus-platycerium"
   - "species/platycerium-bifurcatum"
-  - "guide/houseplant-fertilizer-calendar"
+  - "research/houseplant-fertilizer-guide"
   - "guide/keep-houseplants-small"
 baseProducts:
   - title: "ビカクシダの商品一覧"

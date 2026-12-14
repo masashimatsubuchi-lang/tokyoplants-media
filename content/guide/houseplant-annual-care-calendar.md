@@ -9,7 +9,7 @@ tags: ["年間管理", "月別", "カレンダー", "水やり", "肥料", "植�
 author: "tokyoplants 編集部"
 relatedSlugs:
   - "guide/best-time-to-repot-houseplants"
-  - "guide/houseplant-fertilizer-calendar"
+  - "research/houseplant-fertilizer-guide"
   - "research/watering-frequency-by-season-indoor"
   - "guide/march-houseplant-care-reset"
   - "guide/bringing-plants-indoors-timing"
@@ -72,7 +72,7 @@ amazonProducts:
 行ごとの根拠は次のとおりです。数値は各専用記事と揃えています。
 
 - **水やり**：頻度は固定せず「土が乾いてから」が基本。夏（7〜8月）が最も多く、冬（12〜2月）は乾いてからさらに数日待つため春夏より1.5〜2倍間隔が空きます。3月は日中が暖かくても夜は冷えるので、冬の間隔を少し詰める程度に留めます。詳細は「[水やり頻度｜季節別の目安](/research/watering-frequency-by-season-indoor)」
-- **肥料**：最低室温15℃が判断ライン。4月に薄めから再開し、5〜7月はラベル通り、8月は薄めに戻し、9月に再びラベル通り、10月から減らして11月に停止。詳細は「[肥料カレンダー完全版](/guide/houseplant-fertilizer-calendar)」
+- **肥料**：最低室温15℃が判断ライン。4月に薄めから再開し、5〜7月はラベル通り、8月は薄めに戻し、9月に再びラベル通り、10月から減らして11月に停止。詳細は「[肥料カレンダー完全版](/research/houseplant-fertilizer-guide)」
 - **植え替え**：5〜6月がベスト。4・7・9月は可、3・8・10月は条件つき、11〜2月は避ける。詳細は「[植え替え時期はいつ？](/guide/best-time-to-repot-houseplants)」
 - **害虫チェック**：3〜5月は春の初動、10〜11月は屋外からの取り込み前の点検が重要。冬も暖房下でハダニが増えるため点検は続けます。見分け方は「[害虫の種類一覧](/guide/houseplant-pests-identification-chart)」
 - **置き場所の見直し**：3月（光が増える）、7〜8月（直射と冷房）、10〜11月（取り込み・冬の配置）が見直しの山。詳細は「[室内に入れる時期](/guide/bringing-plants-indoors-timing)」と「[冬越しと耐寒性ランキング](/guide/winter-hardiness-ranking-houseplants)」
@@ -196,7 +196,7 @@ amazonProducts:
 <!-- /illust -->
 
 <!-- callout type="warning" title="暖房で冬も成長している株は「冬の行」を当てはめない" -->
-床暖房や終日暖房の部屋で最低室温が15℃を切らず、冬でも新芽が展開している株は、カレンダーの1〜2月の「肥料×」をそのまま適用すると肥料切れになることがあります。この例外の扱いは「[肥料カレンダー完全版](/guide/houseplant-fertilizer-calendar)」の「暖房で冬も成長している株の扱い」を参照してください。逆に、暖房下でも夜間に温度が落ちる部屋なら通常どおり冬の管理です。
+床暖房や終日暖房の部屋で最低室温が15℃を切らず、冬でも新芽が展開している株は、カレンダーの1〜2月の「肥料×」をそのまま適用すると肥料切れになることがあります。この例外の扱いは「[肥料カレンダー完全版](/research/houseplant-fertilizer-guide)」の「暖房で冬も成長している株の扱い」を参照してください。逆に、暖房下でも夜間に温度が落ちる部屋なら通常どおり冬の管理です。
 <!-- /callout -->
 
 <!-- character-note character="shadee" type="warning" -->
@@ -248,7 +248,7 @@ amazonProducts:
 
 **関連記事**
 - [観葉植物の植え替え時期はいつ？｜月別カレンダーで解説](/guide/best-time-to-repot-houseplants)
-- [観葉植物の肥料カレンダー完全版](/guide/houseplant-fertilizer-calendar)
+- [観葉植物の肥料カレンダー完全版](/research/houseplant-fertilizer-guide)
 - [観葉植物の水やり頻度｜季節別の目安と年間の考え方](/research/watering-frequency-by-season-indoor)
 - [春の観葉植物リセット完全ガイド｜3〜5月の管理手順](/guide/march-houseplant-care-reset)
 - [観葉植物を室内に入れる時期｜最低気温の目安](/guide/bringing-plants-indoors-timing)

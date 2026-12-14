@@ -10,7 +10,7 @@ author: "tokyoplants 編集部"
 relatedSlugs:
   - "guide/repotting-houseplants-complete-guide"
   - "soil/best-soil-for-pothos"
-  - "species/pothos-epipremnum-aureum"
+  - "guide/pothos-care"
   - "guide/root-bound-signs-and-solutions"
 baseProducts:
   - title: "観葉植物の土『 I'm original SOIL（tokyoplantsプレミアム培養土） 』"

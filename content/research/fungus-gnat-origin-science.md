@@ -11,7 +11,7 @@ relatedSlugs:
   - "guide/fungus-gnat-prevention-rainy-season"
   - "review/fungus-gnat-control-products-comparison"
   - "review/root-rot-prevention-granules-comparison"
-  - "soil/bugs-in-houseplant-soil"
+  - "guide/types-of-soil-bugs-comparison"
   - "soil/organic-vs-inorganic-soil-guide"
 baseProducts:
   - title: "観葉植物の土『 I'm original SOIL（tokyoplantsプレミアム培養土） 』"

@@ -9,7 +9,7 @@ tags: ["用土", "室内", "虫対策", "清潔"]
 author: "tokyoplants 編集部"
 relatedSlugs:
   - "soil/repotting-soil-guide"
-  - "soil/bugs-in-houseplant-soil"
+  - "guide/types-of-soil-bugs-comparison"
   - "soil/commercial-soil-ingredients"
   - "soil/worm-castings-for-houseplants"
 baseProducts:

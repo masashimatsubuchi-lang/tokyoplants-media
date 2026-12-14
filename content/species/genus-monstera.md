@@ -10,7 +10,6 @@ author: "tokyoplants 編集部"
 relatedSlugs:
   - "species/monstera-white-monster"
   - "research/monstera-species-list"
-  - "species/monstera-deliciosa"
   - "guide/monstera-care"
   - "soil/best-soil-for-monstera"
   - "species/monstera-thai-constellation"
@@ -138,7 +137,7 @@ amazonProducts:
 - 斑入り品種 | 15+ | 緑葉より寒さに弱い
 <!-- /illust -->
 
-斑入り品種の目安は[モンステラ・デリシオーサの図鑑](/species/monstera-deliciosa)に合わせた。冬の置き場所は[モンステラの冬越し](/guide/monstera-winter-care)で詳しく扱っている。
+斑入り品種の目安は[モンステラ・デリシオーサの図鑑](/guide/monstera-care)に合わせた。冬の置き場所は[モンステラの冬越し](/guide/monstera-winter-care)で詳しく扱っている。
 
 ### 水やり
 

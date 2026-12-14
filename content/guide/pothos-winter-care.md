@@ -9,7 +9,6 @@ tags: ["ポトス", "冬越し", "温度管理", "冬の水やり", "ハンギ�
 author: "tokyoplants 編集部"
 relatedSlugs:
   - "guide/pothos-care"
-  - "species/pothos-epipremnum-aureum"
   - "soil/best-soil-for-pothos"
   - "guide/pothos-propagation-water-cutting"
   - "guide/pothos-repotting-guide"
@@ -57,7 +56,7 @@ amazonProducts:
 
 同じつる植物でも、アイビー（ヘデラ）は屋外で冬を越せるほど寒さに強く、注意点が違います。違いは[ヘデラ（アイビー）の冬越し](/guide/hedera-winter-care)で解説しています。
 
-この記事では冬の4か月に絞って、ポトスの温度ライン、吊り鉢・棚置き・水挿しといった飾り方ごとの注意点、水やりの間隔、春の戻し方をまとめます。通年の育て方は[ポトスの育て方](/guide/pothos-care)、品種の違いは[ポトスの図鑑](/species/pothos-epipremnum-aureum)で扱っています。
+この記事では冬の4か月に絞って、ポトスの温度ライン、吊り鉢・棚置き・水挿しといった飾り方ごとの注意点、水やりの間隔、春の戻し方をまとめます。通年の育て方は[ポトスの育て方](/guide/pothos-care)、品種の違いは[ポトスの図鑑](/guide/pothos-care)で扱っています。
 
 <!-- key-facts title="30秒でわかるポトスの冬越し" -->
 - **下限**：**8℃**。下回ると葉が傷みやすい
@@ -92,7 +91,7 @@ amazonProducts:
 - 室内の推奨温度 | 21-27 | UF/IFAS（70〜80°F）
 <!-- /illust -->
 
-下限8℃と安全圏15℃以上は、当サイトの[ポトスの図鑑](/species/pothos-epipremnum-aureum)と[耐寒性ランキング](/guide/winter-hardiness-ranking-houseplants)の値です。
+下限8℃と安全圏15℃以上は、当サイトの[ポトスの図鑑](/guide/pothos-care)と[耐寒性ランキング](/guide/winter-hardiness-ranking-houseplants)の値です。
 
 米フロリダ大学（UF/IFAS）のポトスの生産ガイドは、**夜の温度が18℃を下回るようになると、株の質と成長速度が落ち始める**としています。18℃あたりから成長はゆっくりになり、15℃を切るとほとんど止まり、8℃を下回ると葉が傷み始める、という連続した変化です。日本の冬の室内でポトスが伸びないのは、このためです。
 
@@ -253,4 +252,4 @@ UF/IFASのガイドは、古い葉が黄色くなる原因を「用土が乾き�
 - McConnell, D.B., Chen, J., Henny, R.J., Everitt, K.C. "Cultural Guidelines for Commercial Production of Interiorscape Epipremnum" (ENH894/EP151), UF/IFAS Extension. Reviewed 10/2024.（夜温65°F未満で品質と成長が落ち始める、室内の推奨温度70〜80°F、33〜40°Fへの数時間の暴露や急な温度変化による葉の中央の褐色斑、古い葉の黄変の原因、低光量での葉の小型化と斑の消失）https://edis.ifas.ufl.edu/publication/EP151
 - NC State Extension. *Epipremnum aureum*. North Carolina Extension Gardener Plant Toolbox.（水やりの間に土を乾かす、過湿による根腐れと葉縁の黒変、冬の休眠期は施肥しない）https://plants.ces.ncsu.edu/plants/epipremnum-aureum/
 
-※本記事は公開されている資料を編集部が整理したものです。編集部による独自の栽培試験は行っていません。温度と水やりの目安は、tokyoplants MEDIAの[ポトスの図鑑](/species/pothos-epipremnum-aureum)・[ポトスの育て方](/guide/pothos-care)・[観葉植物の耐寒性ランキング](/guide/winter-hardiness-ranking-houseplants)の記載にそろえています。
+※本記事は公開されている資料を編集部が整理したものです。編集部による独自の栽培試験は行っていません。温度と水やりの目安は、tokyoplants MEDIAの[ポトスの図鑑](/guide/pothos-care)・[ポトスの育て方](/guide/pothos-care)・[観葉植物の耐寒性ランキング](/guide/winter-hardiness-ranking-houseplants)の記載にそろえています。

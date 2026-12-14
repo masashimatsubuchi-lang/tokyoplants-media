@@ -12,7 +12,6 @@ tags:
 author: tokyoplants 編集部
 genus: monstera
 relatedSlugs:
-  - "species/monstera-deliciosa"
   - "species/monstera-thai-constellation"
   - "species/genus-monstera"
   - "species/monstera-mint"

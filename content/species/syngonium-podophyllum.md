@@ -9,7 +9,7 @@ tags: []
 author: "tokyoplants 編集部"
 genus: "syngonium"
 relatedSlugs:
-  - "species/pothos-epipremnum-aureum"
+  - "guide/pothos-care"
   - "species/scindapsus-pictus"
   - "guide/philodendron-for-beginners"
   - "soil/repotting-soil-guide"

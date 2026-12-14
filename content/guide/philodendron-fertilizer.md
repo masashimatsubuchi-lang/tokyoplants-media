@@ -18,7 +18,7 @@ relatedSlugs:
   - "species/philodendron-pink-princess"
   - "species/philodendron-gloriosum"
   - "soil/best-soil-for-philodendron"
-  - "guide/houseplant-fertilizer-calendar"
+  - "research/houseplant-fertilizer-guide"
   - "guide/keep-houseplants-small"
 baseProducts:
   - title: "観葉植物の土『 I'm original SOIL（tokyoplantsプレミアム培養土） 』"
@@ -255,7 +255,7 @@ UF/IFASの指針は、用土の塩類濃度が高いときには肥料を与え�
 - 液肥は株元に注ぐ。巻いた新葉の中で液肥が乾くと斑点の原因になる
 - 葉が小さい・間のびするのは光不足のことが多い。肥料を足す前に置き場所を確認する
 
-冬の管理は[フィロデンドロンの冬越し](/guide/philodendron-winter-care)、観葉植物全体の肥料の時期は[観葉植物の肥料カレンダー](/guide/houseplant-fertilizer-calendar)もあわせてどうぞ。
+冬の管理は[フィロデンドロンの冬越し](/guide/philodendron-winter-care)、観葉植物全体の肥料の時期は[観葉植物の肥料カレンダー](/research/houseplant-fertilizer-guide)もあわせてどうぞ。
 
 ### 参考にした資料
 

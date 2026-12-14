@@ -9,7 +9,6 @@ tags: ["モンステラ", "アダンソニー"]
 author: "tokyoplants 編集部"
 genus: "monstera"
 relatedSlugs:
-  - "species/monstera-deliciosa"
   - "species/genus-monstera"
   - "soil/best-soil-for-monstera"
   - "species/monstera-obliqua"

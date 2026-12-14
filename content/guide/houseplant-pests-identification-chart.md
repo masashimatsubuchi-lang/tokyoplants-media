@@ -11,7 +11,6 @@ relatedSlugs:
   - "guide/spider-mites-houseplants-control"
   - "guide/scale-insects-houseplants-control"
   - "guide/types-of-soil-bugs-comparison"
-  - "soil/bugs-in-houseplant-soil"
   - "guide/quarantine-new-plant-pests-guide"
   - "guide/bringing-plants-indoors-pest-check"
   - "review/houseplant-pest-control-tools"
@@ -90,7 +89,7 @@ amazonProducts:
 黒いすす病は、アブラムシ・カイガラムシ・コナジラミが出す甘露（ベタつき）の上に生えます。
 
 <!-- callout type="info" title="土から出る虫は別記事に集約しています" -->
-キノコバエ・コバエ・トビムシの見分け方と土別の対策は「[コバエ・キノコバエ・トビムシの違いと土別対策](/guide/types-of-soil-bugs-comparison)」、発生原因と虫が湧きにくい土選びは「[観葉植物の土に虫が湧く原因と対策](/soil/bugs-in-houseplant-soil)」にまとめています。この記事のカードは「葉につく虫」との区別ができる範囲に留めます。
+キノコバエ・コバエ・トビムシの見分け方と土別の対策は「[コバエ・キノコバエ・トビムシの違いと土別対策](/guide/types-of-soil-bugs-comparison)」、発生原因と虫が湧きにくい土選びは「[観葉植物の土に虫が湧く原因と対策](/guide/types-of-soil-bugs-comparison)」にまとめています。この記事のカードは「葉につく虫」との区別ができる範囲に留めます。
 <!-- /callout -->
 
 ## 観葉植物につく害虫8種のカード
@@ -216,7 +215,7 @@ SNSで最も質問が多いのがこの虫です。葉に触れた瞬間、白�
 | アザミウマ類 | ベニカXファインスプレー／ベニカXネクストスプレー／ベニカ水溶剤 | 食品成分由来の製品（ピュアベニカ・ベニカナチュラルスプレー）は観葉植物でアザミウマ類の登録がない |
 | カイガラムシ類 | カイガラムシエアゾール | ベニカXファインスプレーのカイガラムシ類登録は樹木類などで、花き類・観葉植物には含まれない |
 | コナカイガラムシ類 | 汎用の登録は少ない（クロトン・花月など個別作物のみ） | 物理除去が主。「カイガラムシ類」登録品を使う場合もラベルの作物名を確認 |
-| キノコバエ | — | 薬剤より発生源（湿った表土）の対策が基本。[土の虫の対策](/soil/bugs-in-houseplant-soil) |
+| キノコバエ | — | 薬剤より発生源（湿った表土）の対策が基本。[土の虫の対策](/guide/types-of-soil-bugs-comparison) |
 | トビムシ | — | 無害。駆除対象にしない |
 
 <!-- callout type="warning" title="やってはいけない：手持ちの殺虫剤を「とりあえず」かける" -->
@@ -282,5 +281,5 @@ SNSで最も質問が多いのがこの虫です。葉に触れた瞬間、白�
 - [観葉植物のハダニ対策完全ガイド](/guide/spider-mites-houseplants-control)
 - [観葉植物のカイガラムシ対策](/guide/scale-insects-houseplants-control)
 - [コバエ・キノコバエ・トビムシの違いと土別対策](/guide/types-of-soil-bugs-comparison)
-- [観葉植物の土に虫が湧く原因と対策](/soil/bugs-in-houseplant-soil)
+- [観葉植物の土に虫が湧く原因と対策](/guide/types-of-soil-bugs-comparison)
 - [観葉植物を買ったら最初にすべき隔離期間と害虫チェック](/guide/quarantine-new-plant-pests-guide)

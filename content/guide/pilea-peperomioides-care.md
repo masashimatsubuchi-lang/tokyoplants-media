@@ -12,7 +12,7 @@ relatedSlugs:
   - "guide/repotting-houseplants-complete-guide"
   - "guide/root-rot-causes-and-recovery"
   - "guide/bottom-watering-houseplants"
-  - "guide/houseplant-fertilizer-calendar"
+  - "research/houseplant-fertilizer-guide"
 baseProducts:
   - title: "観葉植物の土『 I'm original SOIL（tokyoplantsプレミアム培養土） 』"
     url: "https://www.tokyoplants.com/items/99620939"
@@ -81,7 +81,7 @@ amazonProducts:
 
 ### 肥料
 
-生育期（4〜9月）は、緩効性の固形肥料を月1回、または薄めた液体肥料を2週間に1回程度与えます。冬季（12〜2月）は生育がほぼ止まるため施肥を控えます。年間を通じた施肥スケジュールの立て方は[観葉植物の肥料カレンダー](/guide/houseplant-fertilizer-calendar)を参照してください。
+生育期（4〜9月）は、緩効性の固形肥料を月1回、または薄めた液体肥料を2週間に1回程度与えます。冬季（12〜2月）は生育がほぼ止まるため施肥を控えます。年間を通じた施肥スケジュールの立て方は[観葉植物の肥料カレンダー](/research/houseplant-fertilizer-guide)を参照してください。
 
 用土に2割ほど足すパーライトと、生育期に薄めて使う液体肥料の例です。液体肥料は本文の目安どおり2週間に1回程度にとどめ、冬は与えません。
 
@@ -154,4 +154,4 @@ amazonProducts:
 
 → 関連商品リンク: [観葉植物の土『 I'm original SOIL（tokyoplantsプレミアム培養土） 』](https://www.tokyoplants.com/items/99620939)
 
-→ 関連記事: [ピレア・ペペロミオイデス図鑑](/species/pilea-peperomioides) / [観葉植物の植え替え完全ガイド](/guide/repotting-houseplants-complete-guide) / [観葉植物の肥料カレンダー](/guide/houseplant-fertilizer-calendar)
+→ 関連記事: [ピレア・ペペロミオイデス図鑑](/species/pilea-peperomioides) / [観葉植物の植え替え完全ガイド](/guide/repotting-houseplants-complete-guide) / [観葉植物の肥料カレンダー](/research/houseplant-fertilizer-guide)

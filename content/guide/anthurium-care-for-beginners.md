@@ -11,7 +11,7 @@ relatedSlugs:
   - "soil/repotting-soil-guide"
   - "soil/how-to-mix-soil-for-houseplants"
   - "guide/anthurium-grow-light-guide"
-  - "species/monstera-deliciosa"
+  - "guide/monstera-care"
   - "guide/anthurium-winter-care"
   - "guide/anthurium-flowering"
   - "guide/anthurium-repotting"

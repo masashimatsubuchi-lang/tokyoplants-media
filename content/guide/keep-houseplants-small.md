@@ -17,7 +17,7 @@ relatedSlugs:
   - "guide/houseplant-pruning-basics"
   - "guide/how-to-trim-roots-when-repotting"
   - "guide/choosing-pot-size-for-repotting"
-  - "guide/houseplant-fertilizer-calendar"
+  - "research/houseplant-fertilizer-guide"
   - "guide/drastic-pruning-plant-rescue"
 baseProducts:
   - title: "観葉植物の土『 I'm original SOIL（tokyoplantsプレミアム培養土） 』"
@@ -86,7 +86,7 @@ amazonProducts:
 
 肥料を与えるほど新芽の展開は速く、節間も伸びます。サイズを保ちたいなら、パッケージの規定量・規定頻度に対して半分程度を目安に減らすのが現実的です。
 
-一方で、肥料を完全に断つのは別の問題を生みます。栄養が不足した株は、新しい葉が小さく薄くなり、下葉から黄変して落ちていきます。結果として「小さいまま美しい」ではなく「小さくてみすぼらしい」姿になります。施肥の年間の組み立ては[観葉植物の肥料カレンダー](/guide/houseplant-fertilizer-calendar)を参考に、量だけを絞ってください。
+一方で、肥料を完全に断つのは別の問題を生みます。栄養が不足した株は、新しい葉が小さく薄くなり、下葉から黄変して落ちていきます。結果として「小さいまま美しい」ではなく「小さくてみすぼらしい」姿になります。施肥の年間の組み立ては[観葉植物の肥料カレンダー](/research/houseplant-fertilizer-guide)を参考に、量だけを絞ってください。
 
 <!-- stats title="サイズ維持の管理の目安" -->
 - 1/2 | 肥料の量・頻度 | 規定量に対して半分程度まで絞る
@@ -242,4 +242,4 @@ amazonProducts:
 
 → 関連商品リンク: [観葉植物の土『 I'm original SOIL（tokyoplantsプレミアム培養土） 』](https://www.tokyoplants.com/items/99620939)
 
-→ 関連記事: [大きくしない植え替え方法](/guide/repotting-without-upsizing)｜[剪定の基本](/guide/houseplant-pruning-basics)｜[鉢の選び方](/guide/choosing-pot-size-for-repotting)｜[肥料カレンダー](/guide/houseplant-fertilizer-calendar)
+→ 関連記事: [大きくしない植え替え方法](/guide/repotting-without-upsizing)｜[剪定の基本](/guide/houseplant-pruning-basics)｜[鉢の選び方](/guide/choosing-pot-size-for-repotting)｜[肥料カレンダー](/research/houseplant-fertilizer-guide)

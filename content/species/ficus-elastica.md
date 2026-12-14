@@ -12,7 +12,6 @@ relatedSlugs:
   - "species/ficus-umbellata"
   - "species/ficus-lyrata"
   - "species/genus-ficus"
-  - "guide/umbellata-care"
   - "guide/repotting-houseplants-complete-guide"
   - "guide/root-rot-causes-and-recovery"
 baseProducts:

@@ -16,7 +16,7 @@ tags:
 author: tokyoplants 編集部
 relatedSlugs:
   - soil/hydroculture-complete-guide
-  - soil/hydroculture-vs-soil
+  - soil/hydroponics-vs-hydroculture
   - soil/lava-rock-for-houseplants
   - soil/zeolite-for-houseplants
   - guide/bottom-watering-houseplants

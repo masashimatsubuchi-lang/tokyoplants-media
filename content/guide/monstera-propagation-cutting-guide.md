@@ -11,7 +11,6 @@ relatedSlugs:
   - "guide/monstera-care"
   - "guide/rooting-failure-common-causes"
   - "guide/root-rot-causes-and-recovery"
-  - "species/monstera-deliciosa"
   - "guide/repotting-houseplants-complete-guide"
 baseProducts:
   - title: "観葉植物の土『 I'm original SOIL（tokyoplantsプレミアム培養土） 』"

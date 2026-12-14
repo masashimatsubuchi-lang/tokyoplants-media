@@ -34,6 +34,15 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     return [
+      // 2026-12-14 同じテーマの記事を統合（Googleが片方しか登録していなかったため）
+      { source: "/species/monstera-deliciosa", destination: "/guide/monstera-care", permanent: true },
+      { source: "/species/pothos-epipremnum-aureum", destination: "/guide/pothos-care", permanent: true },
+      { source: "/guide/umbellata-care", destination: "/species/ficus-umbellata", permanent: true },
+      { source: "/species/zamioculcas-raven", destination: "/research/zamioculcas-raven-color-science", permanent: true },
+      { source: "/soil/hydroculture-vs-soil", destination: "/soil/hydroponics-vs-hydroculture", permanent: true },
+      { source: "/guide/houseplant-fertilizer-calendar", destination: "/research/houseplant-fertilizer-guide", permanent: true },
+      { source: "/soil/bugs-in-houseplant-soil", destination: "/guide/types-of-soil-bugs-comparison", permanent: true },
+      { source: "/guide/moss-pole-usage-guide", destination: "/review/moss-pole-guide", permanent: true },
       // 2026-06-28 commit 3553f09 でカテゴリ移動した記事の旧URLリダイレクト
       { source: "/guide/grow-light-electricity-cost", destination: "/research/grow-light-electricity-cost", permanent: true },
       { source: "/guide/houseplant-fertilizer-guide", destination: "/research/houseplant-fertilizer-guide", permanent: true },

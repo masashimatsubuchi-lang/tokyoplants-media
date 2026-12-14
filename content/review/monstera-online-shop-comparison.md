@@ -14,18 +14,15 @@ siblings:
     role: "冬越し"
   - slug: "guide/monstera-repotting-guide"
     role: "植え替え"
-  - slug: "species/monstera-deliciosa"
-    role: "図鑑・品種情報"
   - slug: "review/monstera-online-shop-comparison"
     role: "通販で買う"
 relatedSlugs:
   - "review/houseplant-online-shop-comparison"
   - "guide/monstera-care"
-  - "species/monstera-deliciosa"
   - "guide/buying-houseplants-online-in-winter"
   - "guide/repotting-after-purchase"
   - "guide/monstera-repotting-guide"
-  - "guide/moss-pole-usage-guide"
+  - "review/moss-pole-guide"
   - "guide/monstera-winter-care"
   - "species/variegated-monstera-types-comparison"
 baseProducts:
@@ -125,7 +122,7 @@ Amazonでは東京あてでも送料がかかる出品がありました。ま�
 - 床面積が限られる | 支柱（ヘゴ）仕立て | 縦にまとまり横幅を抑えやすい | good
 <!-- /illust -->
 
-モンステラは本来、気根で木に取りつきながら上へ登るつる性の植物です。支柱に気根がつくと葉が大きくなりやすいことは、[モンステラ・デリシオーサの図鑑](/species/monstera-deliciosa)でも説明しています。
+モンステラは本来、気根で木に取りつきながら上へ登るつる性の植物です。支柱に気根がつくと葉が大きくなりやすいことは、[モンステラ・デリシオーサの図鑑](/guide/monstera-care)でも説明しています。
 
 <!-- character-note character="kuro" type="tip" -->
 支柱なしで届いた株にも、あとから支柱は立てられる。ただ、根の張った鉢に棒を挿すと根を切りやすい。立てるなら、春の植え替えで根鉢を出したときに一緒にやるのが根にはいちばんやさしい。
@@ -181,7 +178,7 @@ Amazonでは東京あてでも送料がかかる出品がありました。ま�
 届いた鉢の土が乾いて見えても、箱の中で冷えていた株にすぐ水をあげるのは待ってね。根が水を吸えないまま土だけが湿った状態になりやすいの。まずは部屋の温度に慣らして、土の中まで乾いているのを確かめてからで大丈夫だよ。
 <!-- /character-note -->
 
-支柱なしの株に支柱を立てたい場合は「[モスポール（支柱）の使い方](/guide/moss-pole-usage-guide)」、日々の水やりや光の当て方は「[モンステラの育て方](/guide/monstera-care)」にまとめています。茎や葉にはシュウ酸カルシウムが含まれるので、ペットや小さな子どもが葉をかじらない場所に置いてください。
+支柱なしの株に支柱を立てたい場合は「[モスポール（支柱）の使い方](/review/moss-pole-guide)」、日々の水やりや光の当て方は「[モンステラの育て方](/guide/monstera-care)」にまとめています。茎や葉にはシュウ酸カルシウムが含まれるので、ペットや小さな子どもが葉をかじらない場所に置いてください。
 
 植え替えの時期が来たら、鉢をひと回り大きくし、水はけのよい土に替えます。tokyoplantsでは室内の観葉植物向けの培養土「I'm original SOIL（tokyoplantsプレミアム培養土）」を販売しています。
 

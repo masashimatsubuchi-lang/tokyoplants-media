@@ -14,7 +14,6 @@ relatedSlugs:
   - "research/monstera-species-list"
   - "guide/monstera-care"
   - "species/genus-monstera"
-  - "species/monstera-deliciosa"
 baseProducts:
   - title: "モンステラの商品一覧"
     url: "https://www.tokyoplants.com/categories/6382102"

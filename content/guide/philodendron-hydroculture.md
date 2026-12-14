@@ -13,7 +13,7 @@ relatedSlugs:
   - "soil/hydroculture-medium-comparison"
   - "guide/alocasia-hydroculture"
   - "guide/hydroculture-to-soil-transition"
-  - "soil/hydroculture-vs-soil"
+  - "soil/hydroponics-vs-hydroculture"
 baseProducts:
   - title: "HYDRO MINERAL 2L｜溶岩石×ゼオライトの培地"
     url: "https://www.tokyoplants.com/items/142692278"
@@ -47,7 +47,7 @@ amazonProducts:
 - **換水**：1〜2ヶ月に1回、容器と培地をすすぐ
 <!-- /key-facts -->
 
-逆にハイドロカルチャーから土に戻したい場合は[ハイドロカルチャーから土への植え替え方法](/guide/hydroculture-to-soil-transition)、そもそもどちらが自分に合うか迷っている方は[ハイドロカルチャーと土栽培の違い](/soil/hydroculture-vs-soil)もあわせてご覧ください。
+逆にハイドロカルチャーから土に戻したい場合は[ハイドロカルチャーから土への植え替え方法](/guide/hydroculture-to-soil-transition)、そもそもどちらが自分に合うか迷っている方は[ハイドロカルチャーと土栽培の違い](/soil/hydroponics-vs-hydroculture)もあわせてご覧ください。
 
 ## フィロデンドロンとハイドロカルチャーの相性
 

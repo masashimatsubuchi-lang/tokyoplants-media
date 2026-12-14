@@ -15,7 +15,7 @@ relatedSlugs:
   - "soil/repotting-soil-guide"
   - "guide/root-rot-causes-and-recovery"
   - "guide/repotting-houseplants-complete-guide"
-  - "guide/houseplant-fertilizer-calendar"
+  - "research/houseplant-fertilizer-guide"
   - "guide/cats-and-houseplants-safety"
   - "soil/best-soil-for-sansevieria"
   - "guide/winter-hardiness-ranking-houseplants"
@@ -179,7 +179,7 @@ siblings:
 | 液体肥料 | 規定倍率かそれより薄めにして、月1回程度 |
 | 与えないとき | 植え替え直後の2〜3週間、根腐れからの回復中、冬 |
 
-液肥を使う場合は、観葉植物用の液肥を規定倍率どおりかやや薄めに希釈し、水やりの代わりとして与えます。固形と液体を両方使う必要はなく、どちらか一方で十分です。「葉色が薄くなってきた」「新しい葉が明らかに小さい」といった変化がなければ、無施肥でも問題なく育ちます。他の観葉植物との年間スケジュールは[観葉植物の肥料カレンダー](/guide/houseplant-fertilizer-calendar)を参照してください。
+液肥を使う場合は、観葉植物用の液肥を規定倍率どおりかやや薄めに希釈し、水やりの代わりとして与えます。固形と液体を両方使う必要はなく、どちらか一方で十分です。「葉色が薄くなってきた」「新しい葉が明らかに小さい」といった変化がなければ、無施肥でも問題なく育ちます。他の観葉植物との年間スケジュールは[観葉植物の肥料カレンダー](/research/houseplant-fertilizer-guide)を参照してください。
 
 ## 植え替え
 

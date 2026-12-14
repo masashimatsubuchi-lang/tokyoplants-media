@@ -12,7 +12,6 @@ relatedSlugs:
   - "species/genus-monstera"
   - "species/monstera-burle-marxii-flame"
   - "species/monstera-adansonii"
-  - "species/monstera-deliciosa"
   - "guide/monstera-care"
   - "guide/monstera-repotting-guide"
   - "guide/monstera-hydroculture"

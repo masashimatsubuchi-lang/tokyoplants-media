@@ -14,7 +14,6 @@ relatedSlugs:
   - "species/ficus-elastica"
   - "species/ficus-lyrata"
   - "species/ficus-pumila"
-  - "guide/umbellata-care"
   - "guide/umbellata-repotting-guide"
   - "guide/root-rot-causes-and-recovery"
   - "species/ficus-audrey"

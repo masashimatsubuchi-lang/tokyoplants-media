@@ -15,7 +15,7 @@ relatedSlugs:
   - "guide/monstera-care"
   - "guide/pachira-care"
   - "guide/gajumaru-care"
-  - "guide/umbellata-care"
+  - "species/ficus-umbellata"
   - "guide/sansevieria-care"
   - "guide/pothos-care"
 baseProducts:
@@ -343,7 +343,7 @@ AND PLANTSは商品名がS・M・Lで、号数はページ内の別の表示に�
 
 <!-- product-banner -->
 
-植物ごとの育て方は、[モンステラ](/guide/monstera-care)、[パキラ](/guide/pachira-care)、[ガジュマル](/guide/gajumaru-care)、[ウンベラータ](/guide/umbellata-care)、[サンスベリア](/guide/sansevieria-care)、[ポトス](/guide/pothos-care)の各記事にまとめています。
+植物ごとの育て方は、[モンステラ](/guide/monstera-care)、[パキラ](/guide/pachira-care)、[ガジュマル](/guide/gajumaru-care)、[ウンベラータ](/species/ficus-umbellata)、[サンスベリア](/guide/sansevieria-care)、[ポトス](/guide/pothos-care)の各記事にまとめています。
 
 ## 比較方法と出典
 

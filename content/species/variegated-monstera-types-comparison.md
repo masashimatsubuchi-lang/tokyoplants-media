@@ -17,7 +17,6 @@ relatedSlugs:
   - "research/variegated-chimera-science"
   - "guide/variegated-plant-care-guide"
   - "species/genus-monstera"
-  - "species/monstera-deliciosa"
   - "guide/monstera-care"
 baseProducts:
   - title: "モンステラの商品一覧"
@@ -282,4 +281,4 @@ amazonProducts:
 2. **アルボ・ミント・ミラクルは「不安定さ込み」で楽しむ品種。** 価格の高さは供給の少なさと不安定さの裏返しで、経験を積んでから挑戦する。
 3. **価格は品種名ではなく斑の質・節の数・増殖方法で決まる。** 相場は幅で捉え、購入前は直近の葉と茎の斑を必ず確認する。
 
-各品種の詳しい育て方は、[アルボバリエガタ](/species/monstera-albo-variegata)・[タイコンステレーション](/species/monstera-thai-constellation)・[ミント](/species/monstera-mint)・[イエローマリリン](/species/monstera-yellow-marilyn)・[ミラクル](/species/monstera-miracle)の各図鑑ページへ。モンステラ属全体の品種一覧は[モンステラ属とは](/species/genus-monstera)、原種の基本は[モンステラ・デリシオーサ](/species/monstera-deliciosa)を参照してください。tokyoplantsの[モンステラの商品一覧](https://www.tokyoplants.com/categories/6382102)もあわせてご覧ください。
+各品種の詳しい育て方は、[アルボバリエガタ](/species/monstera-albo-variegata)・[タイコンステレーション](/species/monstera-thai-constellation)・[ミント](/species/monstera-mint)・[イエローマリリン](/species/monstera-yellow-marilyn)・[ミラクル](/species/monstera-miracle)の各図鑑ページへ。モンステラ属全体の品種一覧は[モンステラ属とは](/species/genus-monstera)、原種の基本は[モンステラ・デリシオーサ](/guide/monstera-care)を参照してください。tokyoplantsの[モンステラの商品一覧](https://www.tokyoplants.com/categories/6382102)もあわせてご覧ください。

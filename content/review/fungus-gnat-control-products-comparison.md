@@ -8,7 +8,7 @@ category: "review"
 tags: ["コバエ", "駆除グッズ", "スプレー", "観葉植物", "害虫対策"]
 author: "tokyoplants 編集部"
 relatedSlugs:
-  - "soil/bugs-in-houseplant-soil"
+  - "guide/types-of-soil-bugs-comparison"
   - "guide/fungus-gnat-prevention-rainy-season"
   - "review/houseplant-pest-control-tools"
   - "guide/no-bugs-houseplant-growing"

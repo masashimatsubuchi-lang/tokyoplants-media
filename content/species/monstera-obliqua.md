@@ -10,7 +10,6 @@ author: "tokyoplants 編集部"
 genus: "monstera"
 relatedSlugs:
   - "species/monstera-adansonii"
-  - "species/monstera-deliciosa"
   - "species/genus-monstera"
   - "guide/monstera-care"
   - "species/monstera-burle-marxii"

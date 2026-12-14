@@ -11,7 +11,6 @@ genus: "scindapsus"
 relatedSlugs:
   - "species/scindapsus-treubii-moonlight"
   - "species/scindapsus-pictus"
-  - "species/pothos-epipremnum-aureum"
   - "guide/pothos-care"
   - "soil/hydroculture-complete-guide"
   - "guide/scindapsus-winter-care"

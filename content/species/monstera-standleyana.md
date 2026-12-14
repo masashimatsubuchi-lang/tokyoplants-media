@@ -12,7 +12,6 @@ relatedSlugs:
   - "species/genus-monstera"
   - "species/monstera-albo-variegata"
   - "species/monstera-adansonii"
-  - "species/monstera-deliciosa"
   - "guide/monstera-care"
   - "soil/repotting-soil-guide"
 baseProducts:

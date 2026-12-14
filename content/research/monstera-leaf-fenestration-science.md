@@ -14,7 +14,6 @@ tags:
 author: "tokyoplants 編集部"
 relatedSlugs:
   - "species/genus-monstera"
-  - "species/monstera-deliciosa"
   - "species/monstera-adansonii"
   - "species/monstera-obliqua"
   - "species/monstera-standleyana"
@@ -65,7 +64,7 @@ amazonProducts:
 - 穴のある葉 | 成熟形の葉
 <!-- /illust -->
 
-この「幼形と成熟形で葉の形が大きく変わる」性質は異形葉性（heteroblasty）と呼ばれ、モンステラの穴の謎を考える上で重要な手がかりになっている。基本的な生育段階ごとの変化は[モンステラ属とは｜主な品種・育て方・特徴を解説](/species/genus-monstera)、[モンステラ・デリシオーサの育て方図鑑](/species/monstera-deliciosa)で詳しく解説している。
+この「幼形と成熟形で葉の形が大きく変わる」性質は異形葉性（heteroblasty）と呼ばれ、モンステラの穴の謎を考える上で重要な手がかりになっている。基本的な生育段階ごとの変化は[モンステラ属とは｜主な品種・育て方・特徴を解説](/species/genus-monstera)、[モンステラ・デリシオーサの育て方図鑑](/guide/monstera-care)で詳しく解説している。
 
 <!-- character-note character="kuro" type="tip" -->
 成熟した株なのに切れ込みが出ないときは、光だけでなく根の状態も疑ってみて。根詰まりや根腐れで根域が傷んでいても、切れ込みは不安定になるんだ。

@@ -12,7 +12,7 @@ relatedSlugs:
   - "soil/repotting-soil-guide"
   - "soil/indoor-houseplant-soil"
   - "soil/how-to-mix-soil-for-houseplants"
-  - "soil/bugs-in-houseplant-soil"
+  - "guide/types-of-soil-bugs-comparison"
 baseProducts:
   - title: "観葉植物の土『 I'm original SOIL（tokyoplantsプレミアム培養土） 』"
     url: "https://www.tokyoplants.com/items/99620939"
@@ -111,7 +111,7 @@ baseProducts:
 
 ### 品質にばらつきがある
 
-ミミズ堆肥は製造元やミミズの餌となる原料によって品質にばらつきが出やすい資材でもあります。発酵・分解が不十分なものが混ざっていると、期待したような虫の出にくさが得られなかったり、独特の臭いが残ったりすることもあります。信頼できるメーカーの完熟品を選ぶことが大切です。虫の発生原因について詳しく知りたい方は「[観葉植物の土に虫が湧く原因と対策](/soil/bugs-in-houseplant-soil)」も参考にしてください。
+ミミズ堆肥は製造元やミミズの餌となる原料によって品質にばらつきが出やすい資材でもあります。発酵・分解が不十分なものが混ざっていると、期待したような虫の出にくさが得られなかったり、独特の臭いが残ったりすることもあります。信頼できるメーカーの完熟品を選ぶことが大切です。虫の発生原因について詳しく知りたい方は「[観葉植物の土に虫が湧く原因と対策](/guide/types-of-soil-bugs-comparison)」も参考にしてください。
 
 <!-- character-note character="kuro" type="warning" -->
 袋を開けたときにツンとしたアンモニア臭や酸っぱいにおいがするものは、分解が終わりきっていないことがある。そういう袋は、室内の鉢には使わないほうが安心だよ。

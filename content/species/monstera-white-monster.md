@@ -14,7 +14,7 @@ relatedSlugs:
   - "species/monstera-albo-variegata"
   - "species/monstera-thai-constellation"
   - "species/genus-monstera"
-  - "species/monstera-deliciosa"
+  - "guide/monstera-care"
   - "research/variegated-chimera-science"
   - "guide/variegated-plant-care-guide"
   - "soil/best-soil-for-monstera"

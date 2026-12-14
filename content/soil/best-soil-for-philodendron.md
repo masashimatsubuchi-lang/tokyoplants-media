@@ -13,7 +13,7 @@ relatedSlugs:
   - "guide/philodendron-for-beginners"
   - "guide/repotting-houseplants-complete-guide"
   - "soil/kunzan-for-houseplants"
-  - "guide/moss-pole-usage-guide"
+  - "review/moss-pole-guide"
   - "soil/when-to-replace-soil"
   - "soil/reusing-houseplant-soil"
   - "soil/soil-amount-for-planters"
@@ -99,7 +99,7 @@ amazonProducts:
 どちらも共通して「通気性◎」が大前提です。
 
 <!-- callout type="tip" title="蔓性はコケ柱（モスポール）で土の負担が減る" -->
-蔓性のフィロデンドロンは、支柱に**気根を這わせると葉が一気に大型化**します。気根が支柱から水分を取れるようになると鉢の土に依存しなくなるため、結果として土を乾かし気味に管理でき、根腐れのリスクも下がります。「葉が大きくならない」と土ばかり疑う前に、支柱を立てているか確認してみてください。設置の時期と気根の誘導手順は[モスポール（支柱）の使い方](/guide/moss-pole-usage-guide)で解説しています。
+蔓性のフィロデンドロンは、支柱に**気根を這わせると葉が一気に大型化**します。気根が支柱から水分を取れるようになると鉢の土に依存しなくなるため、結果として土を乾かし気味に管理でき、根腐れのリスクも下がります。「葉が大きくならない」と土ばかり疑う前に、支柱を立てているか確認してみてください。設置の時期と気根の誘導手順は[モスポール（支柱）の使い方](/review/moss-pole-guide)で解説しています。
 <!-- /callout -->
 
 ### ベルベット系品種は特に通気重視

@@ -9,7 +9,6 @@ tags: ["モンステラ", "斑入り", "希少種"]
 author: "tokyoplants 編集部"
 genus: "monstera"
 relatedSlugs:
-  - "species/monstera-deliciosa"
   - "species/monstera-thai-constellation"
   - "species/genus-monstera"
   - "species/monstera-albo-variegata"

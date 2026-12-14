@@ -8,7 +8,6 @@ category: "guide"
 tags: ["ウンベラータ", "フィカス", "冬越し", "温度管理", "冬の水やり"]
 author: "tokyoplants 編集部"
 relatedSlugs:
-  - "guide/umbellata-care"
   - "species/ficus-umbellata"
   - "soil/best-soil-for-umbellata"
   - "guide/umbellata-repotting-guide"
@@ -37,8 +36,6 @@ amazonProducts:
     image: "https://m.media-amazon.com/images/I/519DlkRIg9L._AC_SL200_.jpg"
     note: "日中の葉水に使いやすい250mlの細かいミストの霧吹き。評価★4.1・レビュー92件（2026-11-10にAmazon商品ページで確認／在庫あり・出荷元と販売元Amazon.co.jp・Prime対象）"
 siblings:
-  - slug: "guide/umbellata-care"
-    role: "育て方の実務"
   - slug: "guide/umbellata-winter-care"
     role: "冬越し"
   - slug: "species/ficus-umbellata"
@@ -53,7 +50,7 @@ siblings:
 
 先に答えを書くと、ウンベラータの冬越しは**室内で、夜15℃以上を目標（10℃が下限）に、窓から少し離した明るい場所を定位置にして動かさず、水は土の中まで乾いてから3〜5日後**です。外やベランダでの冬越しはできません。
 
-この記事では冬の4か月に絞って、温度の目標、置き場所、水やりを秋から冬へどう落としていくか、暖房との付き合い方を整理します。すでに葉が落ちてしまった場合の原因の見分け方と、丸坊主になった株の復活手順は[ウンベラータの育て方](/guide/umbellata-care)にまとめています。
+この記事では冬の4か月に絞って、温度の目標、置き場所、水やりを秋から冬へどう落としていくか、暖房との付き合い方を整理します。すでに葉が落ちてしまった場合の原因の見分け方と、丸坊主になった株の復活手順は[ウンベラータの育て方](/species/ficus-umbellata)にまとめています。
 
 <!-- key-facts title="30秒でわかるウンベラータの冬越し" -->
 - **目標**：夜の最低温度**15℃以上**
@@ -199,7 +196,7 @@ siblings:
 
 ### 失敗2：葉が落ちたのを水不足と考えて水を足す
 
-冬の落葉の多くは寒さか環境の変化によるものです。水を足すと、葉が減って水を使わなくなった株の根を傷めます。落葉の原因の見分け方は[ウンベラータの育て方](/guide/umbellata-care)の診断表と、[冬に葉が落ちる理由の診断](/guide/winter-leaf-drop-diagnosis)へ。
+冬の落葉の多くは寒さか環境の変化によるものです。水を足すと、葉が減って水を使わなくなった株の根を傷めます。落葉の原因の見分け方は[ウンベラータの育て方](/species/ficus-umbellata)の診断表と、[冬に葉が落ちる理由の診断](/guide/winter-leaf-drop-diagnosis)へ。
 
 ### 失敗3：暖房の近くに寄せて15℃を稼ぐ
 
@@ -207,7 +204,7 @@ siblings:
 
 ### 失敗4：丸坊主になった株に肥料を与えて植え替える
 
-葉のない株は根を伸ばす力も弱く、肥料も吸えません。丸坊主の株の管理は[ウンベラータの育て方の「丸坊主になった株の復活手順」](/guide/umbellata-care)に沿って、温度を保ち、水を減らして春を待ちます。
+葉のない株は根を伸ばす力も弱く、肥料も吸えません。丸坊主の株の管理は[ウンベラータの育て方の「丸坊主になった株の復活手順」](/species/ficus-umbellata)に沿って、温度を保ち、水を減らして春を待ちます。
 
 ## まとめ
 
@@ -225,4 +222,4 @@ siblings:
 
 - Chen, J., McConnell, D.B., Henny, R.J., Everitt, K.C. "Cultural Guidelines for Commercial Production of Interiorscape Ficus" (ENH879/EP136), UF/IFAS Extension. Reviewed 10/2024.（室内の適温65〜80°F、光の急な変化への敏感さ、室内に置いた後約4週間は移動・剪定・植え替え・施肥を避ける、低温障害の症状と60°F、暖房器具の不調によるエチレンと落葉）https://edis.ifas.ufl.edu/publication/EP136
 
-※本記事は公開されている資料を編集部が整理したものです。編集部による独自の栽培試験は行っていません。UF/IFASの資料はフィカス属の生産・室内利用全般についてのもので、ウンベラータを個別に扱ったものではありません。温度と水やりの目安は、tokyoplants MEDIAの[フィカス・ウンベラータの図鑑](/species/ficus-umbellata)・[ウンベラータの育て方](/guide/umbellata-care)・[観葉植物の耐寒性ランキング](/guide/winter-hardiness-ranking-houseplants)の記載にそろえています。
+※本記事は公開されている資料を編集部が整理したものです。編集部による独自の栽培試験は行っていません。UF/IFASの資料はフィカス属の生産・室内利用全般についてのもので、ウンベラータを個別に扱ったものではありません。温度と水やりの目安は、tokyoplants MEDIAの[フィカス・ウンベラータの図鑑](/species/ficus-umbellata)・[ウンベラータの育て方](/species/ficus-umbellata)・[観葉植物の耐寒性ランキング](/guide/winter-hardiness-ranking-houseplants)の記載にそろえています。

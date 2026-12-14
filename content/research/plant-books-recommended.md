@@ -11,7 +11,6 @@ relatedSlugs:
   - "research/plant-movies-documentary"
   - "guide/monstera-care"
   - "soil/repotting-soil-guide"
-  - "species/monstera-deliciosa"
 amazonProducts:
   - title: "NHK趣味の園芸 観葉植物 パーフェクトブック"
     asin: "4141993379"

@@ -11,7 +11,7 @@ relatedSlugs:
   - "species/genus-monstera"
   - "species/genus-alocasia"
   - "species/genus-philodendron"
-  - "species/pothos-epipremnum-aureum"
+  - "guide/pothos-care"
   - "species/genus-calathea"
   - "species/genus-hoya"
   - "species/genus-peperomia"
@@ -160,7 +160,7 @@ ASPCAが各ページに記載している臨床症状は「口腔の刺激、口
 一方でザミオクルカスはサトイモ科であり、複数の園芸・動物病院系の解説が、他のサトイモ科と同様に不溶性シュウ酸カルシウムを含み口腔刺激を起こすと説明しています。**一次情報での確認が取れない以上、断定はできませんが、サトイモ科の一員として同じ扱い（猫に届かない場所で管理する）をするのが安全側の判断**です。詳しくは[ザミオクルカスの育て方](/guide/zamioculcas-care-guide)でも触れています。
 <!-- /callout -->
 
-tokyoplants MEDIAの図鑑記事でも、[モンステラ属](/species/genus-monstera)、[アロカシア属](/species/genus-alocasia)、[フィロデンドロン属](/species/genus-philodendron)、[ポトス](/species/pothos-epipremnum-aureum)の各ページでシュウ酸カルシウムについて触れています。あわせて確認してみてください。
+tokyoplants MEDIAの図鑑記事でも、[モンステラ属](/species/genus-monstera)、[アロカシア属](/species/genus-alocasia)、[フィロデンドロン属](/species/genus-philodendron)、[ポトス](/guide/pothos-care)の各ページでシュウ酸カルシウムについて触れています。あわせて確認してみてください。
 
 ### では、サトイモ科は猫がいたら育てられないのか
 
@@ -336,7 +336,7 @@ ASPCAのリストは全植物を網羅していません。掲載がないこと
 - [モンステラ属（*Monstera*）図鑑](/species/genus-monstera)
 - [アロカシア属（*Alocasia*）図鑑](/species/genus-alocasia)
 - [フィロデンドロン属（*Philodendron*）図鑑](/species/genus-philodendron)
-- [ポトス（*Epipremnum aureum*）図鑑](/species/pothos-epipremnum-aureum)
+- [ポトス（*Epipremnum aureum*）図鑑](/guide/pothos-care)
 - [カラテア属（*Calathea*）図鑑](/species/genus-calathea)
 - [ホヤ属（*Hoya*）図鑑](/species/genus-hoya)
 - [ペペロミア属（*Peperomia*）図鑑](/species/genus-peperomia)

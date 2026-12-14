@@ -10,7 +10,6 @@ author: "tokyoplants 編集部"
 relatedSlugs:
   - "research/houseplant-lover-gift-ideas"
   - "guide/monstera-care"
-  - "species/monstera-deliciosa"
 baseProducts:
   - title: "Leather Botanical Collection｜SISHICRAFT × tokyoplants"
     url: "https://www.tokyoplants.com/categories/7318231"

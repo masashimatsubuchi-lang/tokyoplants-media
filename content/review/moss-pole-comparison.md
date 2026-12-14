@@ -9,14 +9,11 @@ tags: ["モスポール", "観葉植物", "モンステラ", "気根", "誘引",
 author: "tokyoplants 編集部"
 siblings:
   - slug: "review/moss-pole-guide"
-    role: "基礎と仕組み"
-  - slug: "guide/moss-pole-usage-guide"
-    role: "設置のやり方"
+    role: "基礎と設置"
   - slug: "review/moss-pole-comparison"
     role: "製品の比較"
 relatedSlugs:
   - "review/moss-pole-guide"
-  - "guide/moss-pole-usage-guide"
   - "guide/monstera-care"
   - "guide/monstera-hydroculture"
   - "guide/repotting-houseplants-complete-guide"
@@ -230,7 +227,7 @@ amazonProducts:
 
 植え替えのタイミングでモスポールを導入すれば、根への負担も最小限にできます。用土選びとあわせて、植物本来の生育リズムを引き出す環境づくりに役立ててください。
 
-買う商品が決まったら、設置のタイミング・属ごとの判断・すでに大きく育った株への後付け手順は[モスポール（支柱）の使い方｜いつ・どう設置する](/guide/moss-pole-usage-guide)を参照してください。
+買う商品が決まったら、設置のタイミング・属ごとの判断・すでに大きく育った株への後付け手順は[モスポール（支柱）の使い方｜いつ・どう設置する](/review/moss-pole-guide)を参照してください。
 
 → 関連商品
 - [観葉植物の土『 I'm original SOIL（tokyoplantsプレミアム培養土） 』](https://www.tokyoplants.com/items/99620939)

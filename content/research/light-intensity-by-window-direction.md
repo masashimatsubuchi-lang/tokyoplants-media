@@ -9,7 +9,7 @@ tags: ["光量", "置き場所", "日照", "研究"]
 author: "tokyoplants 編集部"
 relatedSlugs:
   - "guide/monstera-care"
-  - "species/pothos-epipremnum-aureum"
+  - "guide/pothos-care"
   - "guide/plant-not-recovering-after-repotting"
   - "research/houseplant-grow-light-guide"
   - "guide/sunlight-replacement-light"

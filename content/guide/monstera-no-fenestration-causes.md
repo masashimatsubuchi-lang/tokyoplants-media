@@ -12,7 +12,6 @@ relatedSlugs:
   - "guide/monstera-care"
   - "guide/monstera-repotting-guide"
   - "species/genus-monstera"
-  - "species/monstera-deliciosa"
   - "review/moss-pole-comparison"
 baseProducts:
   - title: "観葉植物の土『 I'm original SOIL（tokyoplantsプレミアム培養土） 』"

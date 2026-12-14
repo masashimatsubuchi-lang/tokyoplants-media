@@ -9,7 +9,7 @@ tags: ["底面給水", "ハイドロカルチャー", "水やり", "培地"]
 author: "tokyoplants 編集部"
 relatedSlugs:
   - "soil/hydroculture-medium-comparison"
-  - "soil/hydroculture-vs-soil"
+  - "soil/hydroponics-vs-hydroculture"
   - "soil/improve-drainage-for-houseplants"
   - "guide/root-rot-causes-and-recovery"
   - "soil/drainage-stones-guide"

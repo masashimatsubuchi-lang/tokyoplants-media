@@ -9,7 +9,7 @@ tags: ["ハイドロカルチャー", "水耕栽培", "植え替え", "根腐れ
 author: "tokyoplants 編集部"
 appCta: "移行後の4週間は、水やりの間隔が結果を分けます。次にあげる日を通知で受け取れます。"
 relatedSlugs:
-  - "soil/hydroculture-vs-soil"
+  - "soil/hydroponics-vs-hydroculture"
   - "soil/repotting-soil-guide"
   - "guide/repotting-houseplants-complete-guide"
   - "soil/how-to-mix-soil-for-houseplants"
@@ -71,7 +71,7 @@ amazonProducts:
 - **植え替え直後は半日陰で養生し、過湿を絶対に避ける**
 - **2〜4週間は新根の発生を待つ管理に徹する**
 
-焦って肥料を与えたり毎日水やりをしたりすると、ほぼ失敗します。そもそも自分の環境でどちらの管理が向くか迷っている段階なら、[ハイドロカルチャーと土の違い](/soil/hydroculture-vs-soil)で比較してから決めても遅くありません。
+焦って肥料を与えたり毎日水やりをしたりすると、ほぼ失敗します。そもそも自分の環境でどちらの管理が向くか迷っている段階なら、[ハイドロカルチャーと土の違い](/soil/hydroponics-vs-hydroculture)で比較してから決めても遅くありません。
 
 ## なぜハイドロから土への植え替えで枯れるのか
 

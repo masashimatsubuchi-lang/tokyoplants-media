@@ -8,11 +8,11 @@ tags: ["春", "3月", "4月", "水やり", "害虫対策", "育て方"]
 author: "tokyoplants 編集部"
 relatedSlugs:
   - "guide/best-time-to-repot-houseplants"
-  - "guide/houseplant-fertilizer-calendar"
+  - "research/houseplant-fertilizer-guide"
   - "guide/winter-watering-houseplants"
   - "guide/spider-mites-houseplants-control"
   - "guide/scale-insects-houseplants-control"
-  - "soil/bugs-in-houseplant-soil"
+  - "guide/types-of-soil-bugs-comparison"
   - "research/light-intensity-by-window-direction"
 baseProducts:
   - title: "観葉植物の土『 I'm original SOIL（tokyoplantsプレミアム培養土） 』"
@@ -112,7 +112,7 @@ amazonProducts:
 - **表土を常時湿らせない**: 受け皿の水を残さず、表土が乾く時間をつくります。コバエは湿った有機質に産卵するため、これだけで発生基盤を断てます
 - **発生株は即隔離**: 1株で見つけたら周囲の株から離し、物理除去で対応します。薬剤は必要に応じてその後に検討します
 
-種類別の詳しい対処は「[観葉植物のハダニ対策完全ガイド](/guide/spider-mites-houseplants-control)」「[観葉植物のカイガラムシ対策完全版](/guide/scale-insects-houseplants-control)」「[観葉植物の土に虫が湧く原因と対策](/soil/bugs-in-houseplant-soil)」を参照してください。
+種類別の詳しい対処は「[観葉植物のハダニ対策完全ガイド](/guide/spider-mites-houseplants-control)」「[観葉植物のカイガラムシ対策完全版](/guide/scale-insects-houseplants-control)」「[観葉植物の土に虫が湧く原因と対策](/guide/types-of-soil-bugs-comparison)」を参照してください。
 
 週1回の点検で葉裏を見るルーペ、コバエを捕まえる粘着シート、弱い送風に使うサーキュレーターです。
 
@@ -141,7 +141,7 @@ amazonProducts:
 - **4月**: 新芽が動いた株だけ低濃度で開始
 - **5月**: 展開が続いている株は通常の濃度・頻度へ
 
-年間の施肥サイクル全体は「[観葉植物の肥料カレンダー完全版](/guide/houseplant-fertilizer-calendar)」で解説しています。
+年間の施肥サイクル全体は「[観葉植物の肥料カレンダー完全版](/research/houseplant-fertilizer-guide)」で解説しています。
 
 <!-- character-note character="kuro" type="point" -->
 肥料は「成長を引き出す」ものではなく「成長している根を後押しする」もの。新芽という合図が出る前に与えても、根が受け取れない。株ごとに合図を待つのが春の施肥の基本だ。
@@ -179,7 +179,7 @@ amazonProducts:
 - **植え替え**: 最低気温15℃の安定と新芽を待ち、4〜5月に
 - **肥料**: 新芽が動いた株から低濃度で。3月は停止のまま
 
-迷ったときは冒頭の月別チェックリストに戻り、「今月はどこまで」を確認してください。植え替えの時期判断は「[観葉植物の植え替え時期はいつ？](/guide/best-time-to-repot-houseplants)」、施肥の年間サイクルは「[観葉植物の肥料カレンダー完全版](/guide/houseplant-fertilizer-calendar)」が続きの記事です。
+迷ったときは冒頭の月別チェックリストに戻り、「今月はどこまで」を確認してください。植え替えの時期判断は「[観葉植物の植え替え時期はいつ？](/guide/best-time-to-repot-houseplants)」、施肥の年間サイクルは「[観葉植物の肥料カレンダー完全版](/research/houseplant-fertilizer-guide)」が続きの記事です。
 
 ---
 

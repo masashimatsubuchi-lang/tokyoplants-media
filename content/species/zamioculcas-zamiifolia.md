@@ -13,7 +13,7 @@ relatedSlugs:
   - "soil/repotting-soil-guide"
   - "guide/repotting-houseplants-complete-guide"
   - "soil/improve-drainage-for-houseplants"
-  - "species/zamioculcas-raven"
+  - "research/zamioculcas-raven-color-science"
   - "species/aspidistra-elatior"
   - "guide/zamioculcas-winter-care"
 baseProducts:
@@ -82,7 +82,7 @@ amazonProducts:
 | 品種名 | 葉の色・特徴 | 入手難易度 | 価格帯 |
 |--------|-----------|---------|-------|
 | 基本種（グリーン） | 濃緑・光沢あり | 容易 | 低 |
-| [レイヴン（Raven）](/species/zamioculcas-raven) | 黒紫〜漆黒 | やや難 | 中〜高 |
+| [レイヴン（Raven）](/research/zamioculcas-raven-color-science) | 黒紫〜漆黒 | やや難 | 中〜高 |
 | バリエガータ | 斑入り（個体差大） | 難 | 高 |
 
 ### 基本種（グリーン）
@@ -91,7 +91,7 @@ amazonProducts:
 
 ### レイヴン（Raven）
 
-新芽は明るい緑色で展開し、成熟するにつれて黒紫〜漆黒へと変化する劇的な品種。完全に成熟した葉の黒さは観葉植物の中でも際立って個性的で、モノトーンインテリアとの相性が抜群。<mark>**緑から黒への変化は不均一に進むため、一株の中に緑と黒が混在する状態が続く。** これは欠陥ではなく、この品種の正常な姿。</mark>黒く色づく仕組みと基本種との管理の違いは[ザミオクルカス・レイブン（黒葉品種）の魅力と育て方](/species/zamioculcas-raven)で詳しく解説している。
+新芽は明るい緑色で展開し、成熟するにつれて黒紫〜漆黒へと変化する劇的な品種。完全に成熟した葉の黒さは観葉植物の中でも際立って個性的で、モノトーンインテリアとの相性が抜群。<mark>**緑から黒への変化は不均一に進むため、一株の中に緑と黒が混在する状態が続く。** これは欠陥ではなく、この品種の正常な姿。</mark>黒く色づく仕組みと基本種との管理の違いは[ザミオクルカス・レイブン（黒葉品種）の魅力と育て方](/research/zamioculcas-raven-color-science)で詳しく解説している。
 
 ### バリエガータ（斑入り）
 

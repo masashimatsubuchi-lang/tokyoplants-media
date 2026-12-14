@@ -17,7 +17,6 @@ relatedSlugs:
   - "species/genus-anthurium"
   - "species/velvet-anthurium-types-comparison"
   - "soil/best-soil-for-anthurium"
-  - "guide/houseplant-fertilizer-calendar"
   - "research/houseplant-fertilizer-guide"
 baseProducts:
   - title: "観葉植物の土『 I'm original SOIL（tokyoplantsプレミアム培養土） 』"
@@ -280,7 +279,7 @@ UF/IFASの生産指針には、光が強すぎると葉の色が薄くなり、*
 - 与えるのは夜も15℃以上の4〜9月。植え替え後は約1か月あけ、新しい葉が動いてから再開する。冬は止める
 - 下葉の黄変と葉先の焼けは与えすぎのサイン。水を通して流し、2〜3週間止める。葉色が薄いときは光も疑う
 
-花が咲かないときは[アンスリウムの花が咲かない](/guide/anthurium-flowering)、観葉植物全体の肥料の時期は[観葉植物の肥料カレンダー](/guide/houseplant-fertilizer-calendar)もあわせてどうぞ。
+花が咲かないときは[アンスリウムの花が咲かない](/guide/anthurium-flowering)、観葉植物全体の肥料の時期は[観葉植物の肥料カレンダー](/research/houseplant-fertilizer-guide)もあわせてどうぞ。
 
 ### 参考にした資料
 

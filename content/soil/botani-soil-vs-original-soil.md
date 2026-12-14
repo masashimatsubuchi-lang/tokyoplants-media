@@ -19,7 +19,7 @@ relatedSlugs:
   - "soil/protoleaf-vs-original-soil"
   - "soil/akadama-hard-vs-regular"
   - "soil/kanuma-soil-for-houseplants"
-  - "soil/bugs-in-houseplant-soil"
+  - "guide/types-of-soil-bugs-comparison"
   - "soil/repotting-soil-guide"
 baseProducts:
   - title: "観葉植物の土『 I'm original SOIL（tokyoplantsプレミアム培養土） 』"
@@ -159,7 +159,7 @@ Amazonでは3Lが取り扱われています。**¥2,480・★4.3（62件）・�
 
 室内で植物を育てていて一番うんざりするのが、土からコバエが湧いてくることです。キノコバエ類の幼虫は未分解の有機物を餌にするため、腐葉土や堆肥を多く含む培養土ほど発生しやすくなります。botani soilは赤玉土・鹿沼土といった無機質の粒を主原料にすることで、この餌そのものを減らす設計を取っています。
 
-ただし「無機質の土にすれば虫ゼロ」ではありません。受け皿に水が溜まったまま、屋外から鉢を持ち込んだ、古い土を再利用した——こうした条件が重なれば、どんな土でも虫は発生し得ます。仕組みと対策は[観葉植物の土に虫が湧く原因と対策](/soil/bugs-in-houseplant-soil)にまとめています。
+ただし「無機質の土にすれば虫ゼロ」ではありません。受け皿に水が溜まったまま、屋外から鉢を持ち込んだ、古い土を再利用した——こうした条件が重なれば、どんな土でも虫は発生し得ます。仕組みと対策は[観葉植物の土に虫が湧く原因と対策](/guide/types-of-soil-bugs-comparison)にまとめています。
 
 ### 2. 「色の変化」で水やりの判断ができる
 

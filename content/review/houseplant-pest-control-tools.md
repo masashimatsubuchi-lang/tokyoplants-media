@@ -8,7 +8,7 @@ category: "review"
 tags: ["虫対策", "コバエ", "ハダニ", "カイガラムシ", "農薬", "観葉植物"]
 author: "tokyoplants 編集部"
 relatedSlugs:
-  - "soil/bugs-in-houseplant-soil"
+  - "guide/types-of-soil-bugs-comparison"
   - "soil/mold-on-houseplant-soil"
   - "soil/repotting-soil-guide"
   - "guide/no-bugs-houseplant-growing"
@@ -50,7 +50,7 @@ amazonProducts:
 | 発生場所・見た目の特徴 | よくいる虫 | 詳しい記事 |
 |---|---|---|
 | 土の表面や鉢の中を小さい虫が飛ぶ・跳ねる | コバエ・キノコバエ・トビムシ | [コバエ・キノコバエ・トビムシの見分け方はこちら](/guide/types-of-soil-bugs-comparison) |
-| 土に虫がいるが種類まで特定したい | コバエ・キノコバエ（土に湧く虫全般） | [土に湧く虫の原因と対策はこちら](/soil/bugs-in-houseplant-soil) |
+| 土に虫がいるが種類まで特定したい | コバエ・キノコバエ（土に湧く虫全般） | [土に湧く虫の原因と対策はこちら](/guide/types-of-soil-bugs-comparison) |
 | 葉の裏に白い点々が広がる・細い糸を張る | ハダニ | [ハダニの駆除方法はこちら](/guide/spider-mites-houseplants-control) |
 | 葉や茎に白い綿状のもの・茶色いカサブタ状のものが付着 | カイガラムシ | [カイガラムシの駆除方法はこちら](/guide/scale-insects-houseplants-control) |
 | 新しく購入した株にすでに虫がいる、または心配 | 種類を問わず要注意 | [購入後の隔離・虫チェック方法はこちら](/guide/quarantine-new-plant-pests-guide) |
