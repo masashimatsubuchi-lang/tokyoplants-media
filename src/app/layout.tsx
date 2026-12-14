@@ -125,6 +125,8 @@ export default function RootLayout({
     name: "tokyoplants",
     alternateName: ["トーキョープランツ", "東京プランツ"],
     url: "https://www.tokyoplants.com",
+    // ロゴ（2026-12-14 オーナー提供。緑地に白文字、正方形）
+    logo: "https://media.tokyoplants.com/images/tokyoplants-logo.png",
     description:
       "観葉植物専門店。培養土「I'm original SOIL」やリーフタオル等の園芸用品の販売、観葉植物の専門メディア運営、お世話・成長記録アプリ「Green Collection」の開発を行う。",
     knowsAbout: [

@@ -24,6 +24,7 @@ export default function ArticleJsonLd({ post, siteUrl = "https://media.tokyoplan
     publisher: {
       "@type": "Organization",
       name: "tokyoplants",
+      logo: { "@type": "ImageObject", url: `${siteUrl}/images/tokyoplants-logo.png`, width: 600, height: 600 },
     },
     mainEntityOfPage: {
       "@type": "WebPage",
