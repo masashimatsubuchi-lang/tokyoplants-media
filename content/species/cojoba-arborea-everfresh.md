@@ -3,11 +3,12 @@ image: "https://images.unsplash.com/photo-1785833530667-ebf1a5f996da?w=1200&q=80
 title: "エバーフレッシュ完全図鑑｜冬の葉落ち・就眠運動・剪定の育て方"
 description: "エバーフレッシュ（Cojoba arborea var. angustifolia）の学名の来歴、就眠運動の仕組み、冬に葉が落ちる理由と復活の見極め、葉が閉じないときの切り分け、剪定・仕立て直しの手順まで図鑑形式で解説します。"
 date: "2026-09-21"
-updated: "2026-12-14"
+updated: "2026-12-15"
 category: "species"
 tags: ["エバーフレッシュ", "マメ科", "就眠運動", "剪定", "冬越し"]
 author: "tokyoplants 編集部"
 relatedSlugs:
+  - "species/syzygium-jiewhoei"
   - "soil/best-soil-for-everfresh"
   - "guide/winter-watering-houseplants"
   - "research/prayer-plant-nyctinasty-science"

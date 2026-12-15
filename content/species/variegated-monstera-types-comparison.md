@@ -3,12 +3,13 @@ image: "https://images.unsplash.com/photo-1671391510017-3e39a3c51229?w=1200&q=80
 title: "斑入りモンステラの種類比較｜アルボ・タイコン・ミント"
 description: "斑入りモンステラ7品種（アルボ・タイコンステレーション・ミント・イエローマリリン・ミラクル・オーレア・ボルシギアナミント）を斑の色・安定性・価格帯・難易度で比較。フルムーン・ハーフムーンなど斑のパターン解説と購入前チェックリスト付き。"
 date: "2026-09-22"
-updated: "2026-12-08"
+updated: "2026-12-15"
 category: "species"
 genus: "monstera"
 tags: ["モンステラ", "斑入り", "品種比較", "希少種", "バリエガータ"]
 author: "tokyoplants 編集部"
 relatedSlugs:
+  - "species/monstera-green-on-green"
   - "species/monstera-albo-variegata"
   - "species/monstera-thai-constellation"
   - "species/monstera-mint"
@@ -37,6 +38,8 @@ siblings:
     role: "タイコン単体"
   - slug: "species/monstera-mint"
     role: "ミント単体"
+  - slug: "species/monstera-devil-monster"
+    role: "デビルモンスター"
   - slug: "species/variegated-monstera-types-comparison"
     role: "7品種の比較"
 amazonProducts:
@@ -177,6 +180,8 @@ amazonProducts:
 - 難易度: ★★★★☆
 - 備考: 節間が長く成長が速いボルシギアナ系。デリシオーサ・ミントとは別物として扱う
 <!-- /cards -->
+
+この7品種のほかに、クリーム色と緑が細かく混ざる[デビルモンスター](/species/monstera-devil-monster)や、黄色に変わらず緑の濃淡のまま育つ[グリーンオングリーン](/species/monstera-green-on-green)も流通しています。オーレアと迷う黄緑の斑は、グリーンオングリーンの記事で見分け方を整理しています。
 
 「アルボ」は厳密にはデリシオーサ系の'Albo Variegata'と、小型のボルシギアナ系の「アルボ・ボルシギアナ」が混在して流通しています。国内で「アルボ」として出回る株の多くはボルシギアナ系で、葉が一回り小さく節間が長め、成長が速いのが特徴です。デリシオーサ系かボルシギアナ系かは、[モンステラ属の図鑑](/species/genus-monstera)で解説している葉柄基部の「耳（auricle）」の有無や節間の長さで見分けます。
 

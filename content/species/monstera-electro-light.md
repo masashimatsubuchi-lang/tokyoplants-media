@@ -3,7 +3,7 @@ image: "https://images.unsplash.com/photo-1723650226205-b53e61b09452?w=1200&q=80
 title: "モンステラ・エレクトロライト｜Monstera 'Electro Light' 図鑑"
 description: "モンステラ・エレクトロライト（Monstera 'Electro Light'）の特徴・育て方を解説。明るいライムグリーン〜ゴールドの発色が鮮烈な希少モンステラカルチバーの図鑑ページです。"
 date: "2026-06-09"
-updated: "2026-12-01"
+updated: "2026-12-15"
 category: "species"
 genus: "monstera"
 tags:
@@ -125,6 +125,8 @@ amazonProducts:
 | [Yellow Marilyn](/species/monstera-yellow-marilyn) | キメラ型イエロー斑 | 緑地×イエロー斑 | 極めて高 | ★★★★☆ | 一枚ごとの斑の変化を楽しみたい人 |
 | [Albo Variegata](/species/monstera-albo-variegata) | キメラ型白斑 | 緑地×ホワイト斑 | 高 | ★★★★☆ | コントラストの強さを最優先する人 |
 | [Thai Constellation](/species/monstera-thai-constellation) | 変異型クリーム斑 | 深緑×クリームスポット | 中 | ★★★☆☆ | 入手しやすさと斑の安定性を両立したい人 |
+
+葉全体ではなく、1枚の中に緑の濃淡が混ざる株なら、[グリーンオングリーン](/species/monstera-green-on-green)の可能性があります。
 
 ---
 

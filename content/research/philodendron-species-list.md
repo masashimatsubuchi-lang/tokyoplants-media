@@ -3,7 +3,7 @@ image: "https://images.unsplash.com/photo-1637311252429-634d760e08b2?w=1200&q=80
 title: "フィロデンドロン属 全種一覧｜Kew POWO準拠の学名データベース"
 description: "フィロデンドロン属（Philodendron）の学名一覧を、英国キュー王立植物園が運営するKew Plants of the World Online（POWO）の分類情報に基づいて整理。tokyoplants既存図鑑記事との対応、バーキン・プリンスオブオレンジなど交配品種と学名の関係まで一次情報だけで構成したリファレンス記事です。"
 date: "2026-09-09"
-updated: "2026-12-14"
+updated: "2026-12-15"
 category: "research"
 tags: ["フィロデンドロン", "分類", "原種", "図鑑"]
 author: "tokyoplants 編集部"
@@ -819,7 +819,7 @@ amazonProducts:
 | 569 | *Philodendron tachirense* | G.S.Bunting |
 | 570 | *Philodendron tarmense* | Engl. |
 | 571 | ***Philodendron tatei*** | K.Krause（[レッドコンゴの交配親として言及](/species/philodendron-red-congo)） |
-| 572 | *Philodendron tenue* | K.Koch & Augustin |
+| 572 | ***Philodendron tenue*** | K.Koch & Augustin（[育て方図鑑あり](/species/philodendron-tenue)） |
 | 573 | *Philodendron tenuipes* | Engl. |
 | 574 | *Philodendron tenuispadix* | E.G.Gonç. |
 | 575 | *Philodendron teretipes* | Sprague |

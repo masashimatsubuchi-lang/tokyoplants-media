@@ -3,7 +3,7 @@ image: "https://baseec-img-mng.akamaized.net/images/item/origin/de556548d9cf0b9f
 title: "モンステラ・ホワイトモンスター｜白い新葉に緑が差す斑とミントとの違い"
 description: "新しい葉はほぼ白で開き、育つにつれて緑が差してくる斑入りモンステラ。ミント・アルボ・タイコンとの見分け方と、白い葉を傷めない光・温度・湿度の目安、斑を残す挿し木を解説。"
 date: "2026-12-07"
-updated: "2026-12-07"
+updated: "2026-12-15"
 category: "species"
 genus: "monstera"
 tags: ["モンステラ", "ホワイトモンスター", "斑入り", "希少種", "White Monster"]
@@ -32,6 +32,8 @@ baseProducts:
 siblings:
   - slug: "species/monstera-white-monster"
     role: "ホワイトモンスター"
+  - slug: "species/monstera-devil-monster"
+    role: "デビルモンスター"
   - slug: "species/monstera-mint"
     role: "ミント単体"
   - slug: "species/monstera-albo-variegata"
@@ -124,7 +126,7 @@ amazonProducts:
 海外の愛好家のブログでは、組織培養のミントの苗が「White Monster」の名で売られている例があるとの指摘があります。名前の扱いが揺れている品種なので、購入時は名前より**新しい葉と古い葉の色の差**を写真で確かめるのが確実です。組織培養で量産されているかどうかは、確かな情報が見つかりませんでした。
 <!-- /callout -->
 
-色合いの似た「Devil Monster（デビルモンスター）」という名の株も流通しています。白と緑の色合いは似るものの、葉の形が違う別の株として紹介されています。
+色合いの似た「Devil Monster（[デビルモンスター](/species/monstera-devil-monster)）」という名の株も流通しています。白と緑の色合いは似るものの、葉の形が違う別の株として紹介されています。
 
 ## 近い品種との違い
 

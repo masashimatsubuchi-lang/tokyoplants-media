@@ -3,6 +3,7 @@ image: "https://baseec-img-mng.akamaized.net/images/item/origin/39b3953d46045898
 title: "モンステラ・タイコンステレーション｜斑入りモンステラの特徴と育て方"
 description: "モンステラ・タイコンステレーション（Thai Constellation）の基本情報、組織培養で安定した斑の仕組み、アルボとの比較、育て方、増やし方、よくあるトラブルを解説します。"
 date: "2026-06-09"
+updated: "2026-12-15"
 category: "species"
 tags: ["モンステラ", "タイコンステレーション", "斑入り"]
 author: "tokyoplants 編集部"
@@ -33,6 +34,8 @@ siblings:
     role: "タイコン単体"
   - slug: "species/monstera-mint"
     role: "ミント単体"
+  - slug: "species/monstera-devil-monster"
+    role: "デビルモンスター"
   - slug: "species/variegated-monstera-types-comparison"
     role: "7品種の比較"
 amazonProducts:

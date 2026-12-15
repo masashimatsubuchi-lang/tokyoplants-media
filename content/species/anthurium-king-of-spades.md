@@ -3,7 +3,7 @@ image: "https://baseec-img-mng.akamaized.net/images/item/origin/aff7f4ee4dba8252
 title: "アンスリウム キング オブ スペード（KOS）｜丸い葉の特徴と実生の個体差"
 description: "KOSは丸みの強いハート形の葉に淡い葉脈が走るビロード系の交配種。親や作出の記録は確かめられず、実生は1株ずつ姿が違います。冬15℃以上・湿度60%以上の管理も解説。"
 date: "2026-12-07"
-updated: "2026-12-07"
+updated: "2026-12-15"
 category: "species"
 tags: ["アンスリウム", "キングオブスペード", "KOS", "ビロード系", "交配種", "葉もの"]
 author: "tokyoplants 編集部"
@@ -11,6 +11,7 @@ genus: "anthurium"
 relatedSlugs:
   - "species/genus-anthurium"
   - "research/anthurium-hybrid-names-guide"
+  - "species/anthurium-ace-of-spades"
   - "species/velvet-anthurium-types-comparison"
   - "species/anthurium-crystallinum"
   - "species/anthurium-papillilaminum"
@@ -114,9 +115,9 @@ KOSの葉は、幅が広く、全体に丸みのあるハート形になりま�
 
 ### 'King of Spades' という名前
 
-名前は英語でトランプの「スペードのキング」です。黒っぽい葉の交配種には、トランプにちなんだ名前がいくつかあります。代表が、先に知られていた 'Ace of Spades'（スペードのエース）です。
+名前は英語でトランプの「スペードのキング」です。黒っぽい葉の交配種には、トランプにちなんだ名前がいくつかあります。代表が、先に知られていた ['Ace of Spades'（エース オブ スペード）](/species/anthurium-ace-of-spades)です。
 
-国際アロイド協会（IAS）系の品種登録サイトによると、'Ace of Spades' はデニス・ロトランテが作出し、1988年に発表しました。名前は葉の色と形に由来すると登録されています。
+国際アロイド協会（IAS）系の品種登録サイトによると、'Ace of Spades' はデニス・ロトランテが種から育てた株の中から選び、1988年に発表しました。名前は葉の色と形に由来すると登録されています。
 
 'King of Spades' の命名の経緯を書いた記録は、今回の調査では見つかりませんでした。名前が似ていても、AOSとKOSは**別の品種**です。
 
@@ -150,6 +151,7 @@ KOSと見比べられることが多い3つを並べます。親として名前�
 - 葉の形: **細長め**の大きなハート形
 - 葉色: **黒に近い**ビロード
 - 見分け方: 葉が長く、色が暗い
+- 詳細: [エース オブ スペードの図鑑](/species/anthurium-ace-of-spades)
 
 #### クリスタリナム
 - 区分: **原種**

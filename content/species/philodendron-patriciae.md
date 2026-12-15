@@ -3,12 +3,13 @@ image: "https://images.unsplash.com/photo-1767635441824-dd9e64ed8f10?w=1200&q=80
 title: "フィロデンドロン・パトリシエは支柱で大きく育つほど葉が波打つ"
 description: "フィロデンドロン・パトリシエ（パトリシアエ）は、幼株の平らな葉が支柱に気根を活着させて大きく育つほど波打つ着生種。湿度60〜80%と粗い培地を両立させる育て方も図鑑で解説。"
 date: "2026-06-09"
-updated: "2026-11-27"
+updated: "2026-12-15"
 category: "species"
 tags: ["フィロデンドロン", "大型種", "コレクター"]
 author: "tokyoplants 編集部"
 genus: "philodendron"
 relatedSlugs:
+  - "species/philodendron-tenue"
   - "species/philodendron-gloriosum"
   - "species/philodendron-melanochrysum"
   - "species/genus-philodendron"
@@ -110,6 +111,8 @@ amazonProducts:
 | 難易度 | 中級〜上級 | 中級 | 上級 |
 
 波打ち葉の圧倒的なスケールという点ではベイチーに共通しますが、パトリシエはフィロデンドロン属ならではの育てやすさと着生性を持ち合わせています。メラノクリサムと同じ属として、栽培環境はほぼ共通で管理できます。
+
+側脈の多いフィロデンドロンには[テヌー](/species/philodendron-tenue)もあります。葉の長さが幅の1.2〜3.1倍と幅広く、付け根が深いハート形なので、細長いパトリシエとは形で見分けられます。
 
 ---
 

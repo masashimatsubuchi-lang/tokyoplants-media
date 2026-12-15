@@ -3,7 +3,7 @@ image: /images/products/genus-anthurium-header.jpg
 title: アンスリウム属とは｜主な品種・育て方・特徴を解説
 description: "アンスリウム属の基本情報と代表品種、種ごとに異なる耐寒温度・必要湿度の一覧、花が咲かないときの切り分け、用土の配合までまとめた図鑑ページです。"
 date: '2026-02-17'
-updated: "2026-12-14"
+updated: "2026-12-15"
 category: species
 tags:
   - アンスリウム
@@ -11,6 +11,8 @@ tags:
   - サトイモ科
 author: tokyoplants 編集部
 relatedSlugs:
+  - "species/anthurium-skg-silver"
+  - "species/anthurium-ace-of-spades"
   - "species/anthurium-king-of-spades"
   - "guide/anthurium-care-for-beginners"
   - "guide/root-rot-causes-and-recovery"
@@ -133,6 +135,10 @@ amazonProducts:
 ### ベイチー（*A. veitchii*）
 
 「キング・アンスリウム」と呼ばれる大型の葉もの種。波打つ葉の表面は独特の光沢があり、成熟時には1.5〜2mを超えることも珍しくない。成長は遅いが、成熟した株の迫力は圧倒的。
+
+### 園芸品種・交配種
+
+原種のほかに、選抜や交配で生まれた品種も多い。黒に近いビロード葉の[エース オブ スペード（AOS）](/species/anthurium-ace-of-spades)、丸みの強い葉の[キング オブ スペード（KOS）](/species/anthurium-king-of-spades)、銀の葉脈が太く広がる[SKGシルバー](/species/anthurium-skg-silver)などがある。ラベルの読み方は[アンスリウム交配株の読み方](/research/anthurium-hybrid-names-guide)で解説している。
 
 ### 主な品種の比較
 

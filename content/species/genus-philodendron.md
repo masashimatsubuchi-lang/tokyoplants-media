@@ -3,11 +3,12 @@ image: "https://baseec-img-mng.akamaized.net/images/item/origin/e127745fcbb1905b
 title: "フィロデンドロン属とは｜主な品種・育て方・特徴を解説"
 description: "フィロデンドロン属の基本情報、代表的な品種一覧、育て方の共通ポイント、よくあるトラブルと対処法をまとめた図鑑ページです。"
 date: "2026-02-17"
-updated: "2026-12-10"
+updated: "2026-12-15"
 category: "species"
 tags: ["フィロデンドロン", "品種", "サトイモ科"]
 author: "tokyoplants 編集部"
 relatedSlugs:
+  - "species/philodendron-tenue"
   - "guide/philodendron-for-beginners"
   - "guide/root-rot-causes-and-recovery"
   - "soil/repotting-soil-guide"
@@ -121,6 +122,10 @@ amazonProducts:
 ### グロリオサム（*P. gloriosum*）
 
 地面を這うように成長する地生性の種。大きなハート型のベルベット質の葉に、白い葉脈が際立つ。成長は遅いが、葉の美しさから人気が高い。高湿度を好み、乾燥した環境では葉の縁が傷みやすい。
+
+### テヌー（*P. tenue*）
+
+中央アメリカから南アメリカ北部に自生するつる性の原種。片側8〜14本の側脈と、その間の細い脈が規則正しく並び、葉がひだを寄せたように見える。詳しくは[テヌーの図鑑](/species/philodendron-tenue)へ。
 
 ### フロリダゴースト（*P.* 'Florida Ghost'）
 

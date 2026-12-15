@@ -43,6 +43,9 @@ const GENUS_BY_CATEGORY: Record<string, Genus> = {
 const OTHER_GENERA: Genus[] = [
   { label: "フィランサス", latin: ["Phyllanthus"] },
   { label: "ユキノシタ", latin: ["Saxifraga"] },
+  // 2026-12-15 追加（12月の出品分）
+  { label: "シジギウム", latin: ["Syzygium"] },
+  { label: "ホヤ", latin: ["Hoya"] },
 ];
 const OTHERS_CATEGORY = "https://www.tokyoplants.com/categories/6382105";
 

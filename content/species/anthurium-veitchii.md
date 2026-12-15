@@ -3,12 +3,13 @@ image: "https://baseec-img-mng.akamaized.net/images/item/origin/74a4e0d363217848
 title: "アンスリウム・ヴェイチー｜2mの波打つ葉と育て方"
 description: "葉長1.5〜2mに達するヴェイチー（ベイチー）の波状リブがなぜできるのか、リブを深く出す光量、ワロクアーナムとの違いと育て方を図鑑形式で解説します。"
 date: "2026-06-09"
-updated: "2026-12-08"
+updated: "2026-12-15"
 category: "species"
 tags: ["アンスリウム", "コレクター"]
 author: "tokyoplants 編集部"
 genus: "anthurium"
 relatedSlugs:
+  - "species/syzygium-jiewhoei"
   - "guide/anthurium-warocqueanum-care-guide"
   - "species/velvet-anthurium-types-comparison"
   - "species/genus-anthurium"
@@ -104,6 +105,8 @@ amazonProducts:
 | 特徴的な魅力 | コルゲーションの彫刻美 | ビロードと銀脈の組み合わせ | 深緑と銀縞のコントラスト |
 
 ヴェイチーはワロクアーナムより環境適応力が高く、着生アンスリウムのコレクションの入り口として最適。ワロクアーナムとの「テクスチャー対比」を楽しむ目的でペアで育てる愛好家も多い。
+
+葉の姿が似た植物には、フトモモ科の木[シジギウム・ジエホエイ](/species/syzygium-jiewhoei)もある。科から違う別の植物だが、新種として発表した研究者たちも、葉がベイチーによく似ていると書いている。
 
 ---
 

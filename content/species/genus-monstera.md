@@ -3,11 +3,13 @@ image: "https://images.unsplash.com/photo-1626929252164-27c26d107b00?w=1200&q=80
 title: "モンステラ属とは｜主な品種・育て方・特徴を解説"
 description: "モンステラ属の基本情報、代表的な品種一覧、育て方の共通ポイント、よくあるトラブルと対処法をまとめた図鑑ページです。"
 date: "2026-02-17"
-updated: "2026-12-14"
+updated: "2026-12-15"
 category: "species"
 tags: ["モンステラ", "品種", "サトイモ科", "完全ガイド"]
 author: "tokyoplants 編集部"
 relatedSlugs:
+  - "species/monstera-green-on-green"
+  - "species/monstera-devil-monster"
   - "species/monstera-white-monster"
   - "research/monstera-species-list"
   - "guide/monstera-care"
@@ -115,6 +117,10 @@ amazonProducts:
 ### モンステラ・スタンデレアナ（*M. standleyana*）
 
 葉は披針形で切れ込みが入らず、白〜クリーム色の斑が縦に入る。他のモンステラとは外観が大きく異なり、モンステラ属と知らずに購入する人も多い。
+
+### 斑入りの流通品種
+
+デリシオーサ系には、斑の色で呼び分けられる品種が多い。クリーム色と緑が細かく混ざる[デビルモンスター](/species/monstera-devil-monster)、緑の濃淡が重なる[グリーンオングリーン](/species/monstera-green-on-green)、白く開く[ホワイトモンスター](/species/monstera-white-monster)などがある。いずれも学名ではなく流通名にあたる。全体の違いは[斑入りモンステラの種類比較](/species/variegated-monstera-types-comparison)にまとめている。
 
 ---
 
