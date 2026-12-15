@@ -3,7 +3,7 @@ image: /images/products/monstera-albo-variegata-header.jpg
 title: "モンステラ・アルボとは？白斑はキメラ変異で、組織培養でも量産が難しい"
 description: モンステラ・デリシオーサ バリエガタ（アルボバリエガタ）の基本情報、白い斑の特徴、高難度な栽培ポイント、タイコンステレーションとの違いを図鑑形式で解説します。
 date: '2026-06-09'
-updated: "2026-12-15"
+updated: "2026-12-16"
 category: species
 tags:
   - モンステラ
@@ -37,6 +37,10 @@ siblings:
     role: "ミント単体"
   - slug: "species/monstera-devil-monster"
     role: "デビルモンスター"
+  - slug: "species/monstera-legacy"
+    role: "レガシー"
+  - slug: "species/monstera-bulbasaur"
+    role: "フシギダネ"
   - slug: "species/variegated-monstera-types-comparison"
     role: "7品種の比較"
 amazonProducts:

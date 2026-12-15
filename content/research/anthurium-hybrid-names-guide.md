@@ -3,11 +3,12 @@ image: "https://images.unsplash.com/photo-1645443867688-ab98587194ae?w=1200&q=80
 title: "アンスリウム交配株の読み方｜×の前は種親が通例、略号は品種や系統の名"
 description: "「A × B」は種をつけた株を前に書くのが通例ですが、逆順も混ざります。AOS・KOSは品種名、FSは系統名の略。NSE・SKGは育種元を指すとみられます。実生は1株ずつ違います。"
 date: "2026-11-09"
-updated: "2026-12-15"
+updated: "2026-12-16"
 category: "research"
 tags: ["アンスリウム", "交配", "ハイブリッド", "実生", "品種名", "ビロード系"]
 author: "tokyoplants 編集部"
 relatedSlugs:
+  - "species/anthurium-red-crystallinum"
   - "species/anthurium-king-of-spades"
   - "guide/anthurium-propagation"
   - "species/genus-anthurium"

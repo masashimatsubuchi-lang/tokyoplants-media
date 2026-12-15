@@ -3,12 +3,13 @@ image: "https://images.unsplash.com/photo-1609340942215-4f9bfe38593f?crop=entrop
 title: "アンスリウム・カーラブラッキー｜漆黒のビロード葉"
 description: "光の角度で黒・深緑・パープルに変わるカーラブラッキーの葉の秘密と、パナマ固有種ならではの湿度70〜80%・着生培地での育て方を図鑑形式で解説します。"
 date: "2026-06-09"
-updated: "2026-12-08"
+updated: "2026-12-16"
 category: "species"
 tags: ["アンスリウム", "ベルベット", "コレクター"]
 author: "tokyoplants 編集部"
 genus: "anthurium"
 relatedSlugs:
+  - "species/anthurium-red-crystallinum"
   - "guide/anthurium-warocqueanum-care-guide"
   - "species/anthurium-magnificum"
   - "species/velvet-anthurium-types-comparison"

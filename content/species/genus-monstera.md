@@ -3,7 +3,7 @@ image: "https://images.unsplash.com/photo-1626929252164-27c26d107b00?w=1200&q=80
 title: "モンステラ属とは｜主な品種・育て方・特徴を解説"
 description: "モンステラ属の基本情報、代表的な品種一覧、育て方の共通ポイント、よくあるトラブルと対処法をまとめた図鑑ページです。"
 date: "2026-02-17"
-updated: "2026-12-15"
+updated: "2026-12-16"
 category: "species"
 tags: ["モンステラ", "品種", "サトイモ科", "完全ガイド"]
 author: "tokyoplants 編集部"
@@ -120,7 +120,7 @@ amazonProducts:
 
 ### 斑入りの流通品種
 
-デリシオーサ系には、斑の色で呼び分けられる品種が多い。クリーム色と緑が細かく混ざる[デビルモンスター](/species/monstera-devil-monster)、緑の濃淡が重なる[グリーンオングリーン](/species/monstera-green-on-green)、白く開く[ホワイトモンスター](/species/monstera-white-monster)などがある。いずれも学名ではなく流通名にあたる。全体の違いは[斑入りモンステラの種類比較](/species/variegated-monstera-types-comparison)にまとめている。
+デリシオーサ系には、斑の色で呼び分けられる品種が多い。クリーム色と緑が細かく混ざる[デビルモンスター](/species/monstera-devil-monster)、緑の濃淡が重なる[グリーンオングリーン](/species/monstera-green-on-green)、白く開く[ホワイトモンスター](/species/monstera-white-monster)、迷彩状の[フシギダネ](/species/monstera-bulbasaur)、クリーム色の面が多い[レガシー](/species/monstera-legacy)、淡い黄色が散る[ゴールドダスト](/species/monstera-gold-dust)などがある。いずれも学名ではなく流通名にあたる。全体の違いは[斑入りモンステラの種類比較](/species/variegated-monstera-types-comparison)にまとめている。
 
 ---
 

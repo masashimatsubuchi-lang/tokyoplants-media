@@ -3,12 +3,13 @@ image: "https://baseec-img-mng.akamaized.net/images/item/origin/84465377ef3c4128
 title: "アンスリウム SKGシルバー｜銅色から緑に変わる葉とクリスタリナムとの見分け方"
 description: "SKGシルバーは銀色の葉脈が太く広がる葉もののアンスリウム。原種と確かめられる資料はなく、園芸系統とみられます。葉色の変化、銀脈の種との見分け、育て方を整理します。"
 date: "2026-12-15"
-updated: "2026-12-15"
+updated: "2026-12-16"
 category: "species"
 tags: ["アンスリウム", "SKGシルバー", "SKG Silver", "ビロード系", "銀葉脈", "葉もの"]
 author: "tokyoplants 編集部"
 genus: "anthurium"
 relatedSlugs:
+  - "species/anthurium-red-crystallinum"
   - "species/anthurium-crystallinum"
   - "species/anthurium-magnificum"
   - "species/anthurium-clarinervium"
@@ -220,7 +221,7 @@ tokyoplantsで扱った1株では、新しい葉の赤茶色の葉柄に、縦�
 - **写真**：売っている株そのものの写真か
 - **葉の状態**：銅色の葉だけでなく、緑に固まった葉の模様も見る
 
-「SKGシルバー × レッドクリスタリナム」のような交配株も出回っています。「×」が入っていれば、SKGシルバーを片親にした別の株です。読み方は[アンスリウム交配株の読み方](/research/anthurium-hybrid-names-guide)を参照してください。
+「SKGシルバー × [レッドクリスタリナム](/species/anthurium-red-crystallinum)」のような交配株も出回っています。「×」が入っていれば、SKGシルバーを片親にした別の株です。読み方は[アンスリウム交配株の読み方](/research/anthurium-hybrid-names-guide)を参照してください。
 
 ---
 

@@ -3,7 +3,7 @@ image: "https://images.unsplash.com/photo-1759064741196-1268ed1573c5?w=1200&q=80
 title: "シンゴニウム・アルボバリエガタムの育て方｜白斑の仕組みと管理"
 description: "シンゴニウム・アルボバリエガタム（Syngonium podophyllum 'Albo Variegatum'）の基本情報、白い斑が生まれる仕組み、不安定な斑の管理方法とよくあるトラブルを図鑑形式で解説します。"
 date: "2026-09-07"
-updated: "2026-12-13"
+updated: "2026-12-16"
 category: "species"
 tags: ["シンゴニウム", "斑入り", "コレクター"]
 author: "tokyoplants 編集部"
@@ -91,6 +91,8 @@ amazonProducts:
 | 通常種（ポドフィルム） | 斑なし | ― | ― |
 
 シンゴニウム属全体の異形葉性や品種展開については、[シンゴニウム・ポドフィルムの育て方](/species/syngonium-podophyllum)も参照してほしい。
+
+名前の似た「シンポ アルボ」は、シンゴニウムではなくアロカシアの白斑だ。詳しくは[アロカシア シンポの図鑑](/species/alocasia-simpo)へ。
 
 ---
 

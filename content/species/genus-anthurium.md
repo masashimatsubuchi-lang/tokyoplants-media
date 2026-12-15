@@ -3,7 +3,7 @@ image: /images/products/genus-anthurium-header.jpg
 title: アンスリウム属とは｜主な品種・育て方・特徴を解説
 description: "アンスリウム属の基本情報と代表品種、種ごとに異なる耐寒温度・必要湿度の一覧、花が咲かないときの切り分け、用土の配合までまとめた図鑑ページです。"
 date: '2026-02-17'
-updated: "2026-12-15"
+updated: "2026-12-16"
 category: species
 tags:
   - アンスリウム
@@ -11,6 +11,7 @@ tags:
   - サトイモ科
 author: tokyoplants 編集部
 relatedSlugs:
+  - "species/anthurium-red-crystallinum"
   - "species/anthurium-skg-silver"
   - "species/anthurium-ace-of-spades"
   - "species/anthurium-king-of-spades"

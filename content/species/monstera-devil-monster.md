@@ -3,12 +3,14 @@ image: "https://baseec-img-mng.akamaized.net/images/item/origin/e879b943f8d040b7
 title: "モンステラ デビルモンスター｜ホワイトモンスター・ミントとの違いと育て方"
 description: "クリーム色と緑が細かく混ざる斑入りモンステラ。幼い葉ではミントなどと見分けにくく、違いは育った葉の切れ込みに出るとされます。食い違う来歴と、冬15℃以上の管理も整理。"
 date: "2026-12-15"
-updated: "2026-12-15"
+updated: "2026-12-16"
 category: "species"
 genus: "monstera"
 tags: ["モンステラ", "デビルモンスター", "斑入り", "希少種", "Devil Monster"]
 author: "tokyoplants 編集部"
 relatedSlugs:
+  - "species/monstera-legacy"
+  - "species/monstera-bulbasaur"
   - "species/monstera-white-monster"
   - "species/monstera-mint"
   - "species/monstera-thai-constellation"
@@ -40,6 +42,10 @@ siblings:
     role: "アルボ単体"
   - slug: "species/monstera-thai-constellation"
     role: "タイコン単体"
+  - slug: "species/monstera-legacy"
+    role: "レガシー"
+  - slug: "species/monstera-bulbasaur"
+    role: "フシギダネ"
   - slug: "species/variegated-monstera-types-comparison"
     role: "7品種の比較"
 amazonProducts:

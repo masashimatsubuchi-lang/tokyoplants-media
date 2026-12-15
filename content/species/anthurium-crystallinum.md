@@ -3,13 +3,14 @@ image: "https://images.unsplash.com/photo-1744732062686-2664cf8c4a1f?w=1200&q=80
 title: "アンスリウム・クリスタリナム｜銀葉脈と大きさ・育て方"
 description: "銀葉脈が浮かび上がる仕組みと、葉が30〜60cmに育つまでの道のり。湿度・光・用土の整え方、模様を濃く出すコツ、増やし方とトラブル対処まで解説します。"
 date: "2026-06-09"
-updated: "2026-12-15"
+updated: "2026-12-16"
 category: "species"
 tags: ["アンスリウム", "クリスタリナム", "葉もの", "育て方", "ベルベットアンスリウム"]
 author: "tokyoplants 編集部"
 genus: "anthurium"
 appCta: "銀葉脈のコントラストは日々の管理の積み重ねで変わるもの。お世話の履歴を残しておくと、調子の良し悪しの原因をたどりやすくなります。"
 relatedSlugs:
+  - "species/anthurium-red-crystallinum"
   - "species/genus-anthurium"
   - "species/anthurium-clarinervium"
   - "species/anthurium-crystallinum-vs-clarinervium"
@@ -126,7 +127,7 @@ amazonProducts:
 
 マグニフィカムやフォルゲティとの交配種も多数流通しており、これらの「名なし交配種」の中にもコレクターが垂涎する優れた個体が存在する。純粋な原種個体を求めるなら、購入時に出自の確認が重要となる。
 
-銀の葉脈が太く広がる[SKGシルバー](/species/anthurium-skg-silver)も、クリスタリナムが関わる可能性のある園芸系統だ。見た目がよく似ているため、見分け方を図鑑で整理している。
+銀の葉脈が太く広がる[SKGシルバー](/species/anthurium-skg-silver)も、クリスタリナムが関わる可能性のある園芸系統だ。見た目がよく似ているため、見分け方を図鑑で整理している。新しい葉が赤く開く系統は[レッドクリスタリナム](/species/anthurium-red-crystallinum)の図鑑にまとめた。
 
 手元のラベルが受理種の学名なのか交配品種名なのかを確かめたいときは、Kew POWO準拠で整理した[アンスリウム属 全種一覧](/research/anthurium-species-list)で照合できる。
 

@@ -3,12 +3,13 @@ image: "https://baseec-img-mng.akamaized.net/images/item/origin/24c18a86d53507b3
 title: "モンステラ・ミント｜希少な斑入りモンステラの特徴と育て方"
 description: "モンステラ・ミント（Monstera Mint）の基本情報、ミント斑の仕組み、タイコンステレーションとの比較、育て方、増やし方、よくあるトラブルを解説します。"
 date: "2026-06-09"
-updated: "2026-12-15"
+updated: "2026-12-16"
 category: "species"
 tags: ["モンステラ", "斑入り", "希少種"]
 author: "tokyoplants 編集部"
 genus: "monstera"
 relatedSlugs:
+  - "species/monstera-bulbasaur"
   - "species/monstera-thai-constellation"
   - "species/genus-monstera"
   - "species/monstera-albo-variegata"
@@ -34,6 +35,10 @@ siblings:
     role: "ミント単体"
   - slug: "species/monstera-devil-monster"
     role: "デビルモンスター"
+  - slug: "species/monstera-legacy"
+    role: "レガシー"
+  - slug: "species/monstera-bulbasaur"
+    role: "フシギダネ"
   - slug: "species/variegated-monstera-types-comparison"
     role: "7品種の比較"
 amazonProducts:
@@ -111,6 +116,8 @@ amazonProducts:
 | 流通量 | 少ない | 多い | 少ない |
 | 価格 | 高〜非常に高 | 中〜高 | 高〜非常に高 |
 | 推奨する人 | 上級者 | 入門者〜中級者 | 中〜上級者 |
+
+ミントと取り違えやすいのが、ミント色やクリーム色が迷彩状に混ざる[フシギダネ（バルバソー）](/species/monstera-bulbasaur)だ。違いは図鑑で整理している。
 
 ---
 

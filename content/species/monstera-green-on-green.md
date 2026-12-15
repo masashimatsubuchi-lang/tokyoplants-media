@@ -3,12 +3,14 @@ image: "https://baseec-img-mng.akamaized.net/images/item/origin/7830b2545198db5f
 title: "モンステラ グリーンオングリーン｜緑の斑の特徴とオーレアとの違い"
 description: "ライムグリーンと濃い緑がまだらに重なる、緑の斑のモンステラ。時間とともに黄色へ進むオーレアとの違い、斑が消えて見えるときの確かめ方、白斑より育てやすいかを整理。"
 date: "2026-12-15"
-updated: "2026-12-15"
+updated: "2026-12-16"
 category: "species"
 genus: "monstera"
 tags: ["モンステラ", "グリーンオングリーン", "斑入り", "GoG", "緑斑"]
 author: "tokyoplants 編集部"
 relatedSlugs:
+  - "species/monstera-tattoo"
+  - "species/monstera-bulbasaur"
   - "species/variegated-monstera-types-comparison"
   - "species/monstera-electro-light"
   - "species/monstera-yellow-marilyn"

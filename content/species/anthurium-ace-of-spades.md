@@ -3,12 +3,13 @@ image: "https://baseec-img-mng.akamaized.net/images/item/origin/7ec6e6afa58e1fc4
 title: "アンスリウム エース オブ スペード（AOS）｜KOSとの違いと交配株の見方"
 description: "AOSは黒に近いビロード葉の交配種で、1988年に発表されました。親は不明です。KOSとの違い、AOSと書かれた株の中身の差、交配株の読み方、冬15℃以上の育て方を整理します。"
 date: "2026-12-15"
-updated: "2026-12-15"
+updated: "2026-12-16"
 category: "species"
 tags: ["アンスリウム", "エースオブスペード", "AOS", "ビロード系", "交配種", "葉もの"]
 author: "tokyoplants 編集部"
 genus: "anthurium"
 relatedSlugs:
+  - "species/anthurium-red-crystallinum"
   - "species/anthurium-king-of-spades"
   - "research/anthurium-hybrid-names-guide"
   - "species/genus-anthurium"
@@ -207,6 +208,8 @@ KOSの葉の特徴と個体差は、[キング オブ スペードの図鑑](/sp
 ドックブロックは、フロリダのジェフリー・ブロック氏の育種ブランドです。公式サイトは、ザラとミシェルの交配を、マグニフィカム系の交配を広げたものと説明しています。
 
 どちらも、番号違いの選抜が複数あります。そのため「ザラ × ミシェル」と書かれていても、親に使われた個体までは分かりません。
+
+ザラを使った別の交配「ザラ × レッドクリスタリナム」は、[レッドクリスタリナムの図鑑](/species/anthurium-red-crystallinum)で扱っています。
 
 ### 写真の株に見える特徴
 

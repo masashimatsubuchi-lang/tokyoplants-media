@@ -3,7 +3,7 @@ image: "https://baseec-img-mng.akamaized.net/images/item/origin/de556548d9cf0b9f
 title: "モンステラ・ホワイトモンスター｜白い新葉に緑が差す斑とミントとの違い"
 description: "新しい葉はほぼ白で開き、育つにつれて緑が差してくる斑入りモンステラ。ミント・アルボ・タイコンとの見分け方と、白い葉を傷めない光・温度・湿度の目安、斑を残す挿し木を解説。"
 date: "2026-12-07"
-updated: "2026-12-15"
+updated: "2026-12-16"
 category: "species"
 genus: "monstera"
 tags: ["モンステラ", "ホワイトモンスター", "斑入り", "希少種", "White Monster"]
@@ -40,6 +40,10 @@ siblings:
     role: "アルボ単体"
   - slug: "species/monstera-thai-constellation"
     role: "タイコン単体"
+  - slug: "species/monstera-legacy"
+    role: "レガシー"
+  - slug: "species/monstera-bulbasaur"
+    role: "フシギダネ"
   - slug: "species/variegated-monstera-types-comparison"
     role: "7品種の比較"
 amazonProducts:

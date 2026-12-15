@@ -3,11 +3,12 @@ image: "https://images.unsplash.com/photo-1761957771881-64aacdf8f399?w=1200&q=80
 title: "斑入り植物の育て方｜緑葉種より一段明るく、先祖返りは早めに切る"
 description: "モンステラ・アルボやタイコンステレーション、ピンクプリンセスなど斑入り（バリエガータ）植物特有の育て方を解説。緑葉種との違い、光量・リバージョン対策、剪定のコツを実践目線でまとめます。"
 date: "2026-09-03"
-updated: "2026-12-08"
+updated: "2026-12-16"
 category: "guide"
 tags: ["斑入り", "バリエガータ", "モンステラ アルボ", "タイコンステレーション", "ピンクプリンセス"]
 author: "tokyoplants 編集部"
 relatedSlugs:
+  - "species/alocasia-simpo"
   - "research/variegated-chimera-science"
   - "species/monstera-albo-variegata"
   - "species/monstera-thai-constellation"

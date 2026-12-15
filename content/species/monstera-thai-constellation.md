@@ -3,12 +3,14 @@ image: "https://baseec-img-mng.akamaized.net/images/item/origin/39b3953d46045898
 title: "モンステラ・タイコンステレーション｜斑入りモンステラの特徴と育て方"
 description: "モンステラ・タイコンステレーション（Thai Constellation）の基本情報、組織培養で安定した斑の仕組み、アルボとの比較、育て方、増やし方、よくあるトラブルを解説します。"
 date: "2026-06-09"
-updated: "2026-12-15"
+updated: "2026-12-16"
 category: "species"
 tags: ["モンステラ", "タイコンステレーション", "斑入り"]
 author: "tokyoplants 編集部"
 genus: "monstera"
 relatedSlugs:
+  - "species/monstera-gold-dust"
+  - "species/monstera-legacy"
   - "species/genus-monstera"
   - "soil/best-soil-for-monstera"
   - "species/monstera-albo-variegata"
@@ -36,6 +38,10 @@ siblings:
     role: "ミント単体"
   - slug: "species/monstera-devil-monster"
     role: "デビルモンスター"
+  - slug: "species/monstera-legacy"
+    role: "レガシー"
+  - slug: "species/monstera-bulbasaur"
+    role: "フシギダネ"
   - slug: "species/variegated-monstera-types-comparison"
     role: "7品種の比較"
 amazonProducts:
@@ -104,6 +110,8 @@ amazonProducts:
 | 入手難易度 | やや難 | 難 | 難 |
 
 タイコンステレーションはこの3種の中で最も安定した管理ができる品種。アルボは美しさが際立つが斑の管理が難しく、高価格なぶんリスクも高い。入門としてはタイコンステレーションが最もおすすめ。
+
+タイコンの系統とされる品種も流通している。クリーム色の面が多い[レガシー](/species/monstera-legacy)と、淡い黄色の細かな斑が散る[ゴールドダスト](/species/monstera-gold-dust)だ。どちらも、見た目だけではタイコンと分けにくいことがある。
 
 ---
 

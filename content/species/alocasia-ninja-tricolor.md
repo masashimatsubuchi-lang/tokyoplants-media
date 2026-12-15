@@ -3,7 +3,7 @@ image: "https://images.unsplash.com/photo-1764042684608-06113cfffe45?w=1200&q=80
 title: "アロカシア・ニンジャ トリカラー｜流通はごくわずか、三色の配分は葉ごとに変わる"
 description: "アロカシア・ニンジャ トリカラーは流通量が極めて少なく、難易度は上級。草丈は成株で30〜60cm程度。三色の配分は葉ごとに変わり、ピンクは20℃以上の明るい環境で濃く出る。"
 date: "2026-06-09"
-updated: "2026-12-01"
+updated: "2026-12-16"
 category: "species"
 genus: "alocasia"
 tags:
@@ -13,6 +13,7 @@ tags:
   - 希少植物
 author: "tokyoplants 編集部"
 relatedSlugs:
+  - "species/alocasia-simpo"
   - "species/alocasia-black-velvet"
   - "species/alocasia-azlanii"
   - "species/alocasia-silver-dragon"
@@ -111,6 +112,8 @@ amazonProducts:
 | Heart Balloon Pink Var. | キメラ斑入り | グリーン×ピンク〜クリーム | 低 | ★★★★☆ |
 | Black Velvet | 斑なし | 漆黒×白脈 | 安定 | ★★★☆☆ |
 | Silver Dragon | 斑なし | 銀白地×濃緑脈 | 安定 | ★★★☆☆ |
+
+白斑のアロカシアでは、ぷっくりした葉の[シンポ アルボ](/species/alocasia-simpo)も流通している。
 
 ---
 
