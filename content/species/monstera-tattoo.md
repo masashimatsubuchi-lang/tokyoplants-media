@@ -1,9 +1,9 @@
 ---
-image: "https://images.unsplash.com/photo-1545241047-6083a3684587?w=1200&q=80"
+image: "https://baseec-img-mng.akamaized.net/images/item/origin/fe6b129b38a40cdb24d38127fe5ab1df.jpg?imformat=generic"
 title: "モンステラ タトゥー｜斑入りではない？葉の凹凸と同名品種との違い"
 description: "葉の波打ちと浮いた葉脈が特徴とされる緑葉のモンステラ。斑入りの別の株にも同じ名が使われます。販売元ごとの説明の違い、アロカシアなど同名品種との区別、育て方を整理します。"
 date: "2026-12-16"
-updated: "2026-12-16"
+updated: "2026-12-22"
 category: "species"
 genus: "monstera"
 tags: ["モンステラ", "タトゥー", "デリシオーサ", "希少種", "Monstera Tattoo"]
@@ -55,7 +55,7 @@ amazonProducts:
 
 一方で、斑入りの株を同じ名で呼ぶ例もありました。この記事では、販売元ごとの説明を出どころつきで並べ、買う前に見るところと育て方をまとめます。
 
-なお、ページ上部の写真は通常の緑葉のモンステラで、この品種ではありません。
+なお、ページ上部の写真は、tokyoplantsで扱っているタトゥーの株の葉裏です。表は緑一色で、裏の葉脈に沿って濃い緑の筋が入っています。
 
 <!-- key-facts title="30秒でわかるモンステラ タトゥー" -->
 - **分類**：モンステラ・デリシオーサの**流通名**（サトイモ科）

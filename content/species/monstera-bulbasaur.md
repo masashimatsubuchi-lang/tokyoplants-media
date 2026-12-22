@@ -1,9 +1,9 @@
 ---
-image: "https://images.unsplash.com/photo-1654701381111-387c2b090a2e?w=1200&q=80"
+image: "https://baseec-img-mng.akamaized.net/images/item/origin/e6cc0ebaddc19d6781d7576ec10e3c2a.jpg?imformat=generic"
 title: "モンステラ フシギダネ（バルバソー）｜迷彩状の斑とミントとの違い・育て方"
 description: "濃い緑にミントやクリームがまだらに混ざる斑入りモンステラ。発見の経緯と斑の安定性は販売元で説明が割れています。ミントやデビルモンスターとの違い、冬15℃以上の管理も整理。"
 date: "2026-12-16"
-updated: "2026-12-16"
+updated: "2026-12-22"
 category: "species"
 genus: "monstera"
 tags: ["モンステラ", "フシギダネ", "バルバソー", "斑入り", "Bulbasaur"]
@@ -66,7 +66,7 @@ amazonProducts:
 
 モンステラ フシギダネ（*Monstera deliciosa* 'Bulbasaur'）は、濃い緑の葉に、ミントグリーンやクリーム色がまだらに混ざる斑入りモンステラです。英語名の読みから**バルバソー**とも呼ばれます。
 
-※上の写真は通常の緑葉のモンステラで、この品種ではありません。
+※上の写真は、tokyoplantsで扱っているフシギダネの株です。斑の入り方は株ごと・葉ごとに違います。
 
 ミントやデビルモンスターと何が違うのか、斑は消えないのか。調べるほど説明が食い違うのが、この品種の悩ましいところです。
 

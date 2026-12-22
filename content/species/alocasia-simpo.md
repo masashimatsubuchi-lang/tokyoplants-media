@@ -1,9 +1,9 @@
 ---
-image: "https://images.unsplash.com/photo-1675687774174-085f47ca9693?w=1200&q=80&ar=3:2&fit=crop&crop=focalpoint&fp-y=0.35"
+image: "https://baseec-img-mng.akamaized.net/images/item/origin/0628c79942106c1e36acb83ba4965e7f.jpg?imformat=generic"
 title: "アロカシア シンポ アルボの特徴と育て方｜親の推測・斑の変わり方・冬の落葉"
 description: "アロカシア シンポは、ぷっくり波打つ葉をもつ交配種です。親はシヌアータ×ルキワンと推測されています。白斑のアルボと黄斑のオーレア、緑や白の葉が続くときの対応、冬の落葉まで。"
 date: "2026-12-16"
-updated: "2026-12-16"
+updated: "2026-12-22"
 category: "species"
 tags: ["アロカシア", "シンポ", "Alocasia Simpo", "シンポ アルボ", "斑入り", "交配種"]
 author: "tokyoplants 編集部"
@@ -53,7 +53,7 @@ amazonProducts:
 
 アロカシア シンポ（*Alocasia* 'Simpo'）は、葉脈のあいだがぷっくり盛り上がる、つやのある葉の交配種です。白い斑が入った株が「シンポ アルボ」、黄色い斑が入った株が「シンポ オーレア」と呼ばれています。
 
-上の写真は別のアロカシアで、シンポではありません。シンポの葉の形や斑は、本文の説明で確かめてください。
+上の写真は、tokyoplantsで扱っているシンポ アルボの株です。斑の入り方は株ごと・葉ごとに違います。
 
 この記事では、名前と親について分かっていることを整理します。続けて、斑の変わり方、育て方、冬に葉が落ちたときの見方をまとめます。
 
