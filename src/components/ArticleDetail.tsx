@@ -168,6 +168,32 @@ function insertBannerAfterFirstSection(segments: ContentSegment[]): ContentSegme
 }
 
 
+/**
+ * 販売中の株の欄を、最初の H2 の直前（導入文と「30秒でわかる」の後、「結論」の前）に入れる。
+ * 以前は2つ目の H2 の前で、スマホでは上から2〜3画面目。手動の product-banner 位置を優先していた13本は記事の末尾近くだった。
+ * 株の欄は記事の文脈より「この植物を買える」ことが大事なので、手動の位置は使わず常にここに置く（2026-12-23 オーナー指示）
+ */
+function insertStockBeforeFirstSection(segments: ContentSegment[]): ContentSegment[] {
+  const result: ContentSegment[] = [];
+  let inserted = false;
+  for (const seg of segments) {
+    if (seg.type === "banner") continue;
+    if (!inserted && seg.type === "html") {
+      const m = /<h2[\s>]/i.exec(seg.html);
+      if (m) {
+        if (m.index > 0) result.push({ type: "html", html: seg.html.slice(0, m.index) });
+        result.push({ type: "banner" });
+        result.push({ type: "html", html: seg.html.slice(m.index) });
+        inserted = true;
+        continue;
+      }
+    }
+    result.push(seg);
+  }
+  if (!inserted) result.push({ type: "banner" });
+  return result;
+}
+
 /** 最後の H2（多くの記事では「まとめ」）の直前に segment を入れる。H2 が3つ未満なら末尾に足す */
 function insertBeforeLastSection(segments: ContentSegment[], seg: ContentSegment): ContentSegment[] {
   let total = 0;
@@ -291,7 +317,7 @@ export default function ArticleDetail({ post }: { post: Post }) {
     !post.hideAmazonBlock && !hasInlineAmazonCards && post.amazonProducts && post.amazonProducts.length > 0;
   const hasBaseProducts = post.baseProducts && post.baseProducts.length > 0;
   // 品種カテゴリにリンクしている記事と、扱いのある属の図鑑記事は、その属の販売中の株を出す。
-  // 図鑑記事と、自社商品のバナーが無い記事はバナーの位置（最初の節の後）に出す。図鑑の読者には
+  // 図鑑記事と、自社商品のバナーが無い記事は本文の最初の見出しの前に出す（2026-12-23。それまでは最初の節の後）。図鑑の読者には
   // 土より株のほうが文脈に合うため、図鑑記事では土のバナーの代わりに出す。それ以外は末尾の商品欄の上
   const shopStock = getShopStock(post.baseProducts, post.slug, post.category);
   const stockInBody =
@@ -303,7 +329,11 @@ export default function ArticleDetail({ post }: { post: Post }) {
     !stockInBody;
   const showShopBanner = hasBaseProducts || !hasAmazonProducts;
   const noteSegments = splitContentMarkers(contentWithIds);
-  const bannerSegments = showInlineBanner || stockInBody ? insertBannerAfterFirstSection(noteSegments) : noteSegments;
+  const bannerSegments = stockInBody
+    ? insertStockBeforeFirstSection(noteSegments)
+    : showInlineBanner
+      ? insertBannerAfterFirstSection(noteSegments)
+      : noteSegments;
   // タオルのカード（2026-11-10）。タオルの柄の植物の記事は後半に柄のカード、ギフト記事は全8種。
   // ギフト記事で本文の商品バナーがタオルなら、そのバナーを全8種のカードに置き換える（同じ商品を2回出さない）
   const towel = /botanical-towel/.test(post.slug) ? null : pickTowel(post.slug, post.title, post.tags ?? []);
