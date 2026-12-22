@@ -2155,12 +2155,11 @@
     richCss();
     var css = document.createElement('style');
     css.textContent =
-      '.tp-parent{display:flex;gap:24px;align-items:center;background:#fff;border-radius:16px;padding:16px;box-shadow:0 1px 6px rgba(0,0,0,.05)}' +
-      '.tp-parent img{flex:0 0 46%;width:46%;height:auto;border-radius:12px;display:block}' +
+      '.tp-parent{background:#fff;border-radius:16px;padding:14px;box-shadow:0 1px 6px rgba(0,0,0,.05)}' +
+      '.tp-parent img{width:100%;height:auto;border-radius:12px;display:block;margin:0 0 14px}' +
       '.tp-parent p{margin:0 0 10px;font:400 14px/1.8 var(--tp-font);color:var(--tp-ink,#1d1d1f)}' +
       '.tp-parent p:last-child{margin:0}' +
-      '.tp-parent .n{font-weight:600;font-size:16px;color:var(--tp-green,#22614c)}' +
-      '@media (max-width:767px){.tp-parent{display:block;padding:12px}.tp-parent img{width:100%;margin:0 0 14px}}';
+      '.tp-parent .n{font-weight:600;font-size:16px;color:var(--tp-green,#22614c)}';
     document.head.appendChild(css);
     var box = document.createElement('div');
     box.className = 'tp-ins';
