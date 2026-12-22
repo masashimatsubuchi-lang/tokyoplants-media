@@ -2114,6 +2114,11 @@
       '<img src="' + MEDIA + '/shop/winter-packing.jpg" alt="アルミシートで包んで梱包した植物" width="132" height="132" loading="lazy">' +
       '<p>12月〜2月は、鉢ごと<b>アルミシートで包んで防寒</b>し、ひとつずつ丁寧に梱包して発送します。輸送中の冷え込みをやわらげるためです。</p>' +
       '</div></section>';
+    insertPlantBox(detail, box);
+  }
+
+  // 植物のページに足すブロックの置き場所（「品種の特徴」のすぐ後ろ。無ければ育て方の後ろなど）
+  function insertPlantBox(detail, box) {
     var care = detail.querySelector('[data-tp-care-box]');
     var acc = detail.querySelector('.tp-acc');
     var traits = detail.querySelector('.tp-pdp-traits');
@@ -2128,6 +2133,48 @@
     else if (traits) traits.parentNode.insertBefore(box, traits.nextSibling);
   }
 
+
+  // 実生のアンスリウム: 親株の写真を「冬の発送について」の上に出す（2026-12-22 オーナー指示）。
+  // 親が違う仕入れもあり得るので、品種名では判定せず商品IDで指定する。同じ親の株を新しく出品したら IDS に足す
+  var PARENTS = {
+    carla: { n: 'カーラブラッキー', f: 'carlablackiae.jpg', h: 1200 },
+    skg: { n: 'SKGシルバー', f: 'skg-silver.jpg', h: 1200 },
+    kos: { n: 'キング オブ スペード（KOS）', f: 'kos.jpg', h: 1200 }
+  };
+  var PARENT_IDS = {
+    168265343: 'carla',
+    168903301: 'skg', 168265326: 'skg',
+    170697664: 'kos', 168903310: 'kos', 168265304: 'kos'
+  };
+  function parentPlantPage() {
+    var id = (path.match(/^\/items\/(\d+)/) || [])[1];
+    var m = PARENTS[PARENT_IDS[id]];
+    var detail = document.querySelector('.item-detail-inner');
+    if (!m || !detail || detail.dataset.tpParent) return;
+    detail.dataset.tpParent = '1';
+    richCss();
+    var css = document.createElement('style');
+    css.textContent =
+      '.tp-parent{display:flex;gap:24px;align-items:center;background:#fff;border-radius:16px;padding:16px;box-shadow:0 1px 6px rgba(0,0,0,.05)}' +
+      '.tp-parent img{flex:0 0 46%;width:46%;height:auto;border-radius:12px;display:block}' +
+      '.tp-parent p{margin:0 0 10px;font:400 14px/1.8 var(--tp-font);color:var(--tp-ink,#1d1d1f)}' +
+      '.tp-parent p:last-child{margin:0}' +
+      '.tp-parent .n{font-weight:600;font-size:16px;color:var(--tp-green,#22614c)}' +
+      '@media (max-width:767px){.tp-parent{display:block;padding:12px}.tp-parent img{width:100%;margin:0 0 14px}}';
+    document.head.appendChild(css);
+    var box = document.createElement('div');
+    box.className = 'tp-ins';
+    box.innerHTML = '<section><h2>親株の姿</h2><div class="tp-parent">' +
+      '<img src="' + MEDIA + '/shop/parents/' + m.f + '" alt="アンスリウム ' + m.n + ' の親株" width="900" height="' + m.h + '" loading="lazy">' +
+      '<div><p class="n">' + m.n + 'の親株</p>' +
+      '<p>お届けするのは、この親株から生まれた実生（種から育てた株）です。大きく育った葉の参考にご覧ください。</p>' +
+      '<p>実生は一株ずつ個性が出るため、葉の色や形、模様は親株と異なることがあります。</p></div>' +
+      '</div></section>';
+    var winter = detail.querySelector('.tp-winter');
+    var wbox = winter && winter.closest('.tp-ins');
+    if (wbox) wbox.parentNode.insertBefore(box, wbox);
+    else insertPlantBox(detail, box);
+  }
 
   // Sen の付属品（チアーズスタンド・専用ロープ）のページ（2026-11-27 オーナー「デザインも仕上げて」）。鉢のページと同じ見せ方
   var SEN_POTCARD = function (key, file, color) {
@@ -2490,7 +2537,7 @@
     })(0);
     // ソックス・SISHICRAFT: テーマが説明文を節に分け終えてから（.tp-acc ができてから）動かす
     if (/^\/items\/\d+/.test(path)) (function waitSocks(t) {
-      if (document.querySelector('.item-detail-inner .tp-acc') || t > 40) { socksPage(); sishiPage(); senPage(); senAccPage(); richPage(); plantGuide(); plantCarePage(); winterShipPage(); plantRelated(); towelXsell(); plantPots(); plantSoil(); giftSetRich(); itemSeo(); }
+      if (document.querySelector('.item-detail-inner .tp-acc') || t > 40) { socksPage(); sishiPage(); senPage(); senAccPage(); richPage(); plantGuide(); plantCarePage(); winterShipPage(); parentPlantPage(); plantRelated(); towelXsell(); plantPots(); plantSoil(); giftSetRich(); itemSeo(); }
       else setTimeout(function () { waitSocks(t + 1); }, 100);
     })(0);
   }
