@@ -22,9 +22,13 @@ export default function ShelfScroller({ label, children }: { label: string; chil
     update();
     el.addEventListener("scroll", update, { passive: true });
     window.addEventListener("resize", update);
+    // 隠れた棚（カテゴリのタブ）は幅0で測られるので、表示されて大きさが変わったら測り直す
+    const ro = new ResizeObserver(update);
+    ro.observe(el);
     return () => {
       el.removeEventListener("scroll", update);
       window.removeEventListener("resize", update);
+      ro.disconnect();
     };
   }, [update]);
 

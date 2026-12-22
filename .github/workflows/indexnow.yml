@@ -32,5 +32,12 @@ jobs:
         run: sleep 240
       - if: github.event_name == 'push'
         run: node scripts/indexnow.mjs "${{ github.event.before }}" "${{ github.sha }}"
+      # Google 向け：新着フィード（/feed.xml）が変わったことを WebSub のハブに知らせる。記事が変わったときだけ（2026-12-23）
+      - if: github.event_name == 'push'
+        run: |
+          if git diff --name-only "${{ github.event.before }}" "${{ github.sha }}" | grep -q '^content/'; then
+            curl -sS -o /dev/null -w "WebSub: %{http_code}\n" -X POST https://pubsubhubbub.appspot.com/ \
+              --data-urlencode "hub.mode=publish" --data-urlencode "hub.url=https://media.tokyoplants.com/feed.xml"
+          fi
       - if: github.event_name == 'workflow_dispatch'
         run: node scripts/indexnow.mjs --url ${{ inputs.urls }}

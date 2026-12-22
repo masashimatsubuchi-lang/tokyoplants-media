@@ -71,6 +71,8 @@ for (let i = 0; i < urls.length; i++) {
       method: "POST",
       headers: { Authorization: `Bearer ${token}`, "Content-Type": "application/json" },
       body: JSON.stringify({ inspectionUrl: url, siteUrl: SITE, languageCode: "ja" }),
+      // 応答が返らないまま止まることがあったので30秒で打ち切る（2026-12-23）
+      signal: AbortSignal.timeout(30000),
     });
     if (!res.ok) {
       const t = await res.text();

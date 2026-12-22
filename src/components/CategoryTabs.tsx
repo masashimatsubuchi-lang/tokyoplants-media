@@ -55,20 +55,25 @@ export default function CategoryTabs({ tabs }: { tabs: CategoryTabData[] }) {
         </div>
       </div>
 
-      {active.posts.length === 0 ? (
-        <p className="store-gutter mt-10 text-sm text-[#86868b]">まだ記事がありません。</p>
-      ) : (
-        <div className="mt-5">
-          {/* タブを切り替えたら棚を先頭から見せる */}
-          <ShelfScroller key={active.slug} label={`${active.name}の新着`}>
-            {active.posts.map((post) => (
-              <div key={`${post.category}-${post.slug}`} className="w-[78%] shrink-0 snap-start sm:w-[300px]">
-                <ArticleCard post={post} imageWidth={900} />
-              </div>
-            ))}
-          </ShelfScroller>
+      {/* 全カテゴリの棚をHTMLに出し、選んでいないものは hidden で隠す。
+          タブで切り替えると押した棚だけがHTMLに入り、Googleはトップから他カテゴリの新着記事を見つけられなかった（2026-12-23） */}
+      {tabs.map((tab) => (
+        <div key={tab.slug} hidden={tab.slug !== active.slug}>
+          {tab.posts.length === 0 ? (
+            <p className="store-gutter mt-10 text-sm text-[#86868b]">まだ記事がありません。</p>
+          ) : (
+            <div className="mt-5">
+              <ShelfScroller label={`${tab.name}の新着`}>
+                {tab.posts.map((post) => (
+                  <div key={`${post.category}-${post.slug}`} className="w-[78%] shrink-0 snap-start sm:w-[300px]">
+                    <ArticleCard post={post} imageWidth={900} />
+                  </div>
+                ))}
+              </ShelfScroller>
+            </div>
+          )}
         </div>
-      )}
+      ))}
     </div>
   );
 }

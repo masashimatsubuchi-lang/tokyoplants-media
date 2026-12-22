@@ -11,7 +11,7 @@ const OG_IMAGE = { url: "/images/og-home.jpg", width: 1200, height: 630, alt: "t
 export const metadata: Metadata = {
   title: { absolute: TITLE },
   description: DESCRIPTION,
-  alternates: { canonical: "/" },
+  alternates: { canonical: "/", types: { "application/rss+xml": [{ url: "/feed.xml", title: "tokyoplants media 新着記事" }] } },
   openGraph: {
     type: "website",
     url: "/",
