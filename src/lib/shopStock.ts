@@ -96,20 +96,26 @@ export function getShopStock(
   slug: string,
   category: string,
   limit = 4,
+  title = "",
 ): ShopStock | null {
   let categoryUrl = baseProducts
     ?.map((p) => p.url)
     .find((u) => /\/categories\/\d+/.test(u) && GENUS_BY_CATEGORY[u.match(/\/categories\/(\d+)/)![1]]);
-  // 図鑑記事は baseProducts が土や個別の株を指していることがあるので、スラッグの属名（alocasia-venom、genus-alocasia）でも判定する
-  if (!categoryUrl && category === "species") {
-    const head = slug.replace(/^genus-/, "").split("-")[0];
-    const id = Object.keys(GENUS_BY_CATEGORY).find((k) => GENUS_BY_CATEGORY[k].latin.some((l) => l.toLowerCase() === head));
+  // baseProducts が土や個別の株を指していることがあるので、スラッグの属名（alocasia-venom、genus-alocasia、monstera-care）でも判定する。
+  // 2026-12-23 から図鑑以外（育て方・リサーチ等）にも広げた（オーナー「積極的に掲載していきたい」）。
+  // 図鑑以外はタイトルの書き出し（「アロカシアの冬越し…」）でも判定する
+  const head = slug.replace(/^genus-/, "").split("-")[0];
+  const byHead = (g: Genus) => g.latin.some((l) => l.toLowerCase() === head);
+  const byTitle = (g: Genus) => category !== "species" && !!title && title.startsWith(g.label);
+  if (!categoryUrl) {
+    const id =
+      Object.keys(GENUS_BY_CATEGORY).find((k) => byHead(GENUS_BY_CATEGORY[k])) ??
+      Object.keys(GENUS_BY_CATEGORY).find((k) => byTitle(GENUS_BY_CATEGORY[k]));
     if (id) categoryUrl = `https://www.tokyoplants.com/categories/${id}`;
   }
   let genus = categoryUrl ? GENUS_BY_CATEGORY[categoryUrl.match(/\/categories\/(\d+)/)![1]] : undefined;
-  if (!genus && category === "species") {
-    const head = slug.replace(/^genus-/, "").split("-")[0];
-    genus = OTHER_GENERA.find((g) => g.latin.some((l) => l.toLowerCase() === head));
+  if (!genus) {
+    genus = OTHER_GENERA.find(byHead) ?? OTHER_GENERA.find(byTitle);
     if (genus) categoryUrl = OTHERS_CATEGORY;
   }
   if (!categoryUrl || !genus) return null;
@@ -135,13 +141,15 @@ export function getShopStock(
     })
     .sort((a, b) => b.score - a.score || (a.p.price ?? 0) - (b.p.price ?? 0) || b.p.id - a.p.id)
     .slice(0, limit);
-  const otherVarietiesOnly = !slug.startsWith("genus-") && words.length > 0 && scored.every((x) => x.score <= 0);
+  // 「紹介した品種ではない」の注記は図鑑の品種記事だけ。育て方などは属全体の話なので出さない
+  const otherVarietiesOnly =
+    category === "species" && !slug.startsWith("genus-") && words.length > 0 && scored.every((x) => x.score <= 0);
   const items = scored.map(({ p }) => {
       const u = new URL(`https://www.tokyoplants.com/items/${p.id}`);
       u.searchParams.set("utm_source", "media");
       u.searchParams.set("utm_medium", "article");
       u.searchParams.set("utm_campaign", "plant-stock");
-      u.searchParams.set("utm_content", "stock");
+      u.searchParams.set("utm_content", category === "species" ? "stock" : "stock-article");
       return {
         id: p.id,
         ...splitName(p.name),
@@ -155,7 +163,7 @@ export function getShopStock(
   cat.searchParams.set("utm_source", "media");
   cat.searchParams.set("utm_medium", "article");
   cat.searchParams.set("utm_campaign", "plant-stock");
-  cat.searchParams.set("utm_content", "stock");
+  cat.searchParams.set("utm_content", category === "species" ? "stock" : "stock-article");
   return { genusLabel: genus.label, categoryUrl: cat.toString(), items, otherVarietiesOnly };
 }
 

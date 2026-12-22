@@ -45,7 +45,8 @@ type ContentSegment =
   | { type: "banner"; placement?: "inline" | "contextual" }
   | { type: "block"; block: ParsedBlock }
   | { type: "comparison"; title: string; left: ComparisonOption; right: ComparisonOption }
-  | { type: "towel" };
+  | { type: "towel" }
+  | { type: "stock" };
 
 function parseMarkerAttrs(raw: string): Record<string, string> {
   const attrs: Record<string, string> = {};
@@ -194,6 +195,34 @@ function insertStockBeforeFirstSection(segments: ContentSegment[]): ContentSegme
   return result;
 }
 
+/** n 番目の H2 の直前に segment を入れる。H2 が足りなければ本文の末尾に足す */
+function insertBeforeNthH2(segments: ContentSegment[], n: number, add: ContentSegment): ContentSegment[] {
+  const result: ContentSegment[] = [];
+  let count = 0;
+  let inserted = false;
+  for (const seg of segments) {
+    if (!inserted && seg.type === "html") {
+      const re = /<h2[\s>]/gi;
+      let m: RegExpExecArray | null;
+      let splitAt = -1;
+      while ((m = re.exec(seg.html)) !== null) {
+        count++;
+        if (count === n) { splitAt = m.index; break; }
+      }
+      if (splitAt >= 0) {
+        if (splitAt > 0) result.push({ type: "html", html: seg.html.slice(0, splitAt) });
+        result.push(add);
+        result.push({ type: "html", html: seg.html.slice(splitAt) });
+        inserted = true;
+        continue;
+      }
+    }
+    result.push(seg);
+  }
+  if (!inserted) result.push(add);
+  return result;
+}
+
 /** 最後の H2（多くの記事では「まとめ」）の直前に segment を入れる。H2 が3つ未満なら末尾に足す */
 function insertBeforeLastSection(segments: ContentSegment[], seg: ContentSegment): ContentSegment[] {
   let total = 0;
@@ -318,8 +347,8 @@ export default function ArticleDetail({ post }: { post: Post }) {
   const hasBaseProducts = post.baseProducts && post.baseProducts.length > 0;
   // 品種カテゴリにリンクしている記事と、扱いのある属の図鑑記事は、その属の販売中の株を出す。
   // 図鑑記事と、自社商品のバナーが無い記事は本文の最初の見出しの前に出す（2026-12-23。それまでは最初の節の後）。図鑑の読者には
-  // 土より株のほうが文脈に合うため、図鑑記事では土のバナーの代わりに出す。それ以外は末尾の商品欄の上
-  const shopStock = getShopStock(post.baseProducts, post.slug, post.category);
+  // 土より株のほうが文脈に合うため、図鑑記事では土のバナーの代わりに出す。それ以外は3つ目の見出しの前（下の stockSegments）
+  const shopStock = getShopStock(post.baseProducts, post.slug, post.category, 4, post.title);
   const stockInBody =
     !!shopStock && !hasOwnProductCards && (post.category === "species" || !hasInlineProduct(post.baseProducts));
   const showInlineBanner =
@@ -334,12 +363,16 @@ export default function ArticleDetail({ post }: { post: Post }) {
     : showInlineBanner
       ? insertBannerAfterFirstSection(noteSegments)
       : noteSegments;
+  // 土などの商品バナーがある記事（育て方など）は、株の欄を3つ目の見出しの前に出す。
+  // 商品バナー（2つ目の見出しの前）と1節あけて並べ、記事末尾まで読まれなくても目に入るようにする（2026-12-23。それまでは記事末尾の商品欄の上）
+  const stockSegments =
+    shopStock && !stockInBody ? insertBeforeNthH2(bannerSegments, 3, { type: "stock" }) : bannerSegments;
   // タオルのカード（2026-11-10）。タオルの柄の植物の記事は後半に柄のカード、ギフト記事は全8種。
   // ギフト記事で本文の商品バナーがタオルなら、そのバナーを全8種のカードに置き換える（同じ商品を2回出さない）
   const towel = /botanical-towel/.test(post.slug) ? null : pickTowel(post.slug, post.title, post.tags ?? []);
   const towelReplacesBanner = !!towel && showInlineBanner && primaryInlineType(post.baseProducts) === "towel";
   const contentSegments =
-    towel && !towelReplacesBanner ? insertBeforeLastSection(bannerSegments, { type: "towel" }) : bannerSegments;
+    towel && !towelReplacesBanner ? insertBeforeLastSection(stockSegments, { type: "towel" }) : stockSegments;
   const nextReads = [...relatedPosts, ...sameCategoryPosts].filter(
     (p, idx, arr) => idx === arr.findIndex((item) => item.category === p.category && item.slug === p.slug),
   ).slice(0, 3);
@@ -457,6 +490,9 @@ export default function ArticleDetail({ post }: { post: Post }) {
                     <InlineProductBanner key={i} products={post.baseProducts} placement={seg.placement ?? "inline"} />
                   ) : null;
                 }
+                if (seg.type === "stock") {
+                  return shopStock ? <ShopStockBlock key={i} stock={shopStock} /> : null;
+                }
                 if (seg.type === "towel") {
                   return towel ? <TowelCard key={i} choice={towel} /> : null;
                 }
@@ -497,7 +533,6 @@ export default function ArticleDetail({ post }: { post: Post }) {
               <AmazonAffiliateBlock products={post.amazonProducts!} />
             )}
 
-            {shopStock && !stockInBody && <ShopStockBlock stock={shopStock} />}
 
             {/* BASE Products (tokyoplants shop) */}
             {post.baseProducts && post.baseProducts.length > 0 && (
