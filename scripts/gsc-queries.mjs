@@ -8,6 +8,7 @@
  *   node scripts/gsc-queries.mjs --dim query,page       # クエリ×ページ
  *   node scripts/gsc-queries.mjs --compare              # 前期間と比較して順位の変動を出す
  *   node scripts/gsc-queries.mjs --tsv out.tsv          # TSVに保存
+ *   node scripts/gsc-queries.mjs --dim date --page /species/foo  # 特定ページだけ
  *
  * 認証: サービスアカウントのJSONキー。**リポジトリには絶対に置かないこと。**
  *   既定の場所  ~/.config/tokyoplants/gsc-service-account.json
@@ -35,6 +36,7 @@ const limit = Number(flag("--limit", 200));
 const dimensions = flag("--dim", "query").split(",");
 const compare = args.includes("--compare");
 const tsvPath = flag("--tsv", null);
+const pageFilter = flag("--page", null); // URLの一部で絞り込み（例: --page /species/stephania-erecta）
 
 if (!existsSync(KEY_FILE)) {
   console.error(
@@ -91,7 +93,12 @@ async function query(token, period) {
     {
       method: "POST",
       headers: { Authorization: `Bearer ${token}`, "Content-Type": "application/json" },
-      body: JSON.stringify({ ...period, dimensions, rowLimit: limit, type: "web", dataState: "final" }),
+      body: JSON.stringify({
+        ...period, dimensions, rowLimit: limit, type: "web", dataState: "final",
+        ...(pageFilter
+          ? { dimensionFilterGroups: [{ filters: [{ dimension: "page", operator: "contains", expression: pageFilter }] }] }
+          : {}),
+      }),
     }
   );
   if (!res.ok) {
