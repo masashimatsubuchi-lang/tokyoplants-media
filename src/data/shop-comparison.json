@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-18",
-  "manualCheckedAt": "2026-11-18",
+  "updatedAt": "2026-12-31",
+  "manualCheckedAt": "2026-12-31",
   "tables": {
     "monstera-5": {
       "plant": "モンステラ・デリシオーサ",
@@ -20,7 +20,7 @@
             "itemCode": "nihonkakiryuutuu:10005578"
           },
           "stock": "in",
-          "checkedAt": "2026-11-18",
+          "checkedAt": "2026-12-31",
           "failCount": 0
         },
         {
@@ -28,7 +28,7 @@
           "url": "https://item.rakuten.co.jp/engei2/187858/",
           "product": "鉢植え",
           "size": "5号／高さの記載なし",
-          "price": 2399,
+          "price": 1869,
           "shipping": 1100,
           "photo": "代表",
           "note": "楽天の「3,980円以上で送料無料」の対象外",
@@ -37,7 +37,7 @@
             "itemCode": "engei2:187858"
           },
           "stock": "in",
-          "checkedAt": "2026-11-18",
+          "checkedAt": "2026-12-31",
           "failCount": 0
         },
         {
@@ -71,7 +71,7 @@
             "itemCode": "hanakyubin:10000124"
           },
           "stock": "in",
-          "checkedAt": "2026-11-18",
+          "checkedAt": "2026-12-31",
           "failCount": 0
         },
         {
@@ -90,7 +90,7 @@
             "note": "AND PLANTS（Shopify）は機械的な取得を429で断っているため手動"
           },
           "stock": "in",
-          "checkedAt": "2026-11-18",
+          "checkedAt": "2026-12-31",
           "failCount": 0
         }
       ]
@@ -104,7 +104,7 @@
           "url": "https://item.rakuten.co.jp/chanet3980/345347/",
           "product": "硬質プラ鉢",
           "size": "8号／高さの記載なし",
-          "price": 6429,
+          "price": 6751,
           "shipping": 0,
           "photo": "代表",
           "note": "冬は北海道・積雪地域へ送れない場合あり",
@@ -113,7 +113,7 @@
             "itemCode": "chanet3980:345347"
           },
           "stock": "in",
-          "checkedAt": "2026-11-18",
+          "checkedAt": "2026-12-31",
           "failCount": 0
         },
         {
@@ -147,7 +147,7 @@
             "itemCode": "hananoarimatsu:ag-180203-7-5"
           },
           "stock": "in",
-          "checkedAt": "2026-11-18",
+          "checkedAt": "2026-12-31",
           "failCount": 0
         },
         {
@@ -162,8 +162,8 @@
           "source": {
             "type": "yahoo"
           },
-          "stock": "in",
-          "checkedAt": "2026-11-18",
+          "stock": "out",
+          "checkedAt": "2026-12-31",
           "failCount": 0
         },
         {
@@ -213,14 +213,14 @@
             "type": "manual"
           },
           "stock": "in",
-          "checkedAt": "2026-11-18",
+          "checkedAt": "2026-12-31",
           "failCount": 0
         },
         {
           "seller": "AND PLANTS",
           "url": "https://andplants.jp/products/monsteradeliciosa-m",
           "product": "化粧鉢と鉢皿のセット（植え替え済み）",
-          "size": "8号／70〜90cm（起点なし）",
+          "size": "8号／70〜100cm（起点なし）",
           "price": 17980,
           "shipping": 0,
           "photo": "代表＋実物写真",
@@ -232,7 +232,7 @@
             "note": "AND PLANTS（Shopify）は機械的な取得を429で断っているため手動"
           },
           "stock": "in",
-          "checkedAt": "2026-11-18",
+          "checkedAt": "2026-12-31",
           "failCount": 0
         },
         {
@@ -249,7 +249,7 @@
             "itemCode": "hanaururu:kan-mons08-001"
           },
           "stock": "in",
-          "checkedAt": "2026-11-18",
+          "checkedAt": "2026-12-31",
           "failCount": 0,
           "excluded": "北海道・東北への追加送料がページ内で2通り（+500円と+9,000円）あるため順位から外した"
         }
@@ -273,7 +273,7 @@
             "itemCode": "bloomgrace:kanyou-009"
           },
           "stock": "in",
-          "checkedAt": "2026-11-18",
+          "checkedAt": "2026-12-31",
           "failCount": 0
         },
         {
@@ -306,8 +306,8 @@
             "type": "rakuten",
             "itemCode": "e-kawanami:10000090"
           },
-          "stock": "in",
-          "checkedAt": "2026-11-18",
+          "stock": "out",
+          "checkedAt": "2026-12-31",
           "failCount": 0
         },
         {
@@ -332,7 +332,7 @@
           "url": "https://hitohana.tokyo/indoor-plants/monstera/monstera-19",
           "product": "木柱仕立て・鉢カバー付き",
           "size": "10号／140〜159cm（起点なし）",
-          "price": 27060,
+          "price": 27720,
           "shipping": 0,
           "photo": "代表＋実物写真",
           "note": "北海道+2,750円、沖縄へは送れない",
@@ -340,7 +340,7 @@
             "type": "manual"
           },
           "stock": "in",
-          "checkedAt": "2026-11-18",
+          "checkedAt": "2026-12-31",
           "failCount": 0
         },
         {
@@ -357,7 +357,7 @@
             "itemCode": "yoran:monsutera-10"
           },
           "stock": "in",
-          "checkedAt": "2026-11-18",
+          "checkedAt": "2026-12-31",
           "failCount": 0,
           "excluded": "「個人宛発送可能」と明記。北海道・沖縄に送れるかどうかの記載がページ内で食い違うため順位から外した"
         }
@@ -381,14 +381,14 @@
             "itemCode": "land-plants:pachira-001"
           },
           "stock": "in",
-          "checkedAt": "2026-11-18",
+          "checkedAt": "2026-12-31",
           "failCount": 0
         },
         {
           "seller": "AND PLANTS",
           "url": "https://andplants.jp/products/pachira-tableplants-s",
           "product": "編み込み（説明文）・鉢カバー",
-          "size": "3号／15〜25cm（起点なし）",
+          "size": "3号／13〜20cm（起点なし）",
           "price": 2980,
           "shipping": 880,
           "photo": "代表＋実物写真",
@@ -400,7 +400,7 @@
             "note": "AND PLANTS（Shopify）は機械的な取得を429で断っているため手動"
           },
           "stock": "in",
-          "checkedAt": "2026-11-18",
+          "checkedAt": "2026-12-31",
           "failCount": 0
         },
         {
@@ -408,15 +408,15 @@
           "url": "https://hitohana.tokyo/indoor-plants/pachira/pachira-512",
           "product": "ねじり・鉢カバー付き",
           "size": "4号／〜50cm（起点なし）",
-          "price": 4620,
+          "price": 4840,
           "shipping": 0,
           "photo": "代表＋実物写真",
           "note": "鉢カバーは「3号鉢用」と記載",
           "source": {
             "type": "manual"
           },
-          "stock": "in",
-          "checkedAt": "2026-11-18",
+          "stock": "out",
+          "checkedAt": "2026-12-31",
           "failCount": 0
         },
         {
@@ -450,7 +450,7 @@
             "itemCode": "hananoarimatsu:agt-576"
           },
           "stock": "in",
-          "checkedAt": "2026-11-18",
+          "checkedAt": "2026-12-31",
           "failCount": 0
         },
         {
@@ -492,7 +492,7 @@
             "note": "AND PLANTS（Shopify）は機械的な取得を429で断っているため手動"
           },
           "stock": "in",
-          "checkedAt": "2026-11-18",
+          "checkedAt": "2026-12-31",
           "failCount": 0
         },
         {
@@ -508,8 +508,8 @@
             "type": "rakuten",
             "itemCode": "eran:10357815"
           },
-          "stock": "in",
-          "checkedAt": "2026-11-18",
+          "stock": "out",
+          "checkedAt": "2026-12-31",
           "failCount": 0
         },
         {
@@ -517,7 +517,7 @@
           "url": "https://hitohana.tokyo/indoor-plants/pachira/pachira-11",
           "product": "ねじり・鉢カバー付き",
           "size": "8号／120〜139cm（起点なし）",
-          "price": 16500,
+          "price": 17820,
           "shipping": 0,
           "photo": "代表＋実物写真",
           "note": "北海道+2,750円、沖縄へは送れない",
@@ -525,7 +525,7 @@
             "type": "manual"
           },
           "stock": "in",
-          "checkedAt": "2026-11-18",
+          "checkedAt": "2026-12-31",
           "failCount": 0
         }
       ]
@@ -550,7 +550,7 @@
             "note": "AND PLANTS（Shopify）は機械的な取得を429で断っているため手動"
           },
           "stock": "in",
-          "checkedAt": "2026-11-18",
+          "checkedAt": "2026-12-31",
           "failCount": 0
         },
         {
@@ -558,7 +558,7 @@
           "url": "https://item.rakuten.co.jp/engei2/270095/",
           "product": "実生株",
           "size": "8号／高さの記載なし",
-          "price": 14397,
+          "price": 11061,
           "shipping": 1100,
           "photo": "記載なし",
           "note": "",
@@ -567,7 +567,7 @@
             "itemCode": "engei2:270095"
           },
           "stock": "in",
-          "checkedAt": "2026-11-18",
+          "checkedAt": "2026-12-31",
           "failCount": 0
         },
         {
@@ -583,7 +583,7 @@
             "type": "manual"
           },
           "stock": "in",
-          "checkedAt": "2026-11-18",
+          "checkedAt": "2026-12-31",
           "failCount": 0
         }
       ]
@@ -613,7 +613,7 @@
           "seller": "AND PLANTS",
           "url": "https://andplants.jp/products/pachira-l",
           "product": "ノーマル・化粧鉢（外径30cm）",
-          "size": "10号／115〜140cm（起点なし）",
+          "size": "10号／110〜135cm（起点なし）",
           "price": 19850,
           "shipping": 0,
           "photo": "代表＋実物写真",
@@ -625,7 +625,7 @@
             "note": "AND PLANTS（Shopify）は機械的な取得を429で断っているため手動"
           },
           "stock": "in",
-          "checkedAt": "2026-11-18",
+          "checkedAt": "2026-12-31",
           "failCount": 0
         },
         {
@@ -642,7 +642,7 @@
             "itemCode": "hanakyubin:10000350"
           },
           "stock": "in",
-          "checkedAt": "2026-11-18",
+          "checkedAt": "2026-12-31",
           "failCount": 0
         },
         {
@@ -650,7 +650,7 @@
           "url": "https://hitohana.tokyo/indoor-plants/pachira/pachira-25",
           "product": "ねじり・鉢カバー付き",
           "size": "10号／140〜159cm（起点なし）",
-          "price": 23100,
+          "price": 27720,
           "shipping": 0,
           "photo": "代表＋実物写真",
           "note": "北海道+2,750円、沖縄へは送れない",
@@ -658,7 +658,7 @@
             "type": "manual"
           },
           "stock": "in",
-          "checkedAt": "2026-11-18",
+          "checkedAt": "2026-12-31",
           "failCount": 0
         }
       ]
@@ -698,7 +698,7 @@
             "itemCode": "land-plants:ga-029-2"
           },
           "stock": "in",
-          "checkedAt": "2026-11-18",
+          "checkedAt": "2026-12-31",
           "failCount": 0
         },
         {
@@ -706,7 +706,7 @@
           "url": "https://hitohana.tokyo/indoor-plants/ficus-retusa/chinese-banyan-2",
           "product": "股仕立て・プラ鉢",
           "size": "4号／〜50cm（起点なし）",
-          "price": 3080,
+          "price": 3520,
           "shipping": 0,
           "photo": "代表＋実物写真",
           "note": "",
@@ -714,7 +714,7 @@
             "type": "manual"
           },
           "stock": "in",
-          "checkedAt": "2026-11-18",
+          "checkedAt": "2026-12-31",
           "failCount": 0
         },
         {
@@ -733,7 +733,7 @@
             "note": "AND PLANTS（Shopify）は機械的な取得を429で断っているため手動"
           },
           "stock": "in",
-          "checkedAt": "2026-11-18",
+          "checkedAt": "2026-12-31",
           "failCount": 0
         }
       ]
@@ -773,7 +773,7 @@
             "itemCode": "the-green:nobori8sera"
           },
           "stock": "in",
-          "checkedAt": "2026-11-18",
+          "checkedAt": "2026-12-31",
           "failCount": 0
         },
         {
@@ -781,7 +781,7 @@
           "url": "https://hitohana.tokyo/indoor-plants/ficus-retusa/chinese-banyan-63",
           "product": "曲がり・プラ鉢",
           "size": "8号／70〜99cm（起点なし）",
-          "price": 13640,
+          "price": 15180,
           "shipping": 0,
           "photo": "代表＋実物写真",
           "note": "鉢カバー付き・「8の字」仕立てもある",
@@ -789,7 +789,7 @@
             "type": "manual"
           },
           "stock": "in",
-          "checkedAt": "2026-11-18",
+          "checkedAt": "2026-12-31",
           "failCount": 0
         }
       ]
@@ -812,7 +812,7 @@
             "itemCode": "hananoarimatsu:agt-17"
           },
           "stock": "in",
-          "checkedAt": "2026-11-18",
+          "checkedAt": "2026-12-31",
           "failCount": 0
         },
         {
@@ -829,7 +829,7 @@
             "itemCode": "land-plants:10000554"
           },
           "stock": "in",
-          "checkedAt": "2026-11-18",
+          "checkedAt": "2026-12-31",
           "failCount": 0
         },
         {
@@ -837,7 +837,7 @@
           "url": "https://hitohana.tokyo/indoor-plants/ficus-umbellata/ficus-umbellata-29",
           "product": "ノーマル・プラ鉢",
           "size": "8号／120〜139cm（起点なし）",
-          "price": 13200,
+          "price": 14300,
           "shipping": 0,
           "photo": "代表＋実物写真",
           "note": "受け皿の付属の記載なし",
@@ -845,7 +845,7 @@
             "type": "manual"
           },
           "stock": "in",
-          "checkedAt": "2026-11-18",
+          "checkedAt": "2026-12-31",
           "failCount": 0
         },
         {
@@ -884,8 +884,8 @@
             "type": "rakuten",
             "itemCode": "hanaemon:617645"
           },
-          "stock": "in",
-          "checkedAt": "2026-11-18",
+          "stock": "out",
+          "checkedAt": "2026-12-31",
           "failCount": 0
         },
         {
@@ -893,7 +893,7 @@
           "url": "https://hitohana.tokyo/indoor-plants/ficus-umbellata/ficus-umbellata-28",
           "product": "ノーマル・プラ鉢",
           "size": "10号／160〜169cm（起点なし）",
-          "price": 19800,
+          "price": 25300,
           "shipping": 0,
           "photo": "代表＋実物写真",
           "note": "北海道+2,750円、沖縄へは送れない",
@@ -901,7 +901,7 @@
             "type": "manual"
           },
           "stock": "in",
-          "checkedAt": "2026-11-18",
+          "checkedAt": "2026-12-31",
           "failCount": 0
         },
         {
@@ -909,7 +909,7 @@
           "url": "https://item.rakuten.co.jp/the-green/unbe10/",
           "product": "鉢の材質の記載なし（写真の鉢カバーは別売）",
           "size": "10号／160〜180cm（鉢底から）",
-          "price": 22000,
+          "price": 23300,
           "shipping": 0,
           "photo": "代表",
           "note": "北海道・沖縄・離島へは送れないと記載。冬は東北・信越・北陸へ送らない",
@@ -918,14 +918,14 @@
             "itemCode": "the-green:unbe10"
           },
           "stock": "in",
-          "checkedAt": "2026-11-18",
+          "checkedAt": "2026-12-31",
           "failCount": 0
         },
         {
           "seller": "AND PLANTS",
           "url": "https://andplants.jp/products/umbellata-l",
           "product": "化粧鉢と鉢皿",
-          "size": "10号／130〜145cm（起点なし）",
+          "size": "10号／110〜135cm（起点なし）",
           "price": 26980,
           "shipping": 0,
           "photo": "代表＋実物写真",
@@ -937,7 +937,7 @@
             "note": "AND PLANTS（Shopify）は機械的な取得を429で断っているため手動"
           },
           "stock": "in",
-          "checkedAt": "2026-11-18",
+          "checkedAt": "2026-12-31",
           "failCount": 0
         },
         {
@@ -954,7 +954,7 @@
             "itemCode": "land-plants:10008555"
           },
           "stock": "in",
-          "checkedAt": "2026-11-18",
+          "checkedAt": "2026-12-31",
           "failCount": 0
         }
       ]
@@ -968,7 +968,7 @@
           "url": "https://item.rakuten.co.jp/land-plants/10000572/",
           "product": "「ニコライ」表記・白セラアート鉢・受け皿付き",
           "size": "8号／90〜120cm・幅55〜65cm（起点なし）",
-          "price": 11111,
+          "price": 12800,
           "shipping": 0,
           "photo": "記載なし",
           "note": "",
@@ -977,7 +977,7 @@
             "itemCode": "land-plants:10000572"
           },
           "stock": "in",
-          "checkedAt": "2026-11-18",
+          "checkedAt": "2026-12-31",
           "failCount": 0
         },
         {
@@ -993,16 +993,16 @@
             "type": "rakuten",
             "itemCode": "the-green:oga8sera"
           },
-          "stock": "in",
-          "checkedAt": "2026-11-18",
+          "stock": "out",
+          "checkedAt": "2026-12-31",
           "failCount": 0
         },
         {
           "seller": "HitoHana",
           "url": "https://hitohana.tokyo/indoor-plants/augusta/augusta-43",
           "product": "プラ鉢",
-          "size": "8号／70〜99cm（起点なし）",
-          "price": 12980,
+          "size": "8号／100〜119cm（起点なし）",
+          "price": 13420,
           "shipping": 0,
           "photo": "代表＋実物写真",
           "note": "室内に置くなら受け皿を用意するよう説明あり",
@@ -1010,7 +1010,7 @@
             "type": "manual"
           },
           "stock": "in",
-          "checkedAt": "2026-11-18",
+          "checkedAt": "2026-12-31",
           "failCount": 0
         }
       ]
@@ -1024,7 +1024,7 @@
           "url": "https://item.rakuten.co.jp/eran/10359856/",
           "product": "2〜3株立ち・プラ鉢・受け皿付き",
           "size": "10号／約150cm（鉢底から葉先まで）",
-          "price": 17000,
+          "price": 16800,
           "shipping": 0,
           "photo": "記載なし",
           "note": "輸送中に葉が傷つく場合があると明記。北海道+1,700円",
@@ -1033,15 +1033,15 @@
             "itemCode": "eran:10359856"
           },
           "stock": "in",
-          "checkedAt": "2026-11-18",
+          "checkedAt": "2026-12-31",
           "failCount": 0
         },
         {
           "seller": "HitoHana",
           "url": "https://hitohana.tokyo/indoor-plants/augusta/augusta-41",
           "product": "プラ鉢",
-          "size": "10号／140〜159cm（起点なし）",
-          "price": 19800,
+          "size": "10号／120〜139cm（起点なし）",
+          "price": 22660,
           "shipping": 0,
           "photo": "代表＋実物写真",
           "note": "北海道+2,750円、沖縄へは送れない",
@@ -1049,14 +1049,14 @@
             "type": "manual"
           },
           "stock": "in",
-          "checkedAt": "2026-11-18",
+          "checkedAt": "2026-12-31",
           "failCount": 0
         },
         {
           "seller": "AND PLANTS",
           "url": "https://andplants.jp/products/birdofparadisetree-l",
           "product": "化粧鉢と鉢皿",
-          "size": "10号／120〜145cm（起点なし）",
+          "size": "10号／100〜145cm（起点なし）",
           "price": 19980,
           "shipping": 0,
           "photo": "代表＋実物写真",
@@ -1068,7 +1068,7 @@
             "note": "AND PLANTS（Shopify）は機械的な取得を429で断っているため手動"
           },
           "stock": "in",
-          "checkedAt": "2026-11-18",
+          "checkedAt": "2026-12-31",
           "failCount": 0
         }
       ]
@@ -1085,13 +1085,13 @@
           "price": 12800,
           "shipping": 0,
           "photo": "現品",
-          "note": "現品7点のうち3点が在庫（確認時点）。北海道・沖縄・離島へは届けないと記載",
+          "note": "現品から選ぶ形式で、選べる株は在庫で変わる。北海道・沖縄・離島へは届けないと記載",
           "source": {
             "type": "rakuten",
             "itemCode": "the-green:eba8wh"
           },
           "stock": "in",
-          "checkedAt": "2026-11-18",
+          "checkedAt": "2026-12-31",
           "failCount": 0
         },
         {
@@ -1108,15 +1108,15 @@
             "itemCode": "land-plants:10000588"
           },
           "stock": "in",
-          "checkedAt": "2026-11-18",
+          "checkedAt": "2026-12-31",
           "failCount": 0
         },
         {
           "seller": "HitoHana",
           "url": "https://hitohana.tokyo/indoor-plants/everfresh/everfresh-36",
           "product": "株立ち（ボサ造り）・鉢カバー付き",
-          "size": "8号／120〜139cm（起点なし）",
-          "price": 18150,
+          "size": "8号／140〜159cm（起点なし）",
+          "price": 17380,
           "shipping": 0,
           "photo": "代表＋実物写真",
           "note": "鉢カバーなしの8号は曲がり仕立てのみ",
@@ -1124,7 +1124,7 @@
             "type": "manual"
           },
           "stock": "in",
-          "checkedAt": "2026-11-18",
+          "checkedAt": "2026-12-31",
           "failCount": 0
         }
       ]
@@ -1147,7 +1147,7 @@
             "itemCode": "the-green:bengal8wh-s"
           },
           "stock": "in",
-          "checkedAt": "2026-11-18",
+          "checkedAt": "2026-12-31",
           "failCount": 0
         },
         {
@@ -1164,14 +1164,14 @@
             "itemCode": "land-plants:10000805"
           },
           "stock": "in",
-          "checkedAt": "2026-11-18",
+          "checkedAt": "2026-12-31",
           "failCount": 0
         },
         {
           "seller": "HitoHana",
           "url": "https://hitohana.tokyo/indoor-plants/ficus-benghalensis/ficus-benghalensis-59",
           "product": "曲がり・プラ鉢",
-          "size": "8号／120〜139cm（起点なし）",
+          "size": "8号／100〜119cm（起点なし）",
           "price": 18040,
           "shipping": 0,
           "photo": "代表＋実物写真",
@@ -1180,14 +1180,14 @@
             "type": "manual"
           },
           "stock": "in",
-          "checkedAt": "2026-11-18",
+          "checkedAt": "2026-12-31",
           "failCount": 0
         },
         {
           "seller": "AND PLANTS",
           "url": "https://andplants.jp/products/benghalensiscurvedoka-m",
           "product": "曲がり（沖縄産と表記）・化粧鉢と鉢皿",
-          "size": "8号／100〜120cm（起点なし）",
+          "size": "8号／90〜115cm（起点なし）",
           "price": 19980,
           "shipping": 0,
           "photo": "代表＋実物写真",
@@ -1199,7 +1199,7 @@
             "note": "AND PLANTS（Shopify）は機械的な取得を429で断っているため手動"
           },
           "stock": "in",
-          "checkedAt": "2026-11-18",
+          "checkedAt": "2026-12-31",
           "failCount": 0
         }
       ]
@@ -1222,7 +1222,7 @@
             "itemCode": "hanakyubin:10000337"
           },
           "stock": "in",
-          "checkedAt": "2026-11-18",
+          "checkedAt": "2026-12-31",
           "failCount": 0
         },
         {
@@ -1239,7 +1239,7 @@
             "itemCode": "flower-corp:10001266"
           },
           "stock": "in",
-          "checkedAt": "2026-11-18",
+          "checkedAt": "2026-12-31",
           "failCount": 0
         },
         {
@@ -1255,7 +1255,7 @@
             "type": "manual"
           },
           "stock": "in",
-          "checkedAt": "2026-11-18",
+          "checkedAt": "2026-12-31",
           "failCount": 0
         },
         {
@@ -1271,9 +1271,10 @@
             "type": "rakuten",
             "itemCode": "itanse:kan01391"
           },
-          "stock": "in",
-          "checkedAt": "2026-11-18",
-          "failCount": 0
+          "stock": "out",
+          "checkedAt": "2026-12-31",
+          "failCount": 0,
+          "excluded": "商品ページが開けなくなっていたため順位から外した"
         }
       ]
     },
@@ -1295,7 +1296,7 @@
             "itemCode": "engei2:152851"
           },
           "stock": "in",
-          "checkedAt": "2026-11-18",
+          "checkedAt": "2026-12-31",
           "failCount": 0
         },
         {
@@ -1312,7 +1313,7 @@
             "itemCode": "planchu:200235"
           },
           "stock": "in",
-          "checkedAt": "2026-11-18",
+          "checkedAt": "2026-12-31",
           "failCount": 0
         },
         {
@@ -1328,9 +1329,10 @@
             "type": "rakuten",
             "itemCode": "fululu:t-pts-5hng"
           },
-          "stock": "in",
-          "checkedAt": "2026-11-18",
-          "failCount": 0
+          "stock": "out",
+          "checkedAt": "2026-12-31",
+          "failCount": 0,
+          "excluded": "商品ページが開けなくなっていたため順位から外した"
         },
         {
           "seller": "ITANSE（楽天）",
@@ -1346,7 +1348,7 @@
             "itemCode": "itanse:kan00407"
           },
           "stock": "in",
-          "checkedAt": "2026-11-18",
+          "checkedAt": "2026-12-31",
           "failCount": 0
         }
       ]
