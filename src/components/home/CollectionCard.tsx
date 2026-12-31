@@ -84,9 +84,13 @@ export default function CollectionCard({
       />
       <div className="pointer-events-none relative flex flex-1 flex-col">
         <div className="px-6 pt-7 md:px-7 md:pt-8">
-          {xmas && (
-            <p className="mb-2 inline-block rounded-full border border-[#e2c17f]/60 px-2.5 py-0.5 text-[10.5px] font-semibold tracking-[0.14em] text-[#e9cd8f]">
-              GIFT
+          {product.badge && (
+            <p
+              className={`mb-2 inline-block rounded-full border px-2.5 py-0.5 text-[10.5px] font-semibold tracking-[0.14em] ${
+                xmas ? "border-[#e2c17f]/60 text-[#e9cd8f]" : "border-[#2c6e52]/35 text-[#2c6e52]"
+              }`}
+            >
+              {product.badge}
             </p>
           )}
           <p className={`text-[12px] font-semibold ${xmas ? "text-[#e9cd8f]" : "text-[#2c6e52]"}`}>

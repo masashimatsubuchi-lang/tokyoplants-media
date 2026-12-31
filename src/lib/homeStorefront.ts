@@ -50,7 +50,9 @@ export interface OwnProduct {
   /** 白背景の切り抜きではなく、背景ごと撮った写真のとき true。枠いっぱいに角丸で見せる
    *  （手持ち写真の自動切り抜きは品質不足と判断しているため、切り抜かずに使う） */
   photo?: boolean;
-  /** 季節の配色。christmas＝深い赤と金（2026-12-07 ギフトセット）。**12/26 になったら外す** */
+  /** 商品名の上に出す小さな札（例: GIFT。クリスマスの時期は CHRISTMAS GIFT） */
+  badge?: string;
+  /** 季節の配色。christmas＝深い赤と金（2026-12-07 ギフトセット）。使うのはクリスマスまで。2026-12-31 に外した */
   theme?: "christmas";
   href: string;
 }
@@ -58,11 +60,11 @@ export interface OwnProduct {
 
 
 export const OWN_COLLECTION: OwnProduct[] = [
-  // ギフトセット（2026-12-03 発売）。クリスマス前なので棚の先頭。2点・3点は別の商品ページなので切り替えでリンク先も変わる。
+  // ギフトセット（2026-12-03 発売）。棚の先頭。2点・3点は別の商品ページなので切り替えでリンク先も変わる。
   // 価格は BASE（2026-12-03）。変えたら ownProducts.ts・ShopBanner・/items・llms.txt も直す
   {
     id: "gift",
-    theme: "christmas",
+    badge: "GIFT",
     kind: "モンステラ好きに贈る・ギフトバッグ付き",
     name: "Gift Set",
     // 一言は出さない（2026-12-07 オーナー「この文はいらない。クリスマス限定感が伝わればOK」）
