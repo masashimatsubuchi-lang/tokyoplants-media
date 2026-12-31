@@ -2392,7 +2392,8 @@
   }
 
   // ===== 商品ページ下の「ほかのアイテム」カード列（2026-11-30） =====
-  // タオル（広告からの入口）→ 植物モチーフの身につけるもの・飾るもの、植物 → 鉢（Sen・MOCHI POT）。
+  // タオル（広告からの入口）→ 植物モチーフの身につけるもの・飾るもの。
+  // 植物 → 鉢（Sen・MOCHI POT）の列は 2026-12-31 に外した（12/1〜30でクリック3回・同時購入0件）。植物のページは「鉢・用土について」の土の案内だけにする。
   // 価格は手書き。商品の価格を変えたらここも直す。売り切れの商品（ラグなど）は載せない。
   // 押されたら GA4（ショップ G-TZ5ML4HS7P）に xsell_click を送る（link_text＝商品名、link_url＝行き先、どの列かは placement）。
   var XS_CSS = '.tp-xs{margin:26px 0 8px;font-family:var(--tp-font);color:var(--tp-ink,#1d1d1f)}' +
@@ -2442,18 +2443,6 @@
       { path: '/items/143263775', img: BIMG('b95a9fd58a66c79ec04b0c3882a26d3f.jpg', 480), kind: 'SISHICRAFT', name: '革でつくった斑入りモンステラ', price: '¥19,800' },
       { path: '/items/146918957', img: BIMG('c3958110c6ea9aa41e68bbd93a3ff307.png', 480), kind: 'SISHICRAFT', name: '斑入りモンステラのしおり', price: '¥8,000' }
     ]);
-  }
-
-  // 植物のページ（商品名の最後が「｜観葉植物」）。鉢をあわせて見てもらう
-  function plantPots() {
-    var id = (path.match(/^\/items\/(\d+)/) || [])[1];
-    if (!id || SEN[id] || TOWEL[id]) return;
-    if (!/[｜|│]\s*観葉植物\s*$/.test(document.title.split(' | tokyoplants')[0])) return;
-    xsellRow(document.querySelector('.item-detail-inner'), 'plant', '飾る鉢も、いっしょに', '届いた株を、そのまま部屋の主役に。', [
-      { path: '/items/166998845', img: SEN_IMG + 'pot-s-bk.jpg', kind: 'Sen', name: 'ローリーポット S', price: '¥2,600' },
-      { path: '/items/166998875', img: SEN_IMG + 'pot-m-gy.jpg', kind: 'Sen', name: 'ローリーポット M', price: '¥3,800' },
-      { path: '/items/140571906', img: BIMG('b9f874ba39df50583db2361153a390c1.png', 480), kind: 'MOCHI POT', name: 'モチポット・3号', price: '¥1,500' }
-    ], true); // 植物の説明・育て方の目安を先に読んでもらうため、説明の後ろ
   }
 
   // 植物のページ: 「鉢・用土について」。出品する株の多くは I'm original SOIL で育てているので、鉢上げ・植え替えも同じ土をすすめる（2026-12-08 オーナー指示）
@@ -2510,7 +2499,7 @@
       slot.parentNode.replaceChild(sec, slot);
       return;
     }
-    // 「飾る鉢も、いっしょに」の後ろ。無ければ商品説明の後ろ
+    // ほかのカード列があればその後ろ。無ければ商品説明の後ろ
     var pots = detail.querySelector('.tp-xs');
     var traits = detail.querySelector('.tp-pdp-traits');
     if (pots) pots.parentNode.insertBefore(sec, pots.nextSibling);
@@ -2536,7 +2525,7 @@
     })(0);
     // ソックス・SISHICRAFT: テーマが説明文を節に分け終えてから（.tp-acc ができてから）動かす
     if (/^\/items\/\d+/.test(path)) (function waitSocks(t) {
-      if (document.querySelector('.item-detail-inner .tp-acc') || t > 40) { socksPage(); sishiPage(); senPage(); senAccPage(); richPage(); plantGuide(); plantCarePage(); winterShipPage(); parentPlantPage(); plantRelated(); towelXsell(); plantPots(); plantSoil(); giftSetRich(); itemSeo(); }
+      if (document.querySelector('.item-detail-inner .tp-acc') || t > 40) { socksPage(); sishiPage(); senPage(); senAccPage(); richPage(); plantGuide(); plantCarePage(); winterShipPage(); parentPlantPage(); plantRelated(); towelXsell(); plantSoil(); giftSetRich(); itemSeo(); }
       else setTimeout(function () { waitSocks(t + 1); }, 100);
     })(0);
   }
