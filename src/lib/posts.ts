@@ -9,6 +9,7 @@ import remarkGfm from "remark-gfm";
 import remarkCjkFriendly from "remark-cjk-friendly";
 import html from "remark-html";
 import { CategorySlug } from "./categories";
+import { annotateSoldOutHydro, withoutSoldOutHydro } from "./hydroStock";
 
 const contentDirectory = path.join(process.cwd(), "content");
 
@@ -119,7 +120,7 @@ export function getPostsByCategory(category: CategorySlug): PostMeta[] {
       siblings: data.siblings,
       tags: data.tags,
       relatedSlugs: data.relatedSlugs,
-      baseProducts: data.baseProducts,
+      baseProducts: data.baseProducts && withoutSoldOutHydro(data.baseProducts as BaseProduct[]),
       amazonProducts: data.amazonProducts,
       hideAmazonBlock: data.hideAmazonBlock,
       appCta: data.appCta,
@@ -156,7 +157,7 @@ export async function getPostBySlug(category: CategorySlug, slug: string): Promi
   const { data, content } = matter(fileContents);
 
   const processedContent = await remark().use(remarkGfm).use(remarkCjkFriendly).use(html, { sanitize: false }).process(content);
-  const contentHtml = processedContent.toString();
+  const contentHtml = annotateSoldOutHydro(processedContent.toString());
 
   return {
     slug,
@@ -173,7 +174,7 @@ export async function getPostBySlug(category: CategorySlug, slug: string): Promi
     siblings: data.siblings,
     tags: data.tags,
     relatedSlugs: data.relatedSlugs,
-    baseProducts: data.baseProducts,
+    baseProducts: data.baseProducts && withoutSoldOutHydro(data.baseProducts as BaseProduct[]),
     amazonProducts: data.amazonProducts,
     hideAmazonBlock: data.hideAmazonBlock,
     appCta: data.appCta,

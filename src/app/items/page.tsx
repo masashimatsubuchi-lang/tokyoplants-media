@@ -123,7 +123,8 @@ const ITEMS_FAQ: FaqItem[] = [
   {
     question: "観葉植物の土は、I'm original SOIL と HYDRO MINERAL のどちらを選べばいいですか？",
     answer:
-      "ふつうの鉢でアンスリウム・モンステラなどを育てるなら I'm original SOIL（有機質と軽石をブレンドした培養土）、ハイドロカルチャーや底面給水鉢で育てたい・虫を避けたいなら HYDRO MINERAL（溶岩石とゼオライトの無機用土、肥料入り）が向いています。",
+      "ふつうの鉢でアンスリウム・モンステラなどを育てるなら I'm original SOIL（有機質と軽石をブレンドした培養土）、ハイドロカルチャーや底面給水鉢で育てたい・虫を避けたいなら HYDRO MINERAL（溶岩石とゼオライトの無機用土、肥料入り）が向いています。" +
+      (isSoldOut("https://www.tokyoplants.com/items/142692278") ? "HYDRO MINERAL は現在売り切れで、商品ページから再入荷通知を受け取れます。" : ""),
   },
   {
     question: "I'm original SOIL のサイズと価格は？",

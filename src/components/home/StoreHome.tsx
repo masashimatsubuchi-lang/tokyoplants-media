@@ -3,6 +3,7 @@ import path from "node:path";
 import Link from "@/components/Link";
 import { getPostsByCategory, getAllTags, getPostsByTag } from "@/lib/posts";
 import { categories } from "@/lib/categories";
+import { HYDRO_SOLD_OUT } from "@/lib/hydroStock";
 import { getPopularPosts } from "@/lib/popular";
 import { AmazonSaleNotice } from "@/components/AmazonSale";
 import { COLLECTION_ORDER, OWN_COLLECTION, OwnProduct, RANKING_LIMIT, READER_RANKING, SEN_COLLECTION_CARD, SHOW_SEN_BANNER } from "@/lib/homeStorefront";
@@ -40,6 +41,8 @@ export default function StoreHome() {
   // 並びは COLLECTION_ORDER。並びに無い商品は最後に元の順で
   const rank = (id: string) => (COLLECTION_ORDER.indexOf(id) === -1 ? COLLECTION_ORDER.length : COLLECTION_ORDER.indexOf(id));
   const collection = (SHOW_SEN_BANNER ? OWN_COLLECTION : [...OWN_COLLECTION, SEN_COLLECTION_CARD])
+    // 売り切れの間は棚に出さない（入荷すれば毎朝の在庫更新で戻る）
+    .filter((p) => !(p.id === "hydro" && HYDRO_SOLD_OUT))
     .map((p, i) => ({ p, i }))
     .sort((a, b) => rank(a.p.id) - rank(b.p.id) || a.i - b.i)
     .map(({ p }) => withExistingVariants(p));

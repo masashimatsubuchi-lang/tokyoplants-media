@@ -176,7 +176,7 @@ export const OWN_COLLECTION: OwnProduct[] = [
 // 人気ランキングが15→1回に減り、バナー自体は3回だった（バナー前28日との比較）
 export const SHOW_SEN_BANNER = false;
 
-/** 「オリジナル」の棚の並び（2026-12-07 オーナー承認）。クリスマス前はギフトセットが先頭、売り切れの HYDRO は最後 */
+/** 「オリジナル」の棚の並び（2026-12-07 オーナー承認）。クリスマス前はギフトセットが先頭、売り切れの間の HYDRO は StoreHome で外す */
 export const COLLECTION_ORDER = ["gift", "soil", "towel", "socks", "sishicraft", "sen", "hydro"];
 
 /** 棚に戻すときの Sen のカード。価格は BASE（2026-11-27）。S・M は別の商品ページなので切り替えでリンク先も変わる */

@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { withoutSoldOutHydro } from "@/lib/hydroStock";
 
 const SHOP_PRODUCTS = [
   {
@@ -141,7 +142,7 @@ export default function ShopBanner() {
       </div>
 
       <div className="flex gap-3 overflow-x-auto pb-3 scrollbar-hide snap-x snap-mandatory">
-        {SHOP_PRODUCTS.map((product) => (
+        {withoutSoldOutHydro(SHOP_PRODUCTS).map((product) => (
           <ProductCard key={product.url} product={product} />
         ))}
       </div>

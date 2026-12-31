@@ -22,6 +22,7 @@ import AmazonAffiliateBlock from "./AmazonAffiliateBlock";
 import ShopBanner from "./ShopBanner";
 import ShopStockBlock from "./ShopStockBlock";
 import { getShopStock } from "@/lib/shopStock";
+import { HYDRO_SOLD_OUT } from "@/lib/hydroStock";
 import ArticleAppCta from "./ArticleAppCta";
 import AuthorCard from "./AuthorCard";
 import { getAuthorForPost } from "@/lib/authors";
@@ -355,8 +356,11 @@ export default function ArticleDetail({ post }: { post: Post }) {
     ["soil", "guide", "species", "research", "review"].includes(post.category) &&
     hasInlineProduct(post.baseProducts) &&
     !hasOwnProductCards &&
-    !stockInBody;
-  const showShopBanner = hasBaseProducts || !hasAmazonProducts;
+    !stockInBody &&
+    // ハイドロの記事で HYDRO MINERAL が売り切れの間は、代わりに土を主役にしない（育て方が違うため）
+    !(HYDRO_SOLD_OUT && /hydro/.test(post.slug) && primaryInlineType(post.baseProducts) === "soil");
+  // 売り切れの商品を外して空になった記事でも、ショップ欄は残す
+  const showShopBanner = !!post.baseProducts || !hasAmazonProducts;
   const noteSegments = splitContentMarkers(contentWithIds);
   const bannerSegments = stockInBody
     ? insertStockBeforeFirstSection(noteSegments)

@@ -2,6 +2,7 @@ import type { ParsedBlock } from "@/lib/articleBlocks";
 import type { AmazonProduct, BaseProduct } from "@/lib/posts";
 import { OWN_PRODUCTS, findOwnInBaseProducts, ownProductUrl } from "@/lib/ownProducts";
 import { amazonIsPrime, amazonPrice, amazonShortNote } from "@/lib/amazonDisplay";
+import { HYDRO_SOLD_OUT } from "@/lib/hydroStock";
 import PrimeBadge from "@/components/PrimeBadge";
 import ShopCompare from "@/components/ShopCompare";
 import ShopStockBlock from "@/components/ShopStockBlock";
@@ -392,6 +393,7 @@ function ProductCards({
   const own = OWN_PRODUCTS[block.own];
   const price = findOwnInBaseProducts(block.own, baseProducts)?.price || own.price;
   const others = block.showAmazon ? amazonProducts : [];
+  const soldOut = block.own === "hydro" && HYDRO_SOLD_OUT;
   const tag = "tokyoplants0f-22";
   return (
     <section className="not-prose my-8 rounded-2xl border border-emerald-200 bg-emerald-50/40 p-4 sm:p-5">
@@ -414,7 +416,10 @@ function ProductCards({
             <p className="text-[11px] font-semibold text-emerald-700">{own.badge ?? "tokyoplants オリジナル"}</p>
             <p className="mt-0.5 text-[15px] font-bold leading-snug text-zinc-900">{own.name}</p>
             <p className="mt-1 text-[12px] leading-snug text-zinc-500">{own.spec}</p>
-            <p className="mt-1.5 text-[15px] font-extrabold text-emerald-700">{price}</p>
+            <p className="mt-1.5 text-[15px] font-extrabold text-emerald-700">
+              {price}
+              {soldOut && <span className="ml-2 text-[12px] font-bold text-zinc-500">現在売り切れ</span>}
+            </p>
           </div>
         </div>
         {block.points.length > 0 && (
@@ -438,7 +443,7 @@ function ProductCards({
         )}
         <p className="mt-3 text-right">
           <span className="inline-block rounded-full bg-emerald-600 px-4 py-2 text-[12px] font-bold text-white transition-colors group-hover:bg-emerald-700">
-            ショップで詳しく見る →
+            {soldOut ? "再入荷通知を受け取る →" : "ショップで詳しく見る →"}
           </span>
         </p>
       </a>
