@@ -69,7 +69,7 @@ amazonProducts:
 |------|------|
 | 学名 | *Alocasia longiloba* |
 | 科名 | サトイモ科（Araceae） |
-| 属名 | アロカシア属（*Alocasia*） |
+| 属名 | アロカシア属（*Alocasia*）。[アロカシアの種類一覧](/research/alocasia-species-list) |
 | 原産地 | 中国南部（雲南省南部・広東省）〜西部・中央マレシア（マレー半島、スマトラ島、ボルネオ島ほか） |
 | 成長型 | 直立型・塊茎（球根）から葉を展開 |
 | 草丈 | 60〜150 cm（室内管理時） |

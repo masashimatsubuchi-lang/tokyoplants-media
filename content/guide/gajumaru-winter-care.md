@@ -36,6 +36,8 @@ amazonProducts:
 siblings:
   - slug: "guide/gajumaru-care"
     role: "育て方の実務"
+  - slug: "guide/gajumaru-repotting-guide"
+    role: "植え替え"
   - slug: "guide/gajumaru-winter-care"
     role: "冬越し"
   - slug: "soil/best-soil-for-gajumaru"
@@ -199,7 +201,7 @@ siblings:
 
 ### 6. 剪定・植え替えは春まで
 
-冬に丸坊主にしても、芽が動くのは春以降になり、それまで葉のない状態が続きます。[ガジュマルの育て方](/guide/gajumaru-care)にある通り、剪定は5〜7月、植え替えは5〜6月が適期です。根腐れが疑われて今すぐ手当てが必要な場合だけ、[冬の緊急植え替え](/guide/winter-emergency-repotting-guide)の手順で最小限の作業にとどめます。
+冬に丸坊主にしても、芽が動くのは春以降になり、それまで葉のない状態が続きます。[ガジュマルの育て方](/guide/gajumaru-care)にある通り、剪定は5〜7月、植え替えは5〜6月が適期です。根腐れが疑われて今すぐ手当てが必要な場合だけ、[冬の緊急植え替え](/guide/winter-emergency-repotting-guide)の手順で最小限の作業にとどめます。春の手順は[ガジュマルの植え替え](/guide/gajumaru-repotting-guide)にまとめています。
 
 ### 7. 春の戻し方
 
@@ -215,7 +217,7 @@ siblings:
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 水やり | △ | △ | ○ | ○ | ◎ | ◎ | ◎ | ◎ | ○ | ○ | △ | △ |
 | 肥料 | × | × | × | ○ | ◎ | ◎ | ◎ | ◎ | ○ | △ | × | × |
-| 剪定・植え替え | × | × | △ | ○ | ◎ | ◎ | ◎ | △ | ○ | × | × | × |
+| 剪定・植え替え | × | × | △ | ○ | ◎ | ◎ | ○ | △ | △ | × | × | × |
 | 屋外に置く | × | × | △ | ○ | ◎ | ◎ | ○ | ○ | ◎ | △ | × | × |
 <!-- /calendar -->
 

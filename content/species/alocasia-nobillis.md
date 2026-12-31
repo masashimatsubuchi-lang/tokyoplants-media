@@ -79,7 +79,7 @@ amazonProducts:
 | 学名 | *Alocasia sanderiana* 'Nobilis'（旧称 *Alocasia sanderiana* var. *nobilis* André） |
 | 分類上の位置づけ | 独立種ではなく、サンデリアーナ（*Alocasia sanderiana*）の選抜品種（cultivar） |
 | 科名 | サトイモ科（Araceae） |
-| 属名 | アロカシア属（*Alocasia*） |
+| 属名 | アロカシア属（*Alocasia*）。[アロカシアの種類一覧](/research/alocasia-species-list) |
 | 原産地 | フィリピン・ミンダナオ島北部（母種サンデリアーナの自生地） |
 | 成長型 | 常緑多年草 |
 | 草丈 | 中型（成株で40〜80cm程度） |

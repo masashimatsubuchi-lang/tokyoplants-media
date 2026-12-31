@@ -10,6 +10,8 @@ author: "tokyoplants 編集部"
 siblings:
   - slug: "guide/pachira-care"
     role: "育て方の実務"
+  - slug: "guide/pachira-repotting-guide"
+    role: "植え替え"
   - slug: "guide/pachira-winter-care"
     role: "冬越し"
   - slug: "soil/best-soil-for-pachira"
@@ -213,7 +215,8 @@ amazonProducts:
 | 時期 | 評価 | 備考 |
 |---|---|---|
 | 5〜6月 | ◎ ベスト | 梅雨前の成長期前半 |
-| 4月・7〜9月 | ○ OK | 真夏は午後の作業を避ける |
+| 4月・7月 | ○ OK | 4月は新芽が動いてから。7月は午後の作業を避ける |
+| 8〜9月 | △ 急ぐ場合だけ | 暑さと、その後の気温低下で根の回復が遅れやすい |
 | 11〜3月 | × NG | 休眠期。根の回復が遅い |
 
 次のサインが出たら植え替えどきです：鉢底から根が出ている／水やりしても水がなかなか浸透しない／2年以上植え替えていない／土の表面に白い塩類が析出している。
@@ -232,7 +235,7 @@ amazonProducts:
 水を止める3〜5日は、実は根の状態を見極めるチャンスでもあるよ。土が乾いていくペースが極端に遅いと感じたら、すでに根が弱っているサインのことがあるから、抜いたときに根の色もあわせて確認してみて。
 <!-- /character-note -->
 
-[植え替えの完全ガイドはこちら](/guide/repotting-houseplants-complete-guide)。植え替え後もしばらく元気がない場合は[植え替え後に元気がない時の対処法](/guide/plant-not-recovering-after-repotting)を参照してください。
+[植え替えの完全ガイドはこちら](/guide/repotting-houseplants-complete-guide)。植え替え後もしばらく元気がない場合は[植え替え後に元気がない時の対処法](/guide/plant-not-recovering-after-repotting)を参照してください。編み込みの株の扱いは[パキラの植え替え](/guide/pachira-repotting-guide)で説明しています。
 
 ---
 

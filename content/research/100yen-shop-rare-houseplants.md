@@ -3,7 +3,7 @@ image: "https://images.unsplash.com/photo-1749703935846-9981088d6d39?w=1200&q=80
 title: "ダイソーの掘り出し物観葉植物リスト｜100均で狙えるレア品種"
 description: "100均の園芸コーナーには、園芸店なら数千円する品種が110〜550円で紛れていることがあります。ダイソーで実際に流通が確認されているレア品種のリスト、良い株の見分け方、持ち帰った後に必ずやるべき植え替えまでを解説します。"
 date: "2026-08-27"
-updated: "2026-12-12"
+updated: "2026-12-31"
 category: "research"
 tags:
   - 100均
@@ -21,6 +21,7 @@ relatedSlugs:
   - "research/halloween-houseplant-decor"
   - "guide/winter-emergency-repotting-guide"
   - "review/cheap-grow-light-check"
+  - "research/daiso-rare-succulents-cactus"
 baseProducts:
   - title: "観葉植物の土『 I'm original SOIL（tokyoplantsプレミアム培養土） 』"
     url: "https://www.tokyoplants.com/items/99620939"
@@ -178,8 +179,59 @@ TikTokやInstagramで「ダイソー 観葉植物 レア」が検索ワードと
 <!-- /cards -->
 
 <!-- callout type="info" title="ときどき現れる「なぜここに」枠" -->
-ストレリチア、フィカス・ウンベラータ、フィカス・ティネケ、モンステラ、ハオルチア（十二の巻）などが並ぶことがあり、専門家のコラムでも「超レア枠」として紹介されています。ただし**入荷は不定期で地域差も大きい**ため、これらを目当てに店を回るのはおすすめしません。あくまで「出会えたら勝ち」の位置づけです。
+ストレリチア、フィカス・ウンベラータ、フィカス・ティネケ、モンステラなどが並ぶことがあり、専門家のコラムでも「超レア枠」として紹介されています。ハオルチアの十二の巻も、購入記録で最高ランクの珍しさが付いています。ただし**入荷は不定期で地域差も大きい**ため、これらを目当てに店を回るのはおすすめしません。あくまで「出会えたら勝ち」の位置づけです。
 <!-- /callout -->
+
+### ダイソーの観葉植物 一覧｜レア度・価格帯・育てやすさ
+
+公開情報で取り扱いを確認できた植物を、レア度の順に並べました。**店舗と時期で変わる**ため、いま並んでいることを示す表ではありません。
+
+レア度は、[ホームグリーンアドバイザーの記事](https://news.yahoo.co.jp/expert/articles/7fc54df0d554c1a1cb247397064713fe8463dfe9)（2025年12月公開、2026年3月更新）の3段階です。価格は、[macaroni](https://macaro-ni.jp/123555)（2026年12月更新）などに値段の記録があるものだけを載せました。
+
+育てやすさは、当サイトの図鑑の難易度と、必要な温度・湿度をもとにした目安です。当サイトに図鑑や育て方の記事がある植物に絞りました。
+
+**定番｜よく見かける**
+
+| 植物名 | 価格帯の記録／育てやすさ |
+|---|---|
+| [パキラ](/guide/pachira-care) | 110・330・550円／やさしい |
+| [テーブルヤシ](/species/chamaedorea-elegans) | 110・330・550円／やさしい |
+| [シェフレラ（カポック）](/species/schefflera-arboricola) | 110・330・550円／やさしい |
+| [ポトス](/guide/pothos-care) | 330円／やさしい |
+| [サンスベリア](/species/sansevieria) | 330円／やさしい |
+| [ミリオンバンブー](/species/genus-dracaena) | 330円／やさしい |
+| [シュロチク](/species/genus-rhapis) | 110円／やさしい |
+| [エアプランツ](/guide/air-plants-tillandsia-guide) | 110円／ふつう |
+
+**ちょっぴりレア｜ときどき見かける**
+
+| 植物名 | 価格帯の記録／育てやすさ |
+|---|---|
+| [ガジュマル](/guide/gajumaru-care) | 記録なし／やさしい |
+| [ペペロミア](/species/genus-peperomia) | 110円／ふつう |
+| [ディフェンバキア](/species/dieffenbachia-camille) | 110円／ふつう |
+| [フィロデンドロン](/species/genus-philodendron) | 330円／ふつう |
+| [シンゴニウム](/species/syngonium-podophyllum) | 110円／ふつう |
+| [コーヒーの木](/guide/coffee-plant-winter-care) | 110円／ふつう（冬の寒さに注意） |
+| [ホヤ](/species/genus-hoya) | 記録なし／ふつう |
+| [フィットニア](/species/fittonia-albivenis) | 110円／やや難しい（乾燥に弱い） |
+| [アジアンタム](/species/genus-adiantum) | 記録なし／やや難しい（乾燥に弱い） |
+
+**超レア｜めったに見かけない**
+
+| 植物名 | 価格帯の記録／育てやすさ |
+|---|---|
+| [フィロデンドロン・バーキン](/species/philodendron-birkin) | 記録なし／ふつう |
+| [アグラオネマ](/species/genus-aglaonema) | 330〜550円／ふつう（寒さに弱い） |
+| [カラテア（フレディなど）](/species/genus-calathea) | 550円／やや難しい（乾燥に弱い） |
+| [フィカス・ティネケ、バーガンディ](/species/ficus-elastica) | 記録なし／やさしい |
+| [フィカス・ウンベラータ](/species/ficus-umbellata) | 記録なし／ふつう |
+| [フィカス・ベンガレンシス](/species/ficus-audrey) | 記録なし／ふつう |
+| [モンステラ](/species/genus-monstera) | 記録なし／ふつう |
+| [クワズイモ](/species/genus-alocasia) | 記録なし／ふつう |
+| [ストレリチア](/species/genus-strelitzia) | 記録なし／ふつう（日当たりが必要） |
+
+サボテンと多肉植物は種類が多いので、[ダイソーのサボテン・多肉植物でレアな種類](/research/daiso-rare-succulents-cactus)に分けてまとめています。
 
 ---
 

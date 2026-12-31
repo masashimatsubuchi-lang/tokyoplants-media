@@ -3,7 +3,7 @@ image: "https://images.unsplash.com/photo-1766139443607-ea1782ce245a?w=1200&q=80
 title: "アロカシア属 全種一覧｜Kew POWO準拠の学名データベース"
 description: "アロカシア属の学名一覧をKew POWO（キュー王立植物園）準拠で整理。受理種91種の全リスト、登録済みの交配種6件、ドラゴンスケール・アマゾニカなど流通名と学名の対応表をまとめたリファレンスです。"
 date: "2026-09-09"
-updated: "2026-11-26"
+updated: "2026-12-31"
 category: "research"
 tags: ["アロカシア", "分類", "原種", "図鑑"]
 author: "tokyoplants 編集部"
@@ -66,6 +66,54 @@ amazonProducts:
 <!-- /key-facts -->
 
 > **出典**: Kew Plants of the World Online「*Alocasia* (Schott) G.Don」[https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1078078-2](https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1078078-2)（アクセス日: 2026-09-09）
+
+## アロカシアの種類一覧——大きさと育てやすさで選ぶ
+
+学名の話に入る前に、日本で名前を見かけるアロカシア25種類を、室内での草丈の目安で3つに分けた。名前から図鑑記事に移れる。
+
+難易度は★が少ないほど育てやすい。
+
+### 小型（草丈50cmくらいまで）
+
+| 種類 | 草丈・難易度・特徴 |
+|------|------|
+| [アズラニー](/species/alocasia-azlanii) | 15〜25cm・★4。赤紫の葉に虹色の葉脈 |
+| [ブラックベルベット](/species/alocasia-black-velvet) | 20〜30cm・★3。黒いベルベット質の葉 |
+| [マハラニ](/species/alocasia-maharani) | 20〜30cm・★4。灰緑色の厚い葉 |
+| [ハートバルーン ピンク斑入り](/species/alocasia-heart-balloon) | 20〜40cm・★4。ハート形の葉にピンクの斑 |
+| [ヴェノム](/species/alocasia-venom) | 20〜50cm・★4。つやのある黒緑の葉 |
+| [ドラゴンスケール](/species/alocasia-dragon-scale) | 30〜40cm・中級以上。竜の鱗のような硬い葉 |
+| [シンポ](/species/alocasia-simpo) | 約35cm・斑入りは★4。ぷっくり波打つ葉 |
+| [バンビーノ](/species/alocasia-bambino) | 35〜45cm・★2。細い矢じり形の葉 |
+| [シルバードラゴン](/species/alocasia-silver-dragon) | 30〜50cm・★3。銀白色の葉 |
+
+### 中型（草丈30〜80cmくらい）
+
+| 種類 | 草丈・難易度・特徴 |
+|------|------|
+| [クプレア（レッドシークレット）](/species/alocasia-cuprea) | 30〜60cm・★3。金属のような赤銅色 |
+| [メロ](/species/alocasia-melo) | 30〜60cm・★3〜4。ゴツゴツした厚い葉 |
+| [シャントリエリ](/species/alocasia-chantrieri) | 30〜60cm・★3。19世紀に作られた交配種 |
+| [ホーリーグレイル](/species/alocasia-holy-grail) | 30〜60cm・★3。黒に近い緑と白い葉脈 |
+| [ニンジャ トリカラー](/species/alocasia-ninja-tricolor) | 30〜60cm・★4。三色の斑 |
+| [ドラゴンブレス](/species/alocasia-dragon-breath) | 30〜70cm・★3。立体的な葉脈 |
+| [フライデック](/species/alocasia-frydek) | 40〜60cm・★3。緑のベルベット葉に白い葉脈 |
+| [ノビリス](/species/alocasia-nobillis) | 40〜80cm・★3。サンデリアーナの選抜品種 |
+| [サンデリアーナ](/species/alocasia-sanderiana) | 約60cm・中級以上。波打つ葉の縁 |
+
+### 大型（1m前後まで育つもの）
+
+| 種類 | 草丈・難易度・特徴 |
+|------|------|
+| [アマゾニカ](/species/alocasia-amazonica) | 60〜90cm。小型の'Polly'は30〜50cm。流通量が多い |
+| [スティングレイ](/species/alocasia-stingray) | 室内で60cm〜1.2m・★2。エイのような葉 |
+| [ゼブリナ](/species/alocasia-zebrina) | 60〜150cm・★3。しま模様の葉柄 |
+| [ロンギロバ](/species/alocasia-longiloba) | 60〜150cm・★2。矢じり形の葉に白い葉脈 |
+| [ウェンティ](/species/alocasia-wentii) | 60〜150cm・★2。紫色の葉裏 |
+| [ジャックリン](/species/alocasia-jacklyn) | 100〜150cm・中級以上。鹿の角のように切れ込む葉 |
+| [ピンクドラゴン](/species/alocasia-pink-dragon) | 1.2m前後・★2。ピンクの葉柄。小型の別品種もある |
+
+<mark>はじめての1株なら、★2のバンビーノ（小型）かスティングレイ・ウェンティ（大型）が候補になる。</mark>葉の質感で選ぶジュエル系の違いは[ジュエルアロカシアの種類比較](/guide/jewel-alocasia-types-comparison)、共通の管理は[アロカシアの育て方](/guide/alocasia-care-guide)にまとめた。
 
 ## 結論
 
@@ -142,7 +190,7 @@ amazonProducts:
 | ウェンティ | *Alocasia wentii* | 受理種そのもの（88番） | 確定 | [図鑑](/species/alocasia-wentii) |
 | ジャックリン | *Alocasia tandurusa* | 受理種そのもの（85番）。流通名が先に広まり、のちに新種として記載された | 確定 | [ジャックリンの図鑑](/species/alocasia-jacklyn) |
 | ノビリス | *Alocasia sanderiana* 'Nobilis' | 1895年にAndréが*A. sanderiana* var. *nobilis*として記載した変種に由来する選抜品種 | 確定（独立種ではない） | [図鑑](/species/alocasia-nobillis) |
-| チャントリエリ | *Alocasia* × *chantrieri* André | POWOに登録済みの交配種（1887年、フランス） | 確定（交配種） | [図鑑](/species/alocasia-chantrieri) |
+| シャントリエリ | *Alocasia* × *chantrieri* André | POWOに登録済みの交配種（1887年、フランス） | 確定（交配種） | [図鑑](/species/alocasia-chantrieri) |
 | アマゾニカ（'Polly'含む） | *Alocasia* × *amazonica* | 交配種 | 交配親は未確定（*A. longiloba* × *A. sanderiana* が有力説） | [図鑑](/species/alocasia-amazonica) |
 | マハラニ（グレイドラゴン） | 学名なし（園芸品種名 'Maharani'） | 交配種とされる | 交配親は未確認（*A. reginula* × *A. melo* 説あり） | [図鑑](/species/alocasia-maharani) |
 | ドラゴンブレス | 学名なし（'Dragon Breath'） | 複数の交配・選抜を経たカルチバー | 不明 | [図鑑](/species/alocasia-dragon-breath) |
@@ -275,7 +323,7 @@ amazonProducts:
 | *Alocasia* × *conspicua* | André | Rev. Hort. (Paris) 63: 175（1891年） |
 | *Alocasia* × *okinawensis* | Tawada | Biol. Mag. 2(3): 28（1965年） |
 
-1880〜90年代のフランス・ベルギーの園芸誌（*Revue Horticole*、*Illustration Horticole*）に集中しているのは、当時のヨーロッパで熱帯観葉植物の交配が流行した名残である。この時期に作られたチャントリエリが現在も流通しているのは、140年近く栽培され続けてきたということになる。
+1880〜90年代のフランス・ベルギーの園芸誌（*Revue Horticole*、*Illustration Horticole*）に集中しているのは、当時のヨーロッパで熱帯観葉植物の交配が流行した名残である。この時期に作られたシャントリエリが現在も流通しているのは、140年近く栽培され続けてきたということになる。
 
 なお、日本で最も普及している *Alocasia* × *amazonica*（アマゾニカ／'Polly'）は、この6件には含まれていない。
 

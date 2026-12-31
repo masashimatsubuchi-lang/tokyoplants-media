@@ -52,7 +52,7 @@ amazonProducts:
 |------|------|
 | 学名 | *Alocasia* × *chantrieri* André（園芸名 'Chantrierii'） |
 | 科名 | サトイモ科（Araceae） |
-| 属名 | アロカシア属（*Alocasia*） |
+| 属名 | アロカシア属（*Alocasia*）。[アロカシアの種類一覧](/research/alocasia-species-list) |
 | 分類 | 交配種（*A. cuprea* × *A. sanderiana*、19世紀にフランスで作出） |
 | 原産地 | 交配親の自生地はボルネオ（*A. cuprea*）とフィリピン・ミンダナオ島（*A. sanderiana*）。作出地はフランス |
 | 成長型 | 常緑多年草 |

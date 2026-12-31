@@ -61,7 +61,7 @@ amazonProducts:
 | 学名 | *Alocasia sanderiana* |
 | 英名 | Kris Plant / Sander's Alocasia |
 | 科名 | サトイモ科（Araceae） |
-| 属名 | アロカシア属（*Alocasia*） |
+| 属名 | アロカシア属（*Alocasia*）。[アロカシアの種類一覧](/research/alocasia-species-list) |
 | 原産地 | フィリピン・ミンダナオ島北部（固有種） |
 | 生活形 | 常緑多年草（球茎性） |
 | 草丈 | 約60cm前後（環境によって前後する） |

@@ -213,6 +213,8 @@ amazonProducts:
 - [アロカシアをハイドロで育てる方法](/guide/alocasia-hydroculture)も参考になる
 <!-- /cards -->
 
+ガジュマルは太い根の高さの決め方にコツがあります。[ガジュマルの植え替え](/guide/gajumaru-repotting-guide)で説明しています。
+
 なお、ハイドロカルチャーそのものの基礎は[ハイドロカルチャー完全ガイド](/soil/hydroculture-complete-guide)にまとめています。
 
 ## まとめ

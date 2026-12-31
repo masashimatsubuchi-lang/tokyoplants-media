@@ -75,7 +75,7 @@ amazonProducts:
 |------|------|
 | 学名 | *Alocasia* 'Ninja Tricolor' |
 | 科名 | サトイモ科（Araceae） |
-| 属名 | アロカシア属（*Alocasia*） |
+| 属名 | アロカシア属（*Alocasia*）。[アロカシアの種類一覧](/research/alocasia-species-list) |
 | 分類 | 斑入りカルチバー（キメラ型） |
 | 草丈 | 小〜中型（成株で30〜60cm程度） |
 | 難易度 | ★★★★☆（上級・高湿度+斑管理） |

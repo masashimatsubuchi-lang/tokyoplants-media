@@ -399,7 +399,7 @@ hubIndex:
 - 作業: 8号以上は**一人で無理にやらない**。横に倒すか二人で
 - 鉢: これ以上大きくしたくないなら同じ鉢で根を切り詰める
 - 移動: 植え替え後は重い。**キャスター付き鉢台**があると楽
-- 土: パキラは特に過湿に弱い（[パキラの土おすすめ5選](/soil/best-soil-for-pachira)）
+- 土: パキラは特に過湿に弱い（[パキラの土おすすめ5選](/soil/best-soil-for-pachira)）。編み込みの扱いは[パキラの植え替え](/guide/pachira-repotting-guide)
 <!-- /cards -->
 
 → 「[モンステラの植え替え方法](/guide/monstera-repotting-guide)」／「[アロカシアの育て方](/guide/alocasia-care-guide)」／「[アンスリウムの育て方](/guide/anthurium-care-for-beginners)」

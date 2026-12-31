@@ -33,6 +33,8 @@ amazonProducts:
 siblings:
   - slug: "guide/gajumaru-care"
     role: "育て方の実務"
+  - slug: "guide/gajumaru-repotting-guide"
+    role: "植え替え"
   - slug: "guide/gajumaru-winter-care"
     role: "冬越し"
   - slug: "soil/best-soil-for-gajumaru"
@@ -150,7 +152,7 @@ siblings:
 | 水やり | △ | △ | ○ | ○ | ◎ | ◎ | ◎ | ◎ | ○ | ○ | △ | △ |
 | 肥料 | × | × | × | ○ | ◎ | ◎ | ◎ | ◎ | ○ | △ | × | × |
 | 剪定 | × | × | △ | ○ | ◎ | ◎ | ◎ | △ | ○ | △ | × | × |
-| 植え替え | × | × | △ | ○ | ◎ | ◎ | ○ | △ | ○ | × | × | × |
+| 植え替え | × | × | △ | ○ | ◎ | ◎ | ○ | △ | △ | × | × | × |
 | 屋外に出す | × | × | △ | ○ | ◎ | ◎ | ○ | ○ | ◎ | △ | × | × |
 <!-- /calendar -->
 
@@ -247,7 +249,7 @@ siblings:
 - 根を切る場合は全体の1/3まで
 - 植え替え後2週間は明るい日陰で養生し、肥料は約1ヶ月、新しい葉が動き出すまで与えない
 
-10℃を下回る時期の植え替えは、根の回復力が落ちているため避けてください。手順の詳細は[観葉植物の植え替え完全ガイド](/guide/repotting-houseplants-complete-guide)、用土の配合は[ガジュマルの土](/soil/best-soil-for-gajumaru)を参照してください。
+10℃を下回る時期の植え替えは、根の回復力が落ちているため避けてください。太い根の植え方と手順の詳細は[ガジュマルの植え替え](/guide/gajumaru-repotting-guide)、用土の配合は[ガジュマルの土](/soil/best-soil-for-gajumaru)を参照してください。
 
 ---
 

@@ -61,7 +61,7 @@ amazonProducts:
 |------|------|
 | 学名 | *Alocasia* 'Heart Balloon Pink Variegated' |
 | 科名 | サトイモ科（Araceae） |
-| 属名 | アロカシア属（*Alocasia*） |
+| 属名 | アロカシア属（*Alocasia*）。[アロカシアの種類一覧](/research/alocasia-species-list) |
 | 分類 | 斑入りカルチバー |
 | 草丈 | コンパクト（成株で20〜40cm程度） |
 | 難易度 | ★★★★☆（上級・高湿度+斑管理） |

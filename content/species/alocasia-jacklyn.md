@@ -60,7 +60,7 @@ amazonProducts:
 | 流通名 | アロカシア・ジャックリン（Alocasia 'Jacklyn'） |
 | 学名 | *Alocasia tandurusa* Prameswara & A.Hay |
 | 科名 | サトイモ科（Araceae） |
-| 属名 | アロカシア属（*Alocasia*） |
+| 属名 | アロカシア属（*Alocasia*）。[アロカシアの種類一覧](/research/alocasia-species-list) |
 | 原産地 | インドネシア・北スラウェシ州ボラアン・モンゴンドウ県の低山地林（固有種） |
 | 生育型 | 常緑多年草（球茎性） |
 | 草丈 | 成株で100〜150cm程度 |

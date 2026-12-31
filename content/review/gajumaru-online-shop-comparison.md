@@ -20,6 +20,8 @@ relatedSlugs:
 siblings:
   - slug: "guide/gajumaru-care"
     role: "育て方の実務"
+  - slug: "guide/gajumaru-repotting-guide"
+    role: "植え替え"
   - slug: "guide/gajumaru-winter-care"
     role: "冬越し"
   - slug: "soil/best-soil-for-gajumaru"

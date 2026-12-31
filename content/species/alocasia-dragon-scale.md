@@ -65,7 +65,7 @@ amazonProducts:
 | 学名 | *Alocasia baginda* 'Dragon Scale' |
 | 英名 | Dragon Scale Alocasia |
 | 科名 | サトイモ科（Araceae） |
-| 属名 | アロカシア属（*Alocasia*） |
+| 属名 | アロカシア属（*Alocasia*）。[アロカシアの種類一覧](/research/alocasia-species-list) |
 | 原産地 | ボルネオ島（カリマンタン） |
 | 生育型 | 常緑多年草（球茎性） |
 | 耐寒温度 | 15℃以上推奨 |
@@ -126,7 +126,7 @@ amazonProducts:
 
 ### 置き場所
 
-明るい間接光が最適。原産地では林冠の下に生育しているため、直射日光は葉焼けの原因になる。
+明るい間接光が最適。原産地では林冠の下に生育しているため、直射日光は葉焼けの原因になる。ライトで補う場合の距離は[アロカシアの育成ライト](/guide/alocasia-grow-light-guide)にまとめている。
 
 <!-- illust name="room-zones" title="置き場所の目安" mode="light" -->
 - 直射日光が当たる窓際 | 葉焼けの原因になる | window

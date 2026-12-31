@@ -125,7 +125,7 @@ amazonProducts:
 
 ### 光の管理
 
-ゼブリナは明るい間接光を好みます。
+ゼブリナは明るい間接光を好みます。大型種は上の葉と下の葉で明るさが大きく変わるため、ライトの当て方は[アロカシアの育成ライト](/guide/alocasia-grow-light-guide)を参考にしてください。
 
 <!-- illust name="room-zones" title="光で見る置き場所" mode="light" -->
 - 直射日光の当たる窓際 | 葉焼けの原因になる | window

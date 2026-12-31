@@ -64,7 +64,7 @@ amazonProducts:
 | 学名 | *Alocasia* × *amazonica*（交雑種） |
 | 英名 | Alocasia Amazonica, African Mask Plant |
 | 科名 | サトイモ科（Araceae） |
-| 属名 | アロカシア属（*Alocasia*） |
+| 属名 | アロカシア属（*Alocasia*）。[アロカシアの種類一覧](/research/alocasia-species-list) |
 | 交配親 | *A. longiloba* × *A. sanderiana*（有力説） |
 | 生活形 | 常緑多年草（球茎性） |
 | 耐寒温度 | 15℃以上推奨（生育適温 20〜30℃） |

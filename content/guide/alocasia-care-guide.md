@@ -102,7 +102,7 @@ ASPCA（米国動物虐待防止協会）はアロカシア属を**犬・猫・�
 - 葉の色が薄い | 光量が足りない | pale
 <!-- /illust -->
 
-これらが見られたら、より明るい場所に移動するか、植物育成ライトを導入しましょう。徒長が進んだ株の立て直しは[アロカシアが徒長する原因と対処法](/guide/alocasia-leggy-stretching)を参考にしてください。
+これらが見られたら、より明るい場所に移動するか、植物育成ライトを導入しましょう。徒長が進んだ株の立て直しは[アロカシアが徒長する原因と対処法](/guide/alocasia-leggy-stretching)を参考にしてください。ライトの明るさと距離の決め方は[アロカシアの育成ライト](/guide/alocasia-grow-light-guide)で説明しています。
 
 <!-- illust name="room-zones" title="置き場所の良し悪し" -->
 - 冬の夜の窓際 | 昼は明るくても、夜は外気近くまで冷えて15℃を割りやすい | window
@@ -332,7 +332,7 @@ ASPCA（米国動物虐待防止協会）はアロカシア属を**犬・猫・�
 
 ベルベット質の葉を持つ小型種（ブラックベルベット・シルバードラゴン・アズラニーなど）は「ジュエルアロカシア」と総称され、通常種より根が細く過湿への耐性が低いグループです。
 
-違いは[ジュエルアロカシアの品種比較](/guide/jewel-alocasia-types-comparison)で整理しています。
+違いは[ジュエルアロカシアの品種比較](/guide/jewel-alocasia-types-comparison)で整理しています。25種類の大きさと難易度は[アロカシアの種類一覧](/research/alocasia-species-list)で見比べられます。
 
 上で取り上げた品種の詳細は、[アロカシア・アマゾニカの育て方](/species/alocasia-amazonica)、[アロカシア・ドラゴンスケールの育て方](/species/alocasia-dragon-scale)、[アロカシア・サンデリアーナの育て方](/species/alocasia-sanderiana)の各図鑑記事で解説しています。
 

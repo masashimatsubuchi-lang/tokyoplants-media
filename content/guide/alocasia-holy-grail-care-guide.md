@@ -78,7 +78,7 @@ amazonProducts:
 - 暗すぎる部屋の奥 | 葉が薄くなり葉脈の隆起が弱まる | back
 <!-- /illust -->
 
-育成ライト（LED）も有効で、1日12〜14時間の照射で生育が安定します。
+育成ライト（LED）も有効で、1日10〜12時間が目安です。距離の決め方は[アロカシアの育成ライト](/guide/alocasia-grow-light-guide)で説明しています。
 
 <!-- character-note character="shadee" type="tip" -->
 置き場所を決めたら、Green Collectionの光チェックで一度測っておくといいよ。冬になって日差しの入り方が変わったとき、前の数字と比べれば「暗くなった」に早く気づけるから。

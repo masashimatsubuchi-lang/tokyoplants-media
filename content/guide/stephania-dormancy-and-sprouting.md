@@ -24,7 +24,7 @@ amazonProducts:
   - title: "KINCHO園芸（旧 住友化学園芸）培養土 MYPLANTS 健やかに育てるソイル アガベ・多肉植物・塊根植物用 2L"
     asin: "B0DP6XGJPD"
     image: "https://m.media-amazon.com/images/I/71c+naQ1QML._AC_SL200_.jpg"
-    note: "粒状の鹿沼土をベースに、軽石・パーライト・ピートモスの土壌改良資材をブレンドした培養土（Amazon商品ページの製品説明で確認、赤玉土は含まれない）。評価★3.9・レビュー123件（2026-11-04にAmazon商品ページで確認／Amazon.co.jp販売・在庫あり）"
+    note: "粒状の鹿沼土をベースに、軽石・パーライト・ピートモスの土壌改良資材をブレンドした培養土（Amazon商品ページの製品説明で確認）。評価★3.9・レビュー123件（2026-11-04にAmazon商品ページで確認／Amazon.co.jp販売・在庫あり）"
     price: "¥475"
   - title: "花ごころ さぼてん多肉植物の土 5L"
     asin: "B000IAA2F0"

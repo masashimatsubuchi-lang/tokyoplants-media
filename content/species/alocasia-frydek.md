@@ -68,10 +68,11 @@ amazonProducts:
 |------|------|
 | 学名 | *Alocasia micholitziana* 'Frydek' |
 | 科名 | サトイモ科（Araceae） |
-| 属名 | アロカシア属（*Alocasia*） |
+| 属名 | アロカシア属（*Alocasia*）。[アロカシアの種類一覧](/research/alocasia-species-list) |
 | 原産地 | 東南アジア系園芸品種 |
 | 生育型 | 常緑多年草（球茎型） |
 | 耐寒温度 | 12℃以上 |
+| 草丈 | 40〜60cm |
 | 葉のサイズ | 25〜45cm（成熟株） |
 | 難易度 | 中級者向け（★★★☆☆） |
 

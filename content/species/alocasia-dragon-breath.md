@@ -56,7 +56,7 @@ amazonProducts:
 |------|------|
 | 学名 | *Alocasia* 'Dragon Breath' |
 | 科名 | サトイモ科（Araceae） |
-| 属名 | アロカシア属（*Alocasia*） |
+| 属名 | アロカシア属（*Alocasia*）。[アロカシアの種類一覧](/research/alocasia-species-list) |
 | 分類 | カルチバー（交配・選抜品種） |
 | 草丈 | 30〜70cm（室内管理目安） |
 | 葉の大きさ | 中〜大型（20〜40cm） |

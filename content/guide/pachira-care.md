@@ -10,6 +10,8 @@ author: "tokyoplants 編集部"
 siblings:
   - slug: "guide/pachira-care"
     role: "育て方の実務"
+  - slug: "guide/pachira-repotting-guide"
+    role: "植え替え"
   - slug: "guide/pachira-winter-care"
     role: "冬越し"
   - slug: "soil/best-soil-for-pachira"
@@ -128,7 +130,7 @@ amazonProducts:
 
 ## 植え替え
 
-植え替えは1〜2年に1回、5月から6月に行うのがベストです。鉢底から根がはみ出していたり、水の染み込みが遅くなったりしたら、植え替えのサインです。
+植え替えは1〜2年に1回、5月から6月に行うのがベストです。鉢底から根がはみ出していたり、水の染み込みが遅くなったりしたら、植え替えのサインです。編み込みの幹の扱いや鉢サイズの表は[パキラの植え替え](/guide/pachira-repotting-guide)にまとめています。
 
 植え替えの手順は以下の通りです。
 

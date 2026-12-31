@@ -10,6 +10,8 @@ author: "tokyoplants 編集部"
 siblings:
   - slug: "guide/pachira-care"
     role: "育て方の実務"
+  - slug: "guide/pachira-repotting-guide"
+    role: "植え替え"
   - slug: "guide/pachira-winter-care"
     role: "冬越し"
   - slug: "soil/best-soil-for-pachira"
