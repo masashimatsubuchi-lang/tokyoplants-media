@@ -2,11 +2,11 @@
 // GTM／サーバーサイドタグを通さないのは、sGTM の 503 で GTM 経由のイベントが欠損した経緯があるため
 // （詳しくは ClickTracker.tsx の冒頭）。
 //
-// transport_type: "beacon" … リンクを押した直後に同じタブでページが切り替わると、通常の送信は
-// 途中で捨てられる。2026-11-25〜12-22 は GA4 の自動計測（外部リンクの click）と比べて、
-// スマホで約4割（PCで約1.5割）の ec_click / amazon_click が記録されていなかった。
-// beacon で送るとページを離れても送信が続く（Google の外部リンク計測の例と同じ指定）。
-// ⚠️ 2026-12-23 以降はクリック数が跳ね上がるので、前後比較は GA4 の自動計測 click で行う。
+// transport_type: "beacon" … ページを離れる直前のイベントが捨てられにくいように付けている（2026-12-23）。
+// ⚠️ 効果は確認できていない。GA4 の自動計測（外部リンクの click）に対して記録できている割合は、
+// スマホで Amazon 57→65%・ショップ 49→63%（12/16〜22 と 12/24〜30 の比較、件数が少なく誤差の範囲）、
+// PC は改善なし。取りこぼしの原因は未特定。クリックの量は自動計測の click で見て、
+// ec_click / amazon_click は記事や場所どうしの比較に使う。
 export function trackEvent(name: string, params: Record<string, string>) {
   if (typeof window === "undefined") return;
   if (typeof window.gtag === "function") {
